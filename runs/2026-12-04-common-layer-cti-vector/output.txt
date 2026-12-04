@@ -1,0 +1,21 @@
+OK    self-test RFC 8032 test 1
+OK    self-test RFC 8032 test 1, changed message refused
+vector file  8295 bytes  sha256 1445d0cd291b25ab159e86de1d803bdaebe995335965555dc56a0c46763e914a
+OK    same iss  'https://issuer.example'
+OK    same sub  'pkg:generic/svc@1.0'
+OK    same cti, equal to shared_cti_hex  0102030405060708090a0b0c0d0e0f10
+OK    identical protected header bytes
+OK    unprotected header empty in both
+OK    payloads differ  135 vs 151 bytes
+      artifact-version  s1='1.0.0'  s2='1.0.0-malicious-patch'
+OK    s1 signature valid
+OK    s2 signature valid
+OK    s1 signature does not verify over s2 content
+OK    s1 sha256 of envelope as published  3f9296aff66f38e5c61d135818eb3c42ec074786336fd56eb7ee2d234a109e5e
+OK    s2 sha256 of envelope as published  aff045a123584d24fcaef71bb39cb0c77f01e5d156b2aea9246ea2ae32463a34
+OK    ToBeSigned digests differ
+      ToBeSigned  s1=1d3d390f9a53198c9dd04618671f56a8409d390ede26dd9e020692b8e8accb6a
+      ToBeSigned  s2=f7ebdddaff83a20dbe94c6319248196baf1ede8aa75a13345894aacf121151cc
+OK    a reference by cti alone selects both  s1,s2
+OK    a ToBeSigned digest reference to s1 selects one  s1
+16 of 16 checks pass
