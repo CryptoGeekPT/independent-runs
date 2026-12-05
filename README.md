@@ -12,6 +12,7 @@ run says so.
 |---|---|---|---|
 | 2026-12-04 | [common-layer cti vector](runs/2026-12-04-common-layer-cti-vector/) | titan-capital-forensics/scitt-common-layer-interop @ b39f802 | 16 of 16 checks pass |
 | 2026-12-05 | [ERC-8373 recovery vectors](runs/2026-12-05-erc-8373-recovery-vectors/) | ethereum/ERCs @ b9ec119 | 3 of 3 observations reproduced; [reported](https://ethereum-magicians.org/t/29225/44) |
+| 2026-12-05 | [ERC-8373 revocation boundaries](runs/2026-12-05-erc-8373-revocation-boundaries/) | ethereum/ERCs @ b9ec119 | 75 cases: 24 R>B, 0 R=B, 0 R<B; [reported](https://ethereum-magicians.org/t/29225/45) |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 

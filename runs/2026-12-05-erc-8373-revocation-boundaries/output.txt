@@ -1,0 +1,110 @@
+ERC-8373 baseline: b9ec1192453f5d18b9ad9b45b4e04824dac17de4
+ERCS/erc-8373.md: 47555 bytes
+  SHA-256 5df1ab58cc4cf8244258dc57640215573e9ab39840846a6c77224818c6a4c0de
+  Git blob 0b765af04a7192bf2458dc23c5fcb15c06ac8859 MATCH
+assets/erc-8373/pq-key-binding-v0.cutoff-vectors.json: 5128 bytes
+  SHA-256 a2d849ef496eca87ae04090fae8668585d4cafdc6cacc565684c08d81ab75172
+  Git blob 1e169806582245efff31cc5d99a8a3c405beadc0 MATCH
+assets/erc-8373/pq-key-binding-v0.rotation-vectors.json: 4472 bytes
+  SHA-256 32c0ff64b31da1a372ebb43ab748c5c457b0f220e341474a5ead5f959991b310
+  Git blob bfe8864515d8b0dbf5631b78ea8ef7577365320a MATCH
+assets/erc-8373/pq-key-binding-v0.revocation-vectors.json: 4108 bytes
+  SHA-256 54cacb2dcf64ea08008a74bcb473f73e20df0f57d0abff847e203cb90ee83e2e
+  Git blob 9e33c0d52727c75ac56ff7b71fad5bc83660561a MATCH
+assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json: 31321 bytes
+  SHA-256 a09c65f22775c5bbd8cc06ae34bc5bb2dc07e8e3be3f6c1f6a5ef5f81f0d7275
+  Git blob 9b9ada6e5f596e3de0ac8ae73f2017794ce0a4d1 MATCH
+assets/erc-8373/pq-key-binding-v1.rotation-vectors.json: 5686 bytes
+  SHA-256 7221aaa34c4b294f45e02d454ca9d0215cdc64c88a3fa6b92ed23ae21154305c
+  Git blob 37d15f9dc519ecb07b333264480a9e0d3f3e06c6 MATCH
+assets/erc-8373/pq-key-binding-v1.revocation-vectors.json: 5282 bytes
+  SHA-256 93ba4aa23aa30d46ced33832625eb7069ec34112497e275fa5fdfcc9a9f490f7
+  Git blob 1bbf648b7f4deddca94d24c1868f9e1d5c8577bf MATCH
+Resolution references: ERCS/erc-8373.md
+  L149: B = max(anchor time, activated_at)
+  L153: exactly one state
+  L155: t < B
+  L157: t \u2265 R
+  L159: mutually exclusive by construction
+
+v0 cutoff vectors
+case 07 binding 1 "kya-l4-genesis": anchor=1785423299 activated_at=None revocation_anchors=[1786000000] B=1785423299 R=1786000000 R>B
+case 08 binding 1 "kya-l4-genesis": anchor=1785423299 activated_at=None revocation_anchors=[1786000000] B=1785423299 R=1786000000 R>B
+Cases inspected: 8
+Cases with revocation: 2
+Cases with unavailable chain: 0
+Additional explicit revocation records: 0
+Revoked binding/case occurrences: 2
+R>B: 2 R=B: 0 R<B: 0
+
+v0 rotation vectors
+Cases inspected: 7
+Cases with revocation: 0
+Cases with unavailable chain: 0
+Additional explicit revocation records: 0
+Revoked binding/case occurrences: 0
+R>B: 0 R=B: 0 R<B: 0
+
+v0 revocation vectors
+case 01 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 02 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 03 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 04 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 05 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 06 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+Cases inspected: 6
+Cases with revocation: 6
+Cases with unavailable chain: 0
+Additional explicit revocation records: 6
+Revoked binding/case occurrences: 6
+R>B: 6 R=B: 0 R<B: 0
+
+v1 cutoff vectors
+case 09 binding 1 "kya-l4-genesis": anchor=1785423299 activated_at=None revocation_anchors=[1786000000] B=1785423299 R=1786000000 R>B
+case 10 binding 1 "kya-l4-genesis": anchor=1785423299 activated_at=None revocation_anchors=[1786000000] B=1785423299 R=1786000000 R>B
+case 15 binding 1 "kya-l4-genesis": anchor=1785423299 activated_at=None revocation_anchors=[1786000000] B=1785423299 R=1786000000 R>B
+case 16 binding 1 "kya-l4-genesis": anchor=1785423299 activated_at=None revocation_anchors=[1786000000] B=1785423299 R=1786000000 R>B
+case 31 binding 1 "baseline": anchor=100 activated_at=None revocation_anchors=[300] B=100 R=300 R>B
+case 32 binding 1 "baseline": anchor=100 activated_at=None revocation_anchors=[300] B=100 R=300 R>B
+case 36 binding 2 "rotation": anchor=20 activated_at=None revocation_anchors=[30] B=20 R=30 R>B
+case 37 binding 2 "rotation": anchor=20 activated_at=None revocation_anchors=[30] B=20 R=30 R>B
+case 38 binding 1 "genesis": anchor=10 activated_at=None revocation_anchors=[20, 40] B=10 R=20 R>B
+case 39 binding 1 "genesis": anchor=10 activated_at=None revocation_anchors=[20, 40] B=10 R=20 R>B
+Cases inspected: 41
+Cases with revocation: 10
+Cases with unavailable chain: 1
+Additional explicit revocation records: 2
+Revoked binding/case occurrences: 10
+R>B: 10 R=B: 0 R<B: 0
+
+v1 rotation vectors
+Cases inspected: 7
+Cases with revocation: 0
+Cases with unavailable chain: 0
+Additional explicit revocation records: 0
+Revoked binding/case occurrences: 0
+R>B: 0 R=B: 0 R<B: 0
+
+v1 revocation vectors
+case 01 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 02 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 03 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 04 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 05 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+case 06 binding 1 "kya-example": anchor=1786100000 activated_at=None revocation_anchors=[1787000000] B=1786100000 R=1787000000 R>B
+Cases inspected: 6
+Cases with revocation: 6
+Cases with unavailable chain: 0
+Additional explicit revocation records: 6
+Revoked binding/case occurrences: 6
+R>B: 6 R=B: 0 R<B: 0
+
+Combined six vector files (not deduplicated)
+File             Cases With rev.  R>B  R=B  R<B
+v0 cutoff            8         2    2    0    0
+v0 rotation          7         0    0    0    0
+v0 revocation        6         6    6    0    0
+v1 cutoff           41        10   10    0    0
+v1 rotation          7         0    0    0    0
+v1 revocation        6         6    6    0    0
+Total               75        24   24    0    0
