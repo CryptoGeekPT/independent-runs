@@ -1,0 +1,65 @@
+ERC-8373 baseline: b9ec1192453f5d18b9ad9b45b4e04824dac17de4
+recovery-commitment-vectors.json: 40f973f392bb662d0ded3de7fb03085df298dd56 MATCH
+pq-key-binding-v1.canonicalization.json: 440e23451ce7fcb03192c811c918d99356cd50c1 MATCH
+pq-key-binding-v1.canonicalization-vectors.json: b1b8c1c86e255f721beb3d0989379055ed583534 MATCH
+Input blobs: BASELINE
+
+1. Recovery leaf key lengths (ML-DSA-65: 3904 hex digits)
+fleet agent_id="7" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+fleet agent_id="8" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+fleet agent_id="9" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+fleet agent_id="10" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+fleet agent_id="11" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+Fleet length mismatches: 5/5
+case "rc_01" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_02" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_03" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_04" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_05" SKIPPED: no proof
+case "rc_06" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_07" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_08" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_09" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_10" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_11" SKIPPED: not JSON
+case "rc_12" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_13" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_14" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_15" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_16" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_17" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_18" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_19" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_20" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_21" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_22" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_23" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_24" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_25" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_26" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+case "rc_27" algorithm="ML-DSA-65" pq_pubkey_digits=128 LENGTH_MISMATCH
+Case leaf objects decoded: 25/27
+Case length mismatches: 25/25
+Cases without a decoded leaf object: 2
+Published expectations affected by the leaf length rule:
+  "rc_01" expected_evidence="verified" expected_reason=null
+  "rc_02" expected_evidence="verified" expected_reason=null
+  "rc_03" expected_evidence="verified" expected_reason=null
+  "rc_04" expected_evidence="verified" expected_reason=null
+  "rc_21" expected_evidence="refuted" expected_reason="committed_fields"
+  "rc_22" expected_evidence="refuted" expected_reason="committed_fields"
+  "rc_23" expected_evidence="refuted" expected_reason="committed_fields"
+  "rc_24" expected_evidence="refuted" expected_reason="committed_fields"
+  "rc_27" expected_evidence="verified" expected_reason=null
+Affected expectations: 9
+
+2. Canonicalization verdicts
+reject:unsupported_shape in verdicts: no
+Vectors expecting reject:unsupported_shape: 8
+reject:unsupported_shape named in admission: yes
+
+3. Recovery case indices
+rc_02: leaf_index=1 leaf_count=5
+  note="valid inclusion for the last leaf of a 5-leaf tree (unbalanced right edge)"
+rc_01: leaf_index=4 leaf_count=5
+  note="valid inclusion, every committed field matches"
