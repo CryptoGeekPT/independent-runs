@@ -15,6 +15,16 @@ run says so.
 
 Each run folder has a `SHA256SUMS` file for its contents.
 
+## Contributions
+
+Vectors written for other repositories and checked there by their
+maintainers. These are not independent runs: the reading belongs to
+the maintainer.
+
+| Date | Contribution | Where | Checked by |
+|---|---|---|---|
+| 2026-12-05 | cti_collision triad (s1, s2, s3) for Open Issue 9 of draft-mih-scitt-common-layer-00 | [titan-capital-forensics/scitt-common-layer-interop#2](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/2), merged as b139a34 | maintainer's Python and Rust verifiers at d547db9 |
+
 License: MIT, see `LICENSE`.
 
 https://donttrustverify.pt
