@@ -14,6 +14,7 @@ run says so.
 | 2026-12-05 | [ERC-8373 recovery vectors](runs/2026-12-05-erc-8373-recovery-vectors/) | ethereum/ERCs @ b9ec119 | 3 of 3 observations reproduced; [reported](https://ethereum-magicians.org/t/29225/44) |
 | 2026-12-05 | [ERC-8373 revocation boundaries](runs/2026-12-05-erc-8373-revocation-boundaries/) | ethereum/ERCs @ b9ec119 | 75 cases: 24 R>B, 0 R=B, 0 R<B; [reported](https://ethereum-magicians.org/t/29225/45) |
 | 2026-12-06 | [joint set anchor at 977578](runs/2026-12-06-joint-set-anchor-977578/) | sebbi.pro/scitt-vectors/set, anchor-proofs.json 0f5711aa...19ee | 39 of 39 checks pass, header from own node |
+| 2026-12-06 | [ERC-8373 v1 cutoff derivation](runs/2026-12-06-erc-8373-v1-cutoff-derivation/) | ethereum/ERCs @ b9ec119 / cdffe6a | 12 added cases: 6 matches, 3 same decision with changed reason/evidence, 3 changed decisions under literal L151; [PR #2317](https://github.com/ethereum/ERCs/pull/2317) |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 
