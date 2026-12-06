@@ -1,0 +1,49 @@
+proofs file  13892 bytes  sha256 0f5711aa5a25f4c712918f2c5431fd293e90ec30cd748830bfb85a22406919ee
+OK    three entries  56384,56385,56386
+OK    block 56384: tree index is block number minus one  56383
+OK    block 56384: inclusion with the leaf as 32 raw bytes does not reach the root
+OK    block 56384: inclusion with the leaf as 64 ASCII hex characters reaches the root  size 56390, path 12
+OK    block 56384: proof version 1, parsed to the last byte  2672 bytes
+OK    block 56384: proof starts from the batch root
+OK    block 56384: attestations  2 bitcoin, 3 pending, 0 unknown
+OK    block 56384: bitcoin attestation at the stated height  977578
+OK    block 56384: path passes through a transaction with a 32-byte OP_RETURN  txid f799189372e2c8c5a7483bdad1be61497838aa1dabb04ceb6648a5587e03124b, 79 ops
+OK    block 56384: bitcoin attestation at the stated height  977578
+OK    block 56384: path passes through a transaction with a 32-byte OP_RETURN  txid c26fd54b0d2b2e8ec8d1a080b06dac6be533384c03d7ed0ec9e460e9be5c2bc7, 77 ops
+      pending calendar (not used): https://bob.btc.calendar.opentimestamps.org
+      pending calendar (not used): https://finney.calendar.eternitywall.com
+      pending calendar (not used): https://alice.btc.calendar.opentimestamps.org
+OK    block 56385: tree index is block number minus one  56384
+OK    block 56385: inclusion with the leaf as 32 raw bytes does not reach the root
+OK    block 56385: inclusion with the leaf as 64 ASCII hex characters reaches the root  size 56390, path 9
+OK    block 56385: proof version 1, parsed to the last byte  2672 bytes
+OK    block 56385: proof starts from the batch root
+OK    block 56385: attestations  2 bitcoin, 3 pending, 0 unknown
+OK    block 56385: bitcoin attestation at the stated height  977578
+OK    block 56385: path passes through a transaction with a 32-byte OP_RETURN  txid f799189372e2c8c5a7483bdad1be61497838aa1dabb04ceb6648a5587e03124b, 79 ops
+OK    block 56385: bitcoin attestation at the stated height  977578
+OK    block 56385: path passes through a transaction with a 32-byte OP_RETURN  txid c26fd54b0d2b2e8ec8d1a080b06dac6be533384c03d7ed0ec9e460e9be5c2bc7, 77 ops
+OK    block 56386: tree index is block number minus one  56385
+OK    block 56386: inclusion with the leaf as 32 raw bytes does not reach the root
+OK    block 56386: inclusion with the leaf as 64 ASCII hex characters reaches the root  size 56390, path 9
+OK    block 56386: proof version 1, parsed to the last byte  2672 bytes
+OK    block 56386: proof starts from the batch root
+OK    block 56386: attestations  2 bitcoin, 3 pending, 0 unknown
+OK    block 56386: bitcoin attestation at the stated height  977578
+OK    block 56386: path passes through a transaction with a 32-byte OP_RETURN  txid f799189372e2c8c5a7483bdad1be61497838aa1dabb04ceb6648a5587e03124b, 79 ops
+OK    block 56386: bitcoin attestation at the stated height  977578
+OK    block 56386: path passes through a transaction with a 32-byte OP_RETURN  txid c26fd54b0d2b2e8ec8d1a080b06dac6be533384c03d7ed0ec9e460e9be5c2bc7, 77 ops
+OK    one batch root for the three entries  2a9db2a84d9da1f4b5000777113fd48f3bbbf59f87636ca0f672b0bec8ac6c0e
+OK    the three proofs are the same bytes  sha256 5416ee8954cac256eb384ca109a7a6299c56d038028b435c72f4f1d561b96654
+OK    every bitcoin attestation ends in the same Merkle root  c0543bb2d9e507ffefa5c9ad28dc5d329829d3d3310918cc0150e681e5a66360
+      height 977578  txid c26fd54b0d2b2e8ec8d1a080b06dac6be533384c03d7ed0ec9e460e9be5c2bc7
+      height 977578  txid f799189372e2c8c5a7483bdad1be61497838aa1dabb04ceb6648a5587e03124b
+OK    that Merkle root equals the one stated in SET.md  c0543bb2d9e507ffefa5c9ad28dc5d329829d3d3310918cc0150e681e5a66360
+header from own node: hash 00000000000000000002161fef6cdc6ef8690f97cce0dd033df0235bd06f3c75
+OK    header: hash meets the target in its own bits field
+OK    header: hashes to the block hash the node gave for height 977578
+OK    header: block hash equals the one stated in SET.md
+OK    header: Merkle root equals the one the proof ends in  c0543bb2d9e507ffefa5c9ad28dc5d329829d3d3310918cc0150e681e5a66360
+not checked: that the node's chain is the valid chain (the node's job), the link
+  between each EntryID and its chain block, the receipt signatures, the 977556 anchor
+39 of 39 checks pass
