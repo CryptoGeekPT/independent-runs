@@ -1,0 +1,902 @@
+{
+  "candidate_status": "UNFROZEN; not a new conformance suite",
+  "comparison_scope": [
+    "decision",
+    "rule"
+  ],
+  "file_identity": "PASS: size, SHA-256, Git blob ID for both files",
+  "independence": "Prior exposure to reported expectations; independent calculation, not blind. All derivations precede comparison.",
+  "inputs": {
+    "candidate_vectors": {
+      "blob": "90c4dd55243496e57e34c7069cdd1bcc731c5552",
+      "bytes": 3174,
+      "commit": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "filename": "genesis-after-cutoff.candidates.json",
+      "repository": "babyblueviper1/invinoveritas",
+      "sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    },
+    "specification": {
+      "blob": "94438e879c9a90dca6d3808c85cc6c92e9c476d8",
+      "bytes": 59171,
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "ERCS/erc-8373.md",
+      "repository": "ethereum/ERCs",
+      "sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5"
+    }
+  },
+  "not_checked": [
+    "signatures",
+    "anchor proofs",
+    "binding admission",
+    "history completeness",
+    "actual enforcer behavior",
+    "Solidity",
+    "security of the rule",
+    "unlisted result fields"
+  ],
+  "record": "ERC-8373 D5: genesis after consumer cutoff",
+  "records": [
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE",
+      "applicability": {
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C",
+        "late_genesis": "No admission condition relating A to C in the applicable text",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "Genesis anchored by t in both profiles"
+      },
+      "assumptions": [
+        "Supplied genesis is an admitted binding, with authenticated anchor and possession proofs.",
+        "Artifact anchor is proven and classical verification succeeds where required.",
+        "Supplied single-binding history is the relevant complete history for this model.",
+        "Companion validity is stipulated by the abstract vector; matching key is checked."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 1,
+      "case_name": "before activation, no companion",
+      "clauses": [
+        90,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        267
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "derived": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "exceptions": [
+        "Before B, a companion cannot confer authority even if valid under the genesis key."
+      ],
+      "genesis_anchor_after_cutoff": true,
+      "genesis_anchor_at_or_after_cutoff": true,
+      "inputs": {
+        "artifact": {
+          "anchor_time": 5999,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "profile": "pq_key_binding.v1",
+      "proposed_late_genesis_authority_denial": {
+        "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+        "decision_changes": false,
+        "decision_if_applied": "REJECT",
+        "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+        "status": "COUNTERFACTUAL_ONLY; exact rule and evidence not specified"
+      },
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "resolved": null,
+      "rule_label_status": "Diagnostic projection, not a normative state or mandated string",
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "pre_baseline",
+      "t": 5999,
+      "vector_revision": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "vector_sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE",
+      "applicability": {
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C",
+        "late_genesis": "No admission condition relating A to C in the applicable text",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "Genesis anchored by t in both profiles"
+      },
+      "assumptions": [
+        "Supplied genesis is an admitted binding, with authenticated anchor and possession proofs.",
+        "Artifact anchor is proven and classical verification succeeds where required.",
+        "Supplied single-binding history is the relevant complete history for this model.",
+        "Companion validity is stipulated by the abstract vector; matching key is checked."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 1,
+      "case_name": "before activation, no companion",
+      "clauses": [
+        90,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        267
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "derived": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "exceptions": [
+        "Before B, a companion cannot confer authority even if valid under the genesis key."
+      ],
+      "genesis_anchor_after_cutoff": true,
+      "genesis_anchor_at_or_after_cutoff": true,
+      "inputs": {
+        "artifact": {
+          "anchor_time": 5999,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "profile": "pq_key_binding.v2",
+      "proposed_late_genesis_authority_denial": {
+        "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+        "decision_changes": false,
+        "decision_if_applied": "REJECT",
+        "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+        "status": "COUNTERFACTUAL_ONLY; exact rule and evidence not specified"
+      },
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "resolved": null,
+      "rule_label_status": "Diagnostic projection, not a normative state or mandated string",
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "pre_baseline",
+      "t": 5999,
+      "vector_revision": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "vector_sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE",
+      "applicability": {
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C",
+        "late_genesis": "No admission condition relating A to C in the applicable text",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "Genesis anchored by t in both profiles"
+      },
+      "assumptions": [
+        "Supplied genesis is an admitted binding, with authenticated anchor and possession proofs.",
+        "Artifact anchor is proven and classical verification succeeds where required.",
+        "Supplied single-binding history is the relevant complete history for this model.",
+        "Companion validity is stipulated by the abstract vector; matching key is checked."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 2,
+      "case_name": "before activation, valid companion",
+      "clauses": [
+        90,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        267
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "derived": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "exceptions": [
+        "Before B, a companion cannot confer authority even if valid under the genesis key."
+      ],
+      "genesis_anchor_after_cutoff": true,
+      "genesis_anchor_at_or_after_cutoff": true,
+      "inputs": {
+        "artifact": {
+          "anchor_time": 5999,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "profile": "pq_key_binding.v1",
+      "proposed_late_genesis_authority_denial": {
+        "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+        "decision_changes": false,
+        "decision_if_applied": "REJECT",
+        "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+        "status": "COUNTERFACTUAL_ONLY; exact rule and evidence not specified"
+      },
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "resolved": null,
+      "rule_label_status": "Diagnostic projection, not a normative state or mandated string",
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "pre_baseline",
+      "t": 5999,
+      "vector_revision": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "vector_sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE",
+      "applicability": {
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C",
+        "late_genesis": "No admission condition relating A to C in the applicable text",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "Genesis anchored by t in both profiles"
+      },
+      "assumptions": [
+        "Supplied genesis is an admitted binding, with authenticated anchor and possession proofs.",
+        "Artifact anchor is proven and classical verification succeeds where required.",
+        "Supplied single-binding history is the relevant complete history for this model.",
+        "Companion validity is stipulated by the abstract vector; matching key is checked."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 2,
+      "case_name": "before activation, valid companion",
+      "clauses": [
+        90,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        267
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "derived": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "exceptions": [
+        "Before B, a companion cannot confer authority even if valid under the genesis key."
+      ],
+      "genesis_anchor_after_cutoff": true,
+      "genesis_anchor_at_or_after_cutoff": true,
+      "inputs": {
+        "artifact": {
+          "anchor_time": 5999,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "profile": "pq_key_binding.v2",
+      "proposed_late_genesis_authority_denial": {
+        "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+        "decision_changes": false,
+        "decision_if_applied": "REJECT",
+        "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+        "status": "COUNTERFACTUAL_ONLY; exact rule and evidence not specified"
+      },
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "resolved": null,
+      "rule_label_status": "Diagnostic projection, not a normative state or mandated string",
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "pre_baseline",
+      "t": 5999,
+      "vector_revision": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "vector_sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE",
+      "applicability": {
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C",
+        "late_genesis": "No admission condition relating A to C in the applicable text",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "Genesis anchored by t in both profiles"
+      },
+      "assumptions": [
+        "Supplied genesis is an admitted binding, with authenticated anchor and possession proofs.",
+        "Artifact anchor is proven and classical verification succeeds where required.",
+        "Supplied single-binding history is the relevant complete history for this model.",
+        "Companion validity is stipulated by the abstract vector; matching key is checked."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 3,
+      "case_name": "at activation, no companion",
+      "clauses": [
+        90,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        267
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "derived": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "exceptions": [
+        "Before B, a companion cannot confer authority even if valid under the genesis key."
+      ],
+      "genesis_anchor_after_cutoff": true,
+      "genesis_anchor_at_or_after_cutoff": true,
+      "inputs": {
+        "artifact": {
+          "anchor_time": 6000,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "profile": "pq_key_binding.v1",
+      "proposed_late_genesis_authority_denial": {
+        "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+        "decision_changes": false,
+        "decision_if_applied": "REJECT",
+        "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+        "status": "COUNTERFACTUAL_ONLY; exact rule and evidence not specified"
+      },
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "resolved": "late-genesis",
+      "rule_label_status": "Diagnostic projection, not a normative state or mandated string",
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 6000,
+      "vector_revision": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "vector_sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE",
+      "applicability": {
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C",
+        "late_genesis": "No admission condition relating A to C in the applicable text",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "Genesis anchored by t in both profiles"
+      },
+      "assumptions": [
+        "Supplied genesis is an admitted binding, with authenticated anchor and possession proofs.",
+        "Artifact anchor is proven and classical verification succeeds where required.",
+        "Supplied single-binding history is the relevant complete history for this model.",
+        "Companion validity is stipulated by the abstract vector; matching key is checked."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 3,
+      "case_name": "at activation, no companion",
+      "clauses": [
+        90,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        267
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "derived": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "exceptions": [
+        "Before B, a companion cannot confer authority even if valid under the genesis key."
+      ],
+      "genesis_anchor_after_cutoff": true,
+      "genesis_anchor_at_or_after_cutoff": true,
+      "inputs": {
+        "artifact": {
+          "anchor_time": 6000,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "profile": "pq_key_binding.v2",
+      "proposed_late_genesis_authority_denial": {
+        "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+        "decision_changes": false,
+        "decision_if_applied": "REJECT",
+        "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+        "status": "COUNTERFACTUAL_ONLY; exact rule and evidence not specified"
+      },
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "resolved": "late-genesis",
+      "rule_label_status": "Diagnostic projection, not a normative state or mandated string",
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 6000,
+      "vector_revision": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "vector_sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE",
+      "applicability": {
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C",
+        "late_genesis": "No admission condition relating A to C in the applicable text",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "Genesis anchored by t in both profiles"
+      },
+      "assumptions": [
+        "Supplied genesis is an admitted binding, with authenticated anchor and possession proofs.",
+        "Artifact anchor is proven and classical verification succeeds where required.",
+        "Supplied single-binding history is the relevant complete history for this model.",
+        "Companion validity is stipulated by the abstract vector; matching key is checked."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 4,
+      "case_name": "at activation, valid companion (the genesis anchored after C now governs)",
+      "clauses": [
+        90,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        267
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "derived": {
+        "decision": "ADMIT",
+        "rule": "valid_pq_companion"
+      },
+      "exceptions": [
+        "Before B, a companion cannot confer authority even if valid under the genesis key."
+      ],
+      "genesis_anchor_after_cutoff": true,
+      "genesis_anchor_at_or_after_cutoff": true,
+      "inputs": {
+        "artifact": {
+          "anchor_time": 6000,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "profile": "pq_key_binding.v1",
+      "proposed_late_genesis_authority_denial": {
+        "behavioral_impact": "DIFFERENT_DECISION",
+        "decision_changes": true,
+        "decision_if_applied": "REJECT",
+        "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+        "status": "COUNTERFACTUAL_ONLY; exact rule and evidence not specified"
+      },
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "rule": "valid_pq_companion"
+      },
+      "resolved": "late-genesis",
+      "rule_label_status": "Diagnostic projection, not a normative state or mandated string",
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 6000,
+      "vector_revision": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "vector_sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE",
+      "applicability": {
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C",
+        "late_genesis": "No admission condition relating A to C in the applicable text",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "Genesis anchored by t in both profiles"
+      },
+      "assumptions": [
+        "Supplied genesis is an admitted binding, with authenticated anchor and possession proofs.",
+        "Artifact anchor is proven and classical verification succeeds where required.",
+        "Supplied single-binding history is the relevant complete history for this model.",
+        "Companion validity is stipulated by the abstract vector; matching key is checked."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 4,
+      "case_name": "at activation, valid companion (the genesis anchored after C now governs)",
+      "clauses": [
+        90,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        267
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "derived": {
+        "decision": "ADMIT",
+        "rule": "valid_pq_companion"
+      },
+      "exceptions": [
+        "Before B, a companion cannot confer authority even if valid under the genesis key."
+      ],
+      "genesis_anchor_after_cutoff": true,
+      "genesis_anchor_at_or_after_cutoff": true,
+      "inputs": {
+        "artifact": {
+          "anchor_time": 6000,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "profile": "pq_key_binding.v2",
+      "proposed_late_genesis_authority_denial": {
+        "behavioral_impact": "DIFFERENT_DECISION",
+        "decision_changes": true,
+        "decision_if_applied": "REJECT",
+        "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+        "status": "COUNTERFACTUAL_ONLY; exact rule and evidence not specified"
+      },
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "rule": "valid_pq_companion"
+      },
+      "resolved": "late-genesis",
+      "rule_label_status": "Diagnostic projection, not a normative state or mandated string",
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 6000,
+      "vector_revision": "eb00621c24de47a8e714dcb5053cffb5d4c6b473",
+      "vector_sha256": "d690b8066ad084a31a0e17100445c0b278b82bb937c57a2d917caf3755e8547b"
+    }
+  ],
+  "summary": {
+    "candidate_routing": "Existing behavior under current text; freeze only after review and disposition.",
+    "cases": 4,
+    "comparison_counts": {
+      "IDENTICAL_RESULT": 8
+    },
+    "counterfactual_routing": "New profile if late-genesis authority is denied by a new normative rule.",
+    "profile_case_derivations": 8
+  },
+  "tree_membership": "Not independently checked by this reproducer"
+}
