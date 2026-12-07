@@ -1,0 +1,4191 @@
+{
+  "candidate_status": "UNFROZEN; not a new conformance suite",
+  "evidence_note": "Inference under stipulated completed checks, not an explicit per-case normative assignment. Frozen v1 convention corroborates it; diagnostics are not normative strings.",
+  "field_status": {
+    "decision": "Normative derivation; uppercase candidate representation",
+    "evidence": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text",
+    "resolution_reason": "Diagnostic projection; label not prescribed by the text (L193)",
+    "resolved": "Normative governing binding; vector name representation",
+    "rule": "Diagnostic projection; label not prescribed by the text"
+  },
+  "file_identity": "PASS: size, SHA-256, Git blob ID for both files",
+  "independence": "Prior exposure declared; independent calculation, not blind. All derivations precede comparison.",
+  "inputs": {
+    "candidate_vectors": {
+      "blob": "4159aebaaf04b6e9f3f31d5fa631e88fecebba37",
+      "bytes": 11482,
+      "commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "path": "examples/erc8373-d3-candidates/genesis-after-cutoff.candidates.json",
+      "repository": "babyblueviper1/invinoveritas",
+      "revision": 2,
+      "sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    "specification": {
+      "blob": "94438e879c9a90dca6d3808c85cc6c92e9c476d8",
+      "bytes": 59171,
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "ERCS/erc-8373.md",
+      "repository": "ethereum/ERCs",
+      "sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5"
+    }
+  },
+  "not_checked": [
+    "signatures",
+    "anchor proofs",
+    "binding admission",
+    "history completeness",
+    "actual enforcer behavior",
+    "Solidity",
+    "security of the rule",
+    "unlisted result fields"
+  ],
+  "record": "ERC-8373 D5: genesis boundary candidate revision 2",
+  "records": [
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 1,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "No governing binding; post-cutoff pre_baseline refusal (L134, L140, L259).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 5999,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [
+        "evidence",
+        "resolution_reason",
+        "resolved"
+      ],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "pre_baseline",
+      "t": 5999,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 1,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "No governing binding; post-cutoff pre_baseline refusal (L134, L140, L259).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 5999,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [
+        "evidence",
+        "resolution_reason",
+        "resolved"
+      ],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "pre_baseline",
+      "t": 5999,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 2,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "No governing binding; post-cutoff pre_baseline refusal (L134, L140, L259).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 5999,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [
+        "evidence",
+        "resolution_reason",
+        "resolved"
+      ],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "pre_baseline",
+      "t": 5999,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 2,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "No governing binding; post-cutoff pre_baseline refusal (L134, L140, L259).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 5999,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [
+        "evidence",
+        "resolution_reason",
+        "resolved"
+      ],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "pre_baseline",
+      "t": 5999,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 3,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "late-genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 6000,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [
+        "evidence",
+        "resolution_reason",
+        "resolved"
+      ],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 6000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 3,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "late-genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 6000,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [
+        "evidence",
+        "resolution_reason",
+        "resolved"
+      ],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 6000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 4,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "late-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 6000,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [
+        "evidence",
+        "resolution_reason",
+        "resolved"
+      ],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 6000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 2000,
+      "B": 6000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": 6000,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 4,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "late-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 6000,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "activated_at": 6000,
+            "binding_anchor_time": 2000,
+            "name": "late-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [
+        "evidence",
+        "resolution_reason",
+        "resolved"
+      ],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 6000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 5,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Pre-cutoff classical verification stipulated successful (L259-L260).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 999,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 999,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 5,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Pre-cutoff classical verification stipulated successful (L259-L260).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 999,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 999,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 6,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Pre-cutoff classical verification stipulated successful (L259-L260).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 999,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 999,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 6,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Pre-cutoff classical verification stipulated successful (L259-L260).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 999,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 999,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 1000,
+      "B": 1000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 7,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1000,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 1000,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 1000,
+      "B": 1000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 7,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1000,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 1000,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 1000,
+      "B": 1000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 8,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1000,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 1000,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 1000,
+      "B": 1000,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 8,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1000,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 1000,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 1001,
+      "B": 1001,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 9,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1001,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 1001,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1001,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 1001,
+      "B": 1001,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 9,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1001,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 1001,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1001,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 1001,
+      "B": 1001,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 10,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1001,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 1001,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1001,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 1001,
+      "B": 1001,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 10,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DIFFERENT_DECISION",
+          "decision_changes": true,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": true,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1001,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 1001,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1001,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 11,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1000,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 11,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1000,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 12,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1000,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 12,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1000,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1000,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 13,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1001,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1001,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 13,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": false,
+      "companion_key_matches": false,
+      "companion_present": false,
+      "companion_stipulated_valid": false,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "REJECT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Required companion is known absent or under the wrong key (L136, L140, L261).",
+      "derived": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "evidence_basis": "The applicable checks can be completed: absence of a required companion or lack of an in-force matching key is established. The requirement fails, rather than a check being unavailable. L263 does not apply; L265 supplies the vocabulary. Refuted is inferred by exclusion, not assigned explicitly for this case. L126 missing-evidence language concerns transitions, not this artifact cutoff check.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1001,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1001,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 14,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        146,
+        152,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1001,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v1",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1001,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    },
+    {
+      "A": 999,
+      "B": 999,
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "R": null,
+      "activated_at": null,
+      "alternative_readings": [],
+      "ambiguity_status": "NONE_IDENTIFIED_WITHIN_SCOPE_FOR_STATE_AND_DECISION",
+      "applicability": {
+        "activation": "B = A when activated_at is absent; otherwise max(A, activated_at)",
+        "future_binding_pre_baseline_exception_v2": "Not needed; A <= t",
+        "holder_date": "Absent; C_eff = C. The strict holder applicability boundary A < t is not the resolution boundary A <= t.",
+        "late_genesis": "No current admission condition comparing A to C",
+        "revocation_rotation_terminality": "No such records in supplied model",
+        "whole_chain_v1_or_as_of_v2": "A <= t, including A = t; genesis retained in both profiles"
+      },
+      "assumptions": [
+        "The single genesis is admitted, its anchor and possession proofs verified.",
+        "The artifact anchor is proven and classical verification succeeds where required.",
+        "The supplied single-binding history is sufficient and complete for this model.",
+        "Companion presence and validity are stipulated; key equality is evaluated."
+      ],
+      "behavioral_impact": "IDENTICAL_RESULT",
+      "case": 14,
+      "clauses": [
+        90,
+        126,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        152,
+        154,
+        156,
+        158,
+        162,
+        167,
+        169,
+        181,
+        183,
+        185,
+        187,
+        188,
+        191,
+        193,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        263,
+        265,
+        267,
+        295
+      ],
+      "companion_counts_under_in_force_key": true,
+      "companion_key_matches": true,
+      "companion_present": true,
+      "companion_stipulated_valid": true,
+      "comparison": {
+        "decision": {
+          "matches": true,
+          "status": "Normative derivation; uppercase candidate representation"
+        },
+        "evidence": {
+          "matches": true,
+          "status": "Inference from normative clauses, corroborated by frozen v1 convention; not an explicit per-case assignment in the text"
+        },
+        "resolution_reason": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text (L193)"
+        },
+        "resolved": {
+          "matches": true,
+          "status": "Normative governing binding; vector name representation"
+        },
+        "rule": {
+          "matches": true,
+          "status": "Diagnostic projection; label not prescribed by the text"
+        }
+      },
+      "counterfactuals": {
+        "A_ge_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        },
+        "A_gt_C": {
+          "behavioral_impact": "DECISION_UNCHANGED_OTHER_FIELDS_NOT_DEFINED",
+          "decision_changes": false,
+          "decision_if_applied": "ADMIT",
+          "genesis_authority_denied": false,
+          "normative_category": "NEW_NORMATIVE_BEHAVIOR",
+          "status": "COUNTERFACTUAL_ONLY; exact rule, evidence and resolution not specified"
+        }
+      },
+      "decision_basis": "Post-cutoff matching, stipulated valid companion under the in-force binding (L261).",
+      "derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "evidence_basis": "Successful required checks are stipulated; verified is the corresponding L265 evidence value.",
+      "exceptions": [
+        "Before B a valid companion under the genesis key cannot establish authority."
+      ],
+      "inputs": {
+        "artifact": {
+          "anchor_time": 1001,
+          "anchored": true,
+          "pq_companion": {
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "present": true,
+            "valid": true
+          }
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 999,
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 1000
+      },
+      "normative_category": "EXISTING_BEHAVIOR",
+      "not_compared_fields": [],
+      "profile": "pq_key_binding.v2",
+      "reported_current_rule_gives": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "valid_pq_companion"
+      },
+      "spec_commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "spec_sha256": "827575113c0eb11ba9bed4838ee2f7fc11a134c9e5ba2aeb23651e65ac103fc5",
+      "state": "in_force",
+      "t": 1001,
+      "vector_commit": "a41525c4459078c7b3816ef9fc31263ba1224e68",
+      "vector_revision": 2,
+      "vector_sha256": "5ecf2e56456886403ee39ba5778b1f758e1a58be2594d11e5dbf91547e34ab75"
+    }
+  ],
+  "summary": {
+    "candidate_routing": "Existing behavior under current text; freeze only after review and disposition.",
+    "cases": 14,
+    "comparison_counts": {
+      "IDENTICAL_RESULT": 28
+    },
+    "comparison_scope_counts": {
+      "five_fields": {
+        "compared": 20,
+        "matched": 20
+      },
+      "two_fields": {
+        "compared": 8,
+        "matched": 8
+      }
+    },
+    "counterfactual_changed_cases": {
+      "A_ge_C": {
+        "pq_key_binding.v1": [
+          4,
+          8,
+          10
+        ],
+        "pq_key_binding.v2": [
+          4,
+          8,
+          10
+        ]
+      },
+      "A_gt_C": {
+        "pq_key_binding.v1": [
+          4,
+          10
+        ],
+        "pq_key_binding.v2": [
+          4,
+          10
+        ]
+      }
+    },
+    "counterfactual_routing": "Either authority-denial rule changes a decision and requires a new profile.",
+    "field_comparison_counts": {
+      "decision": {
+        "compared": 28,
+        "matched": 28
+      },
+      "evidence": {
+        "compared": 20,
+        "matched": 20
+      },
+      "resolution_reason": {
+        "compared": 20,
+        "matched": 20
+      },
+      "resolved": {
+        "compared": 20,
+        "matched": 20
+      },
+      "rule": {
+        "compared": 28,
+        "matched": 28
+      }
+    },
+    "profile_case_derivations": 28,
+    "total_field_comparisons": 116,
+    "total_field_matches": 116
+  },
+  "tree_membership": "Checked separately; not verified by this reproducer"
+}

@@ -16,6 +16,7 @@ run says so.
 | 2026-12-06 | [joint set anchor at 977578](runs/2026-12-06-joint-set-anchor-977578/) | sebbi.pro/scitt-vectors/set, anchor-proofs.json 0f5711aa...19ee | 39 of 39 checks pass, header from own node |
 | 2026-12-06 | [ERC-8373 v1 cutoff derivation](runs/2026-12-06-erc-8373-v1-cutoff-derivation/) | ethereum/ERCs @ b9ec119 / cdffe6a | 12 added cases: 6 matches, 3 same decision with changed reason/evidence, 3 changed decisions under literal L151; [PR #2317](https://github.com/ethereum/ERCs/pull/2317) |
 | 2026-12-07 | [ERC-8373 genesis after cutoff derivation](runs/2026-12-07-erc-8373-genesis-after-cutoff-derivation/) | ethereum/ERCs @ 82c4965; babyblueviper1/invinoveritas @ eb00621 | Four unfrozen D3 candidates, both v1 and v2: 8/8 decision/rule matches; denying late-genesis authority changes case 4 |
+| 2026-12-07 | [ERC-8373 genesis boundary derivation (revision 2)](runs/2026-12-07-erc-8373-genesis-boundary-derivation/) | ethereum/ERCs @ 82c4965; babyblueviper1/invinoveritas @ a41525c | 14 unfrozen D3 candidates, v1/v2: 28/28 profile/case matches (116/116 fields); case 8 distinguishes A >= C from A > C |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 
