@@ -17,6 +17,7 @@ run says so.
 | 2026-12-06 | [ERC-8373 v1 cutoff derivation](runs/2026-12-06-erc-8373-v1-cutoff-derivation/) | ethereum/ERCs @ b9ec119 / cdffe6a | 12 added cases: 6 matches, 3 same decision with changed reason/evidence, 3 changed decisions under literal L151; [PR #2317](https://github.com/ethereum/ERCs/pull/2317) |
 | 2026-12-07 | [ERC-8373 genesis after cutoff derivation](runs/2026-12-07-erc-8373-genesis-after-cutoff-derivation/) | ethereum/ERCs @ 82c4965; babyblueviper1/invinoveritas @ eb00621 | Four unfrozen D3 candidates, both v1 and v2: 8/8 decision/rule matches; denying late-genesis authority changes case 4 |
 | 2026-12-07 | [ERC-8373 genesis boundary derivation (revision 2)](runs/2026-12-07-erc-8373-genesis-boundary-derivation/) | ethereum/ERCs @ 82c4965; babyblueviper1/invinoveritas @ a41525c | 14 unfrozen D3 candidates, v1/v2: 28/28 profile/case matches (116/116 fields); case 8 distinguishes A >= C from A > C |
+| 2026-12-07 | [ERC-8373 cutoff evidence derivation (#2330)](runs/2026-12-07-erc-8373-cutoff-evidence-derivation/) | ethereum/ERCs @ 7118dea / 82c4965 | 134/134 decision/evidence pairs; 30 in scope, 42 rejected outside scope; wording scope closed |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 

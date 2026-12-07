@@ -1,0 +1,5522 @@
+{
+  "causes": {
+    "admitted": {
+      "in_force_before": 39,
+      "pre_baseline_before": 19,
+      "valid_companion": 4
+    },
+    "outside": {
+      "activation_before_anchor": 5,
+      "activation_not_forward": 3,
+      "artifact_anchor_unavailable": 3,
+      "binding_anchor_unavailable": 3,
+      "chain_unavailable": 1,
+      "malformed_holder_cutoff": 6,
+      "revocation_before_activation": 15,
+      "unknown_profile": 6
+    },
+    "paragraph": {
+      "authority_revoked": 11,
+      "companion_absent": 10,
+      "companion_invalid": 1,
+      "companion_unchecked": 1,
+      "companion_wrong_key": 2,
+      "empty_chain": 2,
+      "pre_baseline_after": 3
+    }
+  },
+  "classification": {
+    "ambiguity": "SECOND_SENTENCE_SCOPE_CLOSED",
+    "category": "EXPLICITATION_OF_FROZEN_EXPECTATIONS",
+    "impact": "IDENTICAL_ON_FROZEN_INPUTS"
+  },
+  "counts": {
+    "admitted": 62,
+    "outside": 42,
+    "paragraph": 30
+  },
+  "effective_cutoff_needed": 7,
+  "matched": 134,
+  "pins": [
+    {
+      "blob": "66493101ec23a88f329ab786e488efc87aafefef",
+      "bytes": "59876",
+      "commit": "7118deaf902d25a05c71cbbd74e3ec4820d8e260",
+      "path": "ERCS/erc-8373.md",
+      "sha256": "303314b52442133fcc17ed5456d0fa08d14336f108a92a7fcf539157f2362c8a"
+    },
+    {
+      "blob": "16b568c3867557d7745f4b9611bdc780d4cbe3f9",
+      "bytes": "42287",
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "sha256": "9d1c778454343c2e1d2aeef493731b3e1ba9ee6e883a292d0b4075d6662e840e"
+    },
+    {
+      "blob": "06c4983d12620ad5b648a55b5d5fbc0afd0b0e17",
+      "bytes": "2709",
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "assets/erc-8373/pq-key-binding-v1.holder-cutoff-ignored-vectors.json",
+      "sha256": "3ffa18da9f74fafaece9aa3d7fe7f996425b18f8804e08540171912b261f802f"
+    },
+    {
+      "blob": "1bbf648b7f4deddca94d24c1868f9e1d5c8577bf",
+      "bytes": "5282",
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "assets/erc-8373/pq-key-binding-v1.revocation-vectors.json",
+      "sha256": "93ba4aa23aa30d46ced33832625eb7069ec34112497e275fa5fdfcc9a9f490f7"
+    },
+    {
+      "blob": "37d15f9dc519ecb07b333264480a9e0d3f3e06c6",
+      "bytes": "5686",
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "assets/erc-8373/pq-key-binding-v1.rotation-vectors.json",
+      "sha256": "7221aaa34c4b294f45e02d454ca9d0215cdc64c88a3fa6b92ed23ae21154305c"
+    },
+    {
+      "blob": "fa10b3160ec9797e0c7e4581d463c27c6c6c9668",
+      "bytes": "22659",
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "sha256": "658ad71c4ecdda2870da14163e4dc9f7bf6203c9806352dab3d60a819ac66037"
+    },
+    {
+      "blob": "2dcbd336d9b70008063dbbccdae5d9a6e3367053",
+      "bytes": "38423",
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "sha256": "60277db1632fd62478ffeaacfca19e2afd2c9540b9c6fef9ea715dbf90c33d79"
+    },
+    {
+      "blob": "d82ed1f20004400cc3edb0123e53ed04ef77d935",
+      "bytes": "6497",
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "assets/erc-8373/pq-key-binding-v2.revocation-order-vectors.json",
+      "sha256": "3596c74149d9bf58e2cf4f07550cf3c5287469d8eb6c58c5a87c32db3156b8df"
+    },
+    {
+      "blob": "a3c9f807bab8126a1874326b8c86083ab0440a2c",
+      "bytes": "4289",
+      "commit": "82c4965764958e97a2d8bcd67e347d8c964bd4f3",
+      "path": "assets/erc-8373/pq-key-binding.unknown-profile-vectors.json",
+      "sha256": "372fa8b2162128b4fa4546be781e190c034a5c98d720486b55d0332d11d3f258"
+    }
+  ],
+  "records": [
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 1,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1785500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 2,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1785500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 3,
+      "cause": "valid_companion",
+      "clauses": [
+        136,
+        263
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1790500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 4,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 1790500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 5,
+      "cause": "companion_invalid",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 1790500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 6,
+      "cause": "companion_wrong_key",
+      "clauses": [
+        140,
+        142,
+        263
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 1790500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 7,
+      "cause": "companion_unchecked",
+      "clauses": [
+        140,
+        263,
+        265
+      ],
+      "companion_present": true,
+      "companion_unchecked": true,
+      "decision": "REJECT",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 1790500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 8,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 1785000000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 9,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": 1786000000,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1785500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 10,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": 1786000000,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 1786500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 11,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 1785423298
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 12,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1785423299
+    },
+    {
+      "C": 1790000000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 13,
+      "cause": "chain_unavailable",
+      "clauses": [
+        259,
+        265
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "bindings=null",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 1785500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 14,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        },
+        {
+          "A": 1786000000,
+          "B": 1786000000,
+          "R": null,
+          "name": "kya-l4-successor"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1785700000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 15,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": 1786000000,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1785999999
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 16,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": 1786000000,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 1786000000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 17,
+      "cause": "empty_chain",
+      "clauses": [
+        140
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "empty_chain",
+      "t": 1785500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 18,
+      "cause": "activation_before_anchor",
+      "clauses": [
+        164,
+        167,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "activated_at < A",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 50
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 19,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 200,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 150
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 20,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 200,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 199
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 21,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 200,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 200
+    },
+    {
+      "C": 1790000000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 22,
+      "cause": "binding_anchor_unavailable",
+      "clauses": [
+        183,
+        259,
+        265
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "nonempty chain, no anchored binding",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 1785500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 23,
+      "cause": "binding_anchor_unavailable",
+      "clauses": [
+        183,
+        259,
+        265
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "nonempty chain, no anchored binding",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 150
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 24,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 200,
+          "B": 200,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 150
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 25,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 200,
+          "B": 200,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 200
+    },
+    {
+      "C": 1790000000,
+      "C_eff": 1790000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 26,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 200,
+          "B": 200,
+          "R": null,
+          "name": "kya-l4-successor"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 150
+    },
+    {
+      "C": 1780423299,
+      "C_eff": 1780423299,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 27,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 1780423298
+    },
+    {
+      "C": 1780423299,
+      "C_eff": 1780423299,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 28,
+      "cause": "pre_baseline_after",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "pre_baseline",
+      "t": 1780423299
+    },
+    {
+      "C": 1780423299,
+      "C_eff": 1780423299,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 29,
+      "cause": "pre_baseline_after",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "pre_baseline",
+      "t": 1784423299
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 30,
+      "cause": "pre_baseline_after",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 2000,
+          "B": 6000,
+          "R": null,
+          "name": "late-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "pre_baseline",
+      "t": 5000
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 31,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": 300,
+          "name": "baseline"
+        },
+        {
+          "A": 500,
+          "B": 500,
+          "R": null,
+          "name": "successor"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 400
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 32,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": 300,
+          "name": "baseline"
+        },
+        {
+          "A": 500,
+          "B": 500,
+          "R": null,
+          "name": "successor"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "successor",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1790000000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 33,
+      "cause": "artifact_anchor_unavailable",
+      "clauses": [
+        258,
+        265
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "anchored=false",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 1785000000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 34,
+      "cause": "artifact_anchor_unavailable",
+      "clauses": [
+        258,
+        265
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "anchored=false",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 1785500000
+    },
+    {
+      "C": 1790000000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 35,
+      "cause": "artifact_anchor_unavailable",
+      "clauses": [
+        258,
+        265
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "anchored=false",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 1790000500
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 36,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 20,
+          "R": 30,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 35
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 37,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 20,
+          "R": 30,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "rotation",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 38,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": 20,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 30
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 39,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": 20,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 19
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 40,
+      "cause": "activation_not_forward",
+      "clauses": [
+        167,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "B < predecessor B",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 500,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 200,
+          "B": 200,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 41,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 300,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 200,
+          "B": 300,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "rotation",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 300
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 42,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 25,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 43,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 24
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 44,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 25,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 35
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 45,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 25,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 46,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 15
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 47,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 48,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": 30,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 30
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 49,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": 30,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 45
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 50,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 30,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 29
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 51,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 30,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 30
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 52,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 20,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 17
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 53,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v1.cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 20,
+          "R": 15,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 20
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 1,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.holder-cutoff-ignored-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 2,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.holder-cutoff-ignored-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 1500
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 3,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.holder-cutoff-ignored-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 1,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.revocation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1786100000,
+          "B": 1786100000,
+          "R": 1787000000,
+          "name": "kya-example"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 1785000000
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 2,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.revocation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1786100000,
+          "B": 1786100000,
+          "R": 1787000000,
+          "name": "kya-example"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-example",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1786500000
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 3,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.revocation-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1786100000,
+          "B": 1786100000,
+          "R": 1787000000,
+          "name": "kya-example"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 1787000000
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 4,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.revocation-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1786100000,
+          "B": 1786100000,
+          "R": 1787000000,
+          "name": "kya-example"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 1788000000
+    },
+    {
+      "C": 1786400000,
+      "C_eff": 1786400000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 5,
+      "cause": "valid_companion",
+      "clauses": [
+        136,
+        263
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.revocation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1786100000,
+          "B": 1786100000,
+          "R": 1787000000,
+          "name": "kya-example"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-example",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1786500000
+    },
+    {
+      "C": 1786400000,
+      "C_eff": 1786400000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 6,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.revocation-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1786100000,
+          "B": 1786100000,
+          "R": 1787000000,
+          "name": "kya-example"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 1788000000
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 1,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.rotation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        },
+        {
+          "A": 1788000000,
+          "B": 1788000000,
+          "R": null,
+          "name": "kya-l4-rotation-1"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 1785000000
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 2,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.rotation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        },
+        {
+          "A": 1788000000,
+          "B": 1788000000,
+          "R": null,
+          "name": "kya-l4-rotation-1"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1785423299
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 3,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.rotation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        },
+        {
+          "A": 1788000000,
+          "B": 1788000000,
+          "R": null,
+          "name": "kya-l4-rotation-1"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1786500000
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 4,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.rotation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        },
+        {
+          "A": 1788000000,
+          "B": 1788000000,
+          "R": null,
+          "name": "kya-l4-rotation-1"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-rotation-1",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1788000000
+    },
+    {
+      "C": 1795000000,
+      "C_eff": 1795000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 5,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.rotation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        },
+        {
+          "A": 1788000000,
+          "B": 1788000000,
+          "R": null,
+          "name": "kya-l4-rotation-1"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-rotation-1",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1789000000
+    },
+    {
+      "C": 1787000000,
+      "C_eff": 1787000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 6,
+      "cause": "valid_companion",
+      "clauses": [
+        136,
+        263
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v1.rotation-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        },
+        {
+          "A": 1788000000,
+          "B": 1788000000,
+          "R": null,
+          "name": "kya-l4-rotation-1"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-rotation-1",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 1789000000
+    },
+    {
+      "C": 1787000000,
+      "C_eff": 1787000000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 7,
+      "cause": "companion_wrong_key",
+      "clauses": [
+        140,
+        142,
+        263
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v1.rotation-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 1785423299,
+          "B": 1785423299,
+          "R": null,
+          "name": "kya-l4-genesis"
+        },
+        {
+          "A": 1788000000,
+          "B": 1788000000,
+          "R": null,
+          "name": "kya-l4-rotation-1"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v1",
+      "resolved": "kya-l4-rotation-1",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 1789000000
+    },
+    {
+      "C": 1000,
+      "C_eff": 500,
+      "H": 500,
+      "applicable_holder_dates": [
+        500
+      ],
+      "basis": "input_derived",
+      "case": 1,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": true,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 2,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 500,
+      "H": 500,
+      "applicable_holder_dates": [
+        500
+      ],
+      "basis": "input_derived",
+      "case": 3,
+      "cause": "valid_companion",
+      "clauses": [
+        136,
+        263
+      ],
+      "companion_present": true,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": 2000,
+      "applicable_holder_dates": [
+        2000
+      ],
+      "basis": "input_derived",
+      "case": 4,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 900
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": 2000,
+      "applicable_holder_dates": [
+        2000
+      ],
+      "basis": "input_derived",
+      "case": 5,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": false,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 1500
+    },
+    {
+      "C": 1000,
+      "C_eff": 500,
+      "H": 500,
+      "applicable_holder_dates": [
+        500,
+        800
+      ],
+      "basis": "input_derived",
+      "case": 6,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": true,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 300,
+          "B": 300,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "rotation",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 500,
+      "H": 500,
+      "applicable_holder_dates": [
+        500
+      ],
+      "basis": "input_derived",
+      "case": 7,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 250
+    },
+    {
+      "C": 1000,
+      "C_eff": 700,
+      "H": 700,
+      "applicable_holder_dates": [
+        700
+      ],
+      "basis": "input_derived",
+      "case": 8,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": true,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 700,
+          "B": 700,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "rotation",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 800
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 9,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 700,
+          "B": 700,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "rotation",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 700
+    },
+    {
+      "C": 1000,
+      "C_eff": 700,
+      "H": 700,
+      "applicable_holder_dates": [
+        700
+      ],
+      "basis": "input_derived",
+      "case": 10,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": true,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 700,
+          "B": 700,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "rotation",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 800
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 11,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 650
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 12,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 700,
+          "B": 700,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "rotation",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 700
+    },
+    {
+      "C": 1000,
+      "C_eff": 500,
+      "H": 500,
+      "applicable_holder_dates": [
+        500
+      ],
+      "basis": "input_derived",
+      "case": 13,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": true,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 500,
+      "H": 500,
+      "applicable_holder_dates": [
+        500
+      ],
+      "basis": "input_derived",
+      "case": 14,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": true,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 500,
+      "H": 500,
+      "applicable_holder_dates": [
+        500
+      ],
+      "basis": "input_derived",
+      "case": 15,
+      "cause": "companion_absent",
+      "clauses": [
+        136,
+        140,
+        263
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": true,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": 300,
+          "name": "genesis"
+        },
+        {
+          "A": 300,
+          "B": 300,
+          "R": null,
+          "name": "successor"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "successor",
+      "scope": "paragraph",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 16,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": 300,
+          "name": "genesis"
+        },
+        {
+          "A": 300,
+          "B": 300,
+          "R": null,
+          "name": "successor"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "successor",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 17,
+      "cause": "malformed_holder_cutoff",
+      "clauses": [
+        160,
+        260
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "applicable holder_cutoff is not an integer",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "outside",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 18,
+      "cause": "malformed_holder_cutoff",
+      "clauses": [
+        160,
+        260
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "applicable holder_cutoff is not an integer",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "outside",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 19,
+      "cause": "malformed_holder_cutoff",
+      "clauses": [
+        160,
+        260
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "applicable holder_cutoff is not an integer",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "outside",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 20,
+      "cause": "malformed_holder_cutoff",
+      "clauses": [
+        160,
+        260
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "applicable holder_cutoff is not an integer",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "outside",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 21,
+      "cause": "malformed_holder_cutoff",
+      "clauses": [
+        160,
+        260
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "applicable holder_cutoff is not an integer",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "outside",
+      "state": "in_force",
+      "t": 600
+    },
+    {
+      "C": 1000,
+      "C_eff": 1000,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 22,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 650
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 23,
+      "cause": "malformed_holder_cutoff",
+      "clauses": [
+        160,
+        260
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "applicable holder_cutoff is not an integer",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.holder-cutoff-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 700,
+          "B": 700,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "rotation",
+      "scope": "outside",
+      "state": "in_force",
+      "t": 800
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 1,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 10
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 2,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 24
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 3,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 25,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 4,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 25,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 35
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 5,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 15
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 6,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 7,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": 30,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 30
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 8,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": 30,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 35
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 9,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": 30,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 45
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 10,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "rotation",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 45
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 11,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": false,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 40,
+          "R": 50,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 55
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 12,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 15
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 13,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 49
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 14,
+      "cause": "activation_before_anchor",
+      "clauses": [
+        164,
+        167,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "activated_at < A",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 50,
+          "B": 50,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 50
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 15,
+      "cause": "activation_before_anchor",
+      "clauses": [
+        164,
+        167,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "activated_at < A",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 50,
+          "B": 50,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 51
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 16,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 60,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 15
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 17,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 60,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 49
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 18,
+      "cause": "activation_not_forward",
+      "clauses": [
+        167,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "B < predecessor B",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 60,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 50,
+          "B": 55,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 50
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 19,
+      "cause": "activation_not_forward",
+      "clauses": [
+        167,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "B < predecessor B",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 60,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 50,
+          "B": 55,
+          "R": null,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 51
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 20,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 12
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 21,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 17
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 22,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 20,
+          "R": 15,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 20
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 23,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 10,
+          "B": 10,
+          "R": null,
+          "name": "genesis"
+        },
+        {
+          "A": 20,
+          "B": 20,
+          "R": 15,
+          "name": "rotation"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 24,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 50
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 25,
+      "cause": "activation_before_anchor",
+      "clauses": [
+        164,
+        167,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "activated_at < A",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 100
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 26,
+      "cause": "activation_before_anchor",
+      "clauses": [
+        164,
+        167,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "activated_at < A",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 100,
+          "B": 100,
+          "R": null,
+          "name": "kya-l4-genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 150
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 27,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 10
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 28,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 20,
+          "R": null,
+          "name": "genesis"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "genesis",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 29,
+      "cause": "binding_anchor_unavailable",
+      "clauses": [
+        183,
+        259,
+        265
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "nonempty chain, no anchored binding",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 10
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 30,
+      "cause": "empty_chain",
+      "clauses": [
+        140
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": false,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-asof-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "empty_chain",
+      "t": 10
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 1,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-order-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 25,
+          "name": "baseline"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 2,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-order-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 10
+    },
+    {
+      "C": 100,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 3,
+      "cause": "revocation_before_activation",
+      "clauses": [
+        166,
+        183
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "R < B and t >= max(A,R)",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-order-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 25,
+          "name": "baseline"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 30
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 4,
+      "cause": "pre_baseline_before",
+      "clauses": [
+        134,
+        140,
+        189,
+        261
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-order-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": null,
+          "name": "baseline"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "admitted",
+      "state": "pre_baseline",
+      "t": 25
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 5,
+      "cause": "authority_revoked",
+      "clauses": [
+        135,
+        140,
+        191,
+        193
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "effective_cutoff_needed": false,
+      "evidence": "refuted",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-order-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "refuted"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": 30,
+          "name": "baseline"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": null,
+      "scope": "paragraph",
+      "state": "authority_revoked",
+      "t": 30
+    },
+    {
+      "C": 100,
+      "C_eff": 100,
+      "H": null,
+      "applicable_holder_dates": [],
+      "basis": "input_derived",
+      "case": 6,
+      "cause": "in_force_before",
+      "clauses": [
+        136,
+        262
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "ADMIT",
+      "evidence": "verified",
+      "file": "assets/erc-8373/pq-key-binding-v2.revocation-order-vectors.json",
+      "frozen": {
+        "decision": "ADMIT",
+        "evidence": "verified"
+      },
+      "intervals": [
+        {
+          "A": 20,
+          "B": 30,
+          "R": null,
+          "name": "baseline"
+        }
+      ],
+      "match": true,
+      "profile": "pq_key_binding.v2",
+      "resolved": "baseline",
+      "scope": "admitted",
+      "state": "in_force",
+      "t": 35
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 1,
+      "cause": "unknown_profile",
+      "clauses": [
+        156,
+        259
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "unsupported fixture profile",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding.unknown-profile-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v3",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 400
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 2,
+      "cause": "unknown_profile",
+      "clauses": [
+        156,
+        259
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "unsupported fixture profile",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding.unknown-profile-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v20",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 400
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 3,
+      "cause": "unknown_profile",
+      "clauses": [
+        156,
+        259
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "unsupported fixture profile",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding.unknown-profile-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding.v0",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 400
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 4,
+      "cause": "unknown_profile",
+      "clauses": [
+        156,
+        259
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "unsupported fixture profile",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding.unknown-profile-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "pq_key_binding",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 400
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 5,
+      "cause": "unknown_profile",
+      "clauses": [
+        156,
+        259
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "unsupported fixture profile",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding.unknown-profile-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "   ",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 400
+    },
+    {
+      "C": 1000,
+      "C_eff": null,
+      "H": null,
+      "basis": "input_derived",
+      "case": 6,
+      "cause": "unknown_profile",
+      "clauses": [
+        156,
+        259
+      ],
+      "companion_present": false,
+      "companion_unchecked": false,
+      "decision": "REJECT",
+      "detail": "unsupported fixture profile",
+      "evidence": "unverifiable",
+      "file": "assets/erc-8373/pq-key-binding.unknown-profile-vectors.json",
+      "frozen": {
+        "decision": "REJECT",
+        "evidence": "unverifiable"
+      },
+      "intervals": [],
+      "match": true,
+      "profile": "",
+      "resolved": null,
+      "scope": "outside",
+      "state": null,
+      "t": 400
+    }
+  ],
+  "synthetic_scope_summary": {
+    "historical_conflicts": 8,
+    "scoped_applications": 2,
+    "scoped_conflicts": 0,
+    "scoped_head": "7118deaf902d25a05c71cbbd74e3ec4820d8e260",
+    "unqualified_head": "9fb243579b3e44ae8de88ed3bbc16dafb01e9f94"
+  },
+  "synthetic_scope_witnesses": [
+    {
+      "evidence_conflict": true,
+      "name": "pre_baseline_after",
+      "ordered_reading": {
+        "C": 5,
+        "C_eff": 5,
+        "H": null,
+        "applicable_holder_dates": [],
+        "basis": "input_derived",
+        "cause": "pre_baseline_after",
+        "clauses": [
+          134,
+          140,
+          189,
+          261
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "intervals": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "name": "genesis"
+          }
+        ],
+        "profile": "pq_key_binding.v1",
+        "resolved": null,
+        "scope": "paragraph",
+        "state": "pre_baseline",
+        "t": 10
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": null,
+      "scoped_second_sentence_applies": false,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": true,
+      "name": "pre_baseline_after",
+      "ordered_reading": {
+        "C": 5,
+        "C_eff": 5,
+        "H": null,
+        "applicable_holder_dates": [],
+        "basis": "input_derived",
+        "cause": "pre_baseline_after",
+        "clauses": [
+          134,
+          140,
+          189,
+          261
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "intervals": [],
+        "profile": "pq_key_binding.v2",
+        "resolved": null,
+        "scope": "paragraph",
+        "state": "pre_baseline",
+        "t": 10
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": null,
+      "scoped_second_sentence_applies": false,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": true,
+      "name": "authority_revoked",
+      "ordered_reading": {
+        "C": 100,
+        "C_eff": 100,
+        "H": null,
+        "applicable_holder_dates": [],
+        "basis": "input_derived",
+        "cause": "authority_revoked",
+        "clauses": [
+          135,
+          140,
+          191,
+          193
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "intervals": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 30,
+            "name": "genesis"
+          }
+        ],
+        "profile": "pq_key_binding.v1",
+        "resolved": null,
+        "scope": "paragraph",
+        "state": "authority_revoked",
+        "t": 30
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": null,
+      "scoped_second_sentence_applies": false,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": true,
+      "name": "authority_revoked",
+      "ordered_reading": {
+        "C": 100,
+        "C_eff": 100,
+        "H": null,
+        "applicable_holder_dates": [],
+        "basis": "input_derived",
+        "cause": "authority_revoked",
+        "clauses": [
+          135,
+          140,
+          191,
+          193
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "intervals": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 30,
+            "name": "genesis"
+          }
+        ],
+        "profile": "pq_key_binding.v2",
+        "resolved": null,
+        "scope": "paragraph",
+        "state": "authority_revoked",
+        "t": 30
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": null,
+      "scoped_second_sentence_applies": false,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": true,
+      "name": "empty_chain",
+      "ordered_reading": {
+        "C": 100,
+        "C_eff": null,
+        "H": null,
+        "basis": "input_derived",
+        "cause": "empty_chain",
+        "clauses": [
+          140
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "intervals": [],
+        "profile": "pq_key_binding.v1",
+        "resolved": null,
+        "scope": "paragraph",
+        "state": "empty_chain",
+        "t": 30
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": null,
+      "scoped_second_sentence_applies": false,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": true,
+      "name": "empty_chain",
+      "ordered_reading": {
+        "C": 100,
+        "C_eff": null,
+        "H": null,
+        "basis": "input_derived",
+        "cause": "empty_chain",
+        "clauses": [
+          140
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "intervals": [],
+        "profile": "pq_key_binding.v2",
+        "resolved": null,
+        "scope": "paragraph",
+        "state": "empty_chain",
+        "t": 30
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": null,
+      "scoped_second_sentence_applies": false,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": true,
+      "name": "in_force_before",
+      "ordered_reading": {
+        "C": 100,
+        "C_eff": 100,
+        "H": null,
+        "applicable_holder_dates": [],
+        "basis": "input_derived",
+        "cause": "in_force_before",
+        "clauses": [
+          136,
+          262
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "intervals": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "name": "genesis"
+          }
+        ],
+        "profile": "pq_key_binding.v1",
+        "resolved": "genesis",
+        "scope": "admitted",
+        "state": "in_force",
+        "t": 25
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": null,
+      "scoped_second_sentence_applies": false,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": true,
+      "name": "in_force_before",
+      "ordered_reading": {
+        "C": 100,
+        "C_eff": 100,
+        "H": null,
+        "applicable_holder_dates": [],
+        "basis": "input_derived",
+        "cause": "in_force_before",
+        "clauses": [
+          136,
+          262
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "intervals": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "name": "genesis"
+          }
+        ],
+        "profile": "pq_key_binding.v2",
+        "resolved": "genesis",
+        "scope": "admitted",
+        "state": "in_force",
+        "t": 25
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": null,
+      "scoped_second_sentence_applies": false,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": false,
+      "name": "in_force_after",
+      "ordered_reading": {
+        "C": 25,
+        "C_eff": 25,
+        "H": null,
+        "applicable_holder_dates": [],
+        "basis": "input_derived",
+        "cause": "companion_unchecked",
+        "clauses": [
+          140,
+          263,
+          265
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "intervals": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "name": "genesis"
+          }
+        ],
+        "profile": "pq_key_binding.v1",
+        "resolved": "genesis",
+        "scope": "paragraph",
+        "state": "in_force",
+        "t": 25
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": "unverifiable",
+      "scoped_second_sentence_applies": true,
+      "unqualified_second_sentence": "unverifiable"
+    },
+    {
+      "evidence_conflict": false,
+      "name": "in_force_after",
+      "ordered_reading": {
+        "C": 25,
+        "C_eff": 25,
+        "H": null,
+        "applicable_holder_dates": [],
+        "basis": "input_derived",
+        "cause": "companion_unchecked",
+        "clauses": [
+          140,
+          263,
+          265
+        ],
+        "companion_present": true,
+        "companion_unchecked": true,
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "intervals": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "name": "genesis"
+          }
+        ],
+        "profile": "pq_key_binding.v2",
+        "resolved": "genesis",
+        "scope": "paragraph",
+        "state": "in_force",
+        "t": 25
+      },
+      "scoped_evidence_conflict": false,
+      "scoped_second_sentence": "unverifiable",
+      "scoped_second_sentence_applies": true,
+      "unqualified_second_sentence": "unverifiable"
+    }
+  ],
+  "total": 134,
+  "unchecked_admitted": 0
+}
