@@ -30,6 +30,7 @@ the maintainer.
 |---|---|---|---|
 | 2026-12-05 | cti_collision triad (s1, s2, s3) for Open Issue 9 of draft-mih-scitt-common-layer-00 | [titan-capital-forensics/scitt-common-layer-interop#2](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/2), merged as b139a34 | maintainer's Python and Rust verifiers at d547db9 |
 | 2026-12-07 | Signed carrier-placement pair for Section 6 of draft-mih-scitt-common-layer-00 (two COSE_Sign1 statements for two cases of a list fixture) | [titan-capital-forensics/scitt-common-layer-interop#3](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/3), merged as eaadc40 | maintainer's Python and Rust verifiers at 4d938cc |
+| 2026-12-07 | Signed carrier-placement vectors for the remaining six cases of the same fixture (six COSE_Sign1 statements, one of them a COSE Hash Envelope) | [titan-capital-forensics/scitt-common-layer-interop#4](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/4), open at 679f914 | pending review |
 
 License: MIT, see `LICENSE`.
 
