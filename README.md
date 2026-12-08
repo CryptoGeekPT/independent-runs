@@ -19,6 +19,7 @@ run says so.
 | 2026-12-07 | [ERC-8373 genesis boundary derivation (revision 2)](runs/2026-12-07-erc-8373-genesis-boundary-derivation/) | ethereum/ERCs @ 82c4965; babyblueviper1/invinoveritas @ a41525c | 14 unfrozen D3 candidates, v1/v2: 28/28 profile/case matches (116/116 fields); case 8 distinguishes A >= C from A > C |
 | 2026-12-07 | [ERC-8373 cutoff evidence derivation (#2330)](runs/2026-12-07-erc-8373-cutoff-evidence-derivation/) | ethereum/ERCs @ 7118dea / 82c4965 | 134/134 decision/evidence pairs; 30 in scope, 42 rejected outside scope; wording scope closed |
 | 2026-12-08 | [ERC-8373 custody derivation (#2338)](runs/2026-12-08-erc-8373-custody-derivation/) | ethereum/ERCs @ d49809f / 26d98cf; ERC-8547 draft @ 2b2afea | 12/12 v1 cases, 60/60 fields; 12/12 informative authority; identity and cross-PR reconciliation open |
+| 2026-12-08 | [ERC-8373 terminal transfers (#2339)](runs/2026-12-08-erc-8373-terminal-transfer-derivation/) | ethereum/ERCs @ b135281f / 26d98cf; #2338 @ d49809f | 13/13 modeled pairs; succession, signer, finality and hold scope open |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 

@@ -1,0 +1,1403 @@
+{
+  "changed_decisions": {
+    "historical_literal_no_authority_check": [
+      3,
+      4,
+      7,
+      9,
+      12
+    ],
+    "ignore_authority": [
+      7,
+      9
+    ],
+    "ignore_transfer_order": [
+      9
+    ],
+    "position_instead_of_anchor_time": [
+      11
+    ]
+  },
+  "changed_pairs": {
+    "historical_literal_no_authority_check": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      11,
+      12
+    ],
+    "ignore_authority": [
+      6,
+      7,
+      9,
+      10
+    ],
+    "ignore_transfer_order": [
+      9,
+      10
+    ],
+    "position_instead_of_anchor_time": [
+      11
+    ]
+  },
+  "cross_pr_cases": [
+    {
+      "binding_count": 1,
+      "binding_name": "buyer-genesis",
+      "candidate_a": "not derivable: predecessor, continuity and inherited state missing",
+      "candidate_b": "one stipulated genesis; separate admission not proved",
+      "expected_decision": "ADMIT",
+      "expected_resolved": "buyer-genesis",
+      "index": 8,
+      "predecessor_present": false,
+      "subject_present": false
+    },
+    {
+      "binding_count": 1,
+      "binding_name": "buyer-genesis",
+      "candidate_a": "not derivable: predecessor, continuity and inherited state missing",
+      "candidate_b": "one stipulated genesis; separate admission not proved",
+      "expected_decision": "REJECT",
+      "expected_resolved": "buyer-genesis",
+      "index": 11,
+      "predecessor_present": false,
+      "subject_present": false
+    }
+  ],
+  "head_delta": {
+    "changed_lines": [
+      270,
+      278
+    ],
+    "cross_pr_commit": "d49809feab495cefec2a4f4d8b2e10f4ec459290",
+    "current_commit": "b135281f7e5e196be69ca6a29bda54108f34740f",
+    "previous_commit": "e89d4aa0cacea03134da02be5cf220c68f5cf254",
+    "unchanged_previous_blob_ids": {
+      "head/README.md": "4f26086bf36c1cb433b84d146d3b3c5878d0e37c",
+      "head/pq-key-binding-v1.terminal-transfer-vectors.json": "93d08aa8a032142dce27a86dde87096fdc638af5",
+      "head/recovery-classes-vectors.json": "b89114536e963cb9bf0c084297b847cba10e670f",
+      "head/recovery-d5-transition-vectors.json": "03a20af6bfbdafe64def89f2eed12e8e97788f92"
+    }
+  },
+  "historical_literal_reference_only": true,
+  "matched_model_cases": 13,
+  "matched_model_fields": 26,
+  "owner_auth_reference_cases": [
+    {
+      "case_id": "kill_valid_terminated (owner)",
+      "frozen_verdict": "terminated",
+      "literal_status": "authority unavailable; cannot establish termination",
+      "mode": "classify"
+    },
+    {
+      "case_id": "kill_valid_terminated (incident)",
+      "frozen_verdict": "terminated",
+      "literal_status": "authority unavailable; cannot establish termination",
+      "mode": "classify"
+    },
+    {
+      "case_id": "kill_falsify_surviving_epoch (NOT a rotation)",
+      "frozen_verdict": "rejected",
+      "literal_status": "authority unavailable; cannot establish termination",
+      "mode": "classify"
+    },
+    {
+      "case_id": "kill_falsify_unknown_subtype",
+      "frozen_verdict": "rejected",
+      "literal_status": "authority unavailable; cannot establish termination",
+      "mode": "classify"
+    },
+    {
+      "case_id": "bind_after_terminal_owner__ABSOLUTE_reject",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_after_terminal_incident_unlifted__reject",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_after_terminal_incident_LIFTED_by_seed_rotation__admit",
+      "frozen_verdict": "bind_admit",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_after_terminal_incident_perAgent_rotation_does_NOT_lift__reject",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_after_terminal_incident_INVALID_seed_rotation_does_NOT_lift__reject",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_after_terminal_owner_VALID_seed_rotation_does_NOT_lift__reject",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_BETWEEN_kill_and_lift__reject (lift is forward-acting, not retroactive)",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_SAME_TIME_as_terminal_owner__reject (D5 inclusive, F15)",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_SAME_TIME_as_terminal_incident__reject (D5 inclusive, F15)",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_SAME_TIME_as_lifting_seed_rotation__reject (D5 strict t_r < t_b)",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "seed_rotation_SAME_TIME_as_incident_does_NOT_lift__reject (D5 strict t_i < t_r)",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    },
+    {
+      "case_id": "bind_after_terminal_UNKNOWN_subtype__reject (D5 6b)",
+      "frozen_verdict": "bind_reject",
+      "literal_decision": "refuse",
+      "literal_evidence": "unverifiable",
+      "literal_status": "hold at step 1 if treated as successor",
+      "mode": "bind_gate"
+    }
+  ],
+  "records": [
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "ignore_authority": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "ignore_transfer_order": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "admit",
+          "evidence": "verified"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "step": "terminal steps clear; step 8 not exercised",
+        "terminals": []
+      },
+      "expected": {
+        "decision": "admit",
+        "evidence": "verified"
+      },
+      "index": 0,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "step": "7a",
+        "terminals": [
+          {
+            "applies_by_model": true,
+            "authority": "verified",
+            "kind": "terminal_incident",
+            "lifted": false,
+            "order_against_transfer": "before"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "refuted"
+      },
+      "index": 1,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "step": "7a",
+        "terminals": [
+          {
+            "applies_by_model": true,
+            "authority": "verified",
+            "kind": "terminal_incident",
+            "lifted": false,
+            "order_against_transfer": "before"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "refuted"
+      },
+      "index": 2,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "ignore_transfer_order": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "admit",
+          "evidence": "verified"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "step": "terminal steps clear; step 8 not exercised",
+        "terminals": [
+          {
+            "applies_by_model": true,
+            "authority": "verified",
+            "kind": "terminal_incident",
+            "lifted": true,
+            "order_against_transfer": "before"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "admit",
+        "evidence": "verified"
+      },
+      "index": 3,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "ignore_transfer_order": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "admit",
+          "evidence": "verified"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "step": "7 stipulated recovery",
+        "terminals": [
+          {
+            "applies_by_model": true,
+            "authority": "verified",
+            "kind": "terminal_incident",
+            "lifted": false,
+            "order_against_transfer": "before"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "admit",
+        "evidence": "verified"
+      },
+      "index": 4,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "step": "6a",
+        "terminals": [
+          {
+            "applies_by_model": true,
+            "authority": "verified",
+            "kind": "terminal_owner",
+            "lifted": false,
+            "order_against_transfer": "before"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "refuted"
+      },
+      "index": 5,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "step": "1",
+        "terminals": [
+          {
+            "applies_by_model": null,
+            "authority": "unverifiable",
+            "kind": "terminal_owner",
+            "lifted": false,
+            "order_against_transfer": "after"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "unverifiable"
+      },
+      "index": 6,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "admit",
+          "evidence": "verified"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "step": "terminal steps clear; step 8 not exercised",
+        "terminals": [
+          {
+            "applies_by_model": null,
+            "authority": "refuted",
+            "kind": "terminal_owner",
+            "lifted": false,
+            "order_against_transfer": "after"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "admit",
+        "evidence": "verified"
+      },
+      "index": 7,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "step": "6a",
+        "terminals": [
+          {
+            "applies_by_model": true,
+            "authority": "verified",
+            "kind": "terminal_owner",
+            "lifted": false,
+            "order_against_transfer": "before"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "refuted"
+      },
+      "index": 8,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "admit",
+          "evidence": "verified"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "step": "terminal steps clear; step 8 not exercised",
+        "terminals": [
+          {
+            "applies_by_model": null,
+            "authority": "refuted",
+            "kind": "terminal_owner",
+            "lifted": false,
+            "order_against_transfer": "after"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "admit",
+        "evidence": "verified"
+      },
+      "index": 9,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "step": "1",
+        "terminals": [
+          {
+            "applies_by_model": null,
+            "authority": "unverifiable",
+            "kind": "terminal_owner",
+            "lifted": false,
+            "order_against_transfer": "incomparable"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "unverifiable"
+      },
+      "index": 10,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "ignore_transfer_order": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "admit",
+          "evidence": "verified"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "step": "6a",
+        "terminals": [
+          {
+            "applies_by_model": true,
+            "authority": "verified",
+            "kind": "terminal_owner",
+            "lifted": false,
+            "order_against_transfer": "after"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "refuted"
+      },
+      "index": 11,
+      "match": true
+    },
+    {
+      "counterfactuals": {
+        "historical_literal_no_authority_check": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "ignore_authority": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "ignore_transfer_order": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "position_instead_of_anchor_time": {
+          "decision": "admit",
+          "evidence": "verified"
+        }
+      },
+      "derived": {
+        "authentication_derived": false,
+        "full_admission_derived": false,
+        "result": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "step": "terminal steps clear; step 8 not exercised",
+        "terminals": [
+          {
+            "applies_by_model": false,
+            "authority": "verified",
+            "kind": "terminal_owner",
+            "lifted": false,
+            "order_against_transfer": "after"
+          }
+        ]
+      },
+      "expected": {
+        "decision": "admit",
+        "evidence": "verified"
+      },
+      "index": 12,
+      "match": true
+    }
+  ],
+  "transition_reference": [
+    {
+      "case_id": "d5_01_normal_rotation",
+      "history": "verified",
+      "reference_evidence": "verified",
+      "reference_verdict": "bind_admit",
+      "subject": "registry:8",
+      "terminals": [],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_02_valid_incident_recovery",
+      "history": "verified",
+      "reference_evidence": "verified",
+      "reference_verdict": "bind_admit",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_03_absolute_retirement",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_owner"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_04_older_ancestor",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_05_same_time_terminal",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_06_incident_without_recovery",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_07_per_agent_recovery_scope",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_08_recovery_before_termination",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_09_recovery_at_termination",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_10_recovery_at_binding_time",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_11_later_incident_invalidates_lift",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        },
+        {
+          "anchor": 1875,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_12_stale_fleet_epoch",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_13_reused_epoch",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_14_subject_mismatch",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_15_predecessor_mismatch",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_16_substituted_key",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_17_substituted_algorithm",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_18_unauthorized_recovery_issuer",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_19_missing_recovery_authority_evidence",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_20_missing_commitment_proof",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_21_false_commitment_proof",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_22_unproven_recovery_anchor",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_23_unproven_terminal_history",
+      "history": "unverifiable",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_24_missing_possession_proof",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_25_bad_possession_signature",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_26_recovery_misclassified_as_ordinary",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_27_missing_normal_authority",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_28_invalid_canonical_form",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_29_unknown_terminal_class",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "unknown"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_30_sequential_replay",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_31_normal_rotation_after_recovery",
+      "history": "verified",
+      "reference_evidence": "verified",
+      "reference_verdict": "bind_admit",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_32_later_incident_reimposes_restriction",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_33_p1_unproven_binding_anchor_equal_tip",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_34_p2_unproven_recovery_anchor_equal_incident",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_35_unproven_authority_wrong_scope",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_36_unproven_commitment_wrong_key",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_37_unproven_recovery_stale_epoch",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_38_proven_binding_anchor_equal_tip",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_39_proven_recovery_anchor_equal_incident",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_40_proven_authority_wrong_scope",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_41_proven_commitment_wrong_key",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_42_proven_recovery_stale_epoch",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_43_absolute_retirement_ignores_irrelevant_recovery",
+      "history": "verified",
+      "reference_evidence": "refuted",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_owner"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_44_unproven_binding_anchor_wrong_predecessor",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_45_unproven_commitment_wrong_algorithm",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    },
+    {
+      "case_id": "d5_46_unproven_commitment_wrong_predecessor",
+      "history": "verified",
+      "reference_evidence": "unverifiable",
+      "reference_verdict": "bind_reject",
+      "subject": "registry:8",
+      "terminals": [
+        {
+          "anchor": 1800,
+          "kind": "terminal_incident"
+        }
+      ],
+      "tip": "old-binding"
+    }
+  ]
+}
