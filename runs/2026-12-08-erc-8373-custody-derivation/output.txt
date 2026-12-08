@@ -1,0 +1,1087 @@
+{
+  "aligned_8547_rule_references": {
+    "asset_readme": true,
+    "specification": true,
+    "vector_description": true
+  },
+  "base_commit": "26d98cf60817ded11bf7a2fe56b964071fca908d",
+  "case_count": 12,
+  "closed_reservations": [
+    "L204_contract_address_scope",
+    "8547_stale_reference_wording"
+  ],
+  "diff": {
+    "asset_readme_base_reconstructed_byte_identically": true,
+    "base_reconstructed_byte_identically": true,
+    "informative_reference_delta_hunks": [
+      [
+        "insert",
+        311,
+        310,
+        311,
+        323
+      ],
+      [
+        "replace",
+        350,
+        350,
+        363,
+        367
+      ],
+      [
+        "replace",
+        487,
+        487,
+        504,
+        506
+      ]
+    ],
+    "informative_reference_rule_unchanged": true,
+    "only_additions": true,
+    "ownership_section_lines": [
+      198,
+      204
+    ],
+    "previous_asset_readme_only_reference_changed": true,
+    "previous_head_changed_lines": [
+      202,
+      204
+    ],
+    "table_row_line": 333
+  },
+  "field_status": {
+    "decision": "normative_conditional",
+    "evidence": "reasoned_projection_under_stipulated_checks_and_cutoff",
+    "resolution_reason": "diagnostic_projection",
+    "resolved": "normative_binding_fixture_name",
+    "rule": "diagnostic_projection"
+  },
+  "head_commit": "d49809feab495cefec2a4f4d8b2e10f4ec459290",
+  "informative_commit": "2b2afea0c990c8adeba5e7ac2ec7d89215b8b60b",
+  "previous_cases_unchanged": true,
+  "previous_head_commit": "44f18e30886c0dc4ad782aef4601c380fca5deb2",
+  "prior_exposure": "expected_results_and_third_party_reviews_previously_visible; not blinded",
+  "profile": "pq_key_binding.v1/cutoff-enforcement",
+  "records": [
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-genesis",
+          "rule": "anchored_before_cutoff"
+        },
+        "state": "in_force",
+        "t": 1500
+      },
+      "index_zero_based": 0,
+      "informative_8547": {
+        "A": 1000,
+        "B": 1000,
+        "authority": true,
+        "binding": "seller-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": 2000,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "within_authority_interval",
+        "t": 1500
+      },
+      "informative_expected": true,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": false,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "transfer_as_revocation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolved": "seller-genesis",
+        "state": "in_force",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-genesis",
+          "rule": "valid_pq_companion"
+        },
+        "state": "in_force",
+        "t": 2000
+      },
+      "index_zero_based": 1,
+      "informative_8547": {
+        "A": 1000,
+        "B": 1000,
+        "authority": false,
+        "binding": "seller-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": 2000,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "ended_by_transfer",
+        "t": 2000
+      },
+      "informative_expected": false,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": true,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolved": null,
+        "state": "authority_revoked",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-genesis",
+          "rule": "valid_pq_companion"
+        },
+        "state": "in_force",
+        "t": 2500
+      },
+      "index_zero_based": 2,
+      "informative_8547": {
+        "A": 1000,
+        "B": 1000,
+        "authority": false,
+        "binding": "seller-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": 2000,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "ended_by_transfer",
+        "t": 2500
+      },
+      "informative_expected": false,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": true,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolved": null,
+        "state": "authority_revoked",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-genesis",
+          "rule": "valid_pq_companion"
+        },
+        "state": "in_force",
+        "t": 3200
+      },
+      "index_zero_based": 3,
+      "informative_8547": {
+        "A": 1000,
+        "B": 1000,
+        "authority": false,
+        "binding": "seller-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": 2000,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "ended_by_transfer",
+        "t": 3200
+      },
+      "informative_expected": false,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": true,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolved": null,
+        "state": "authority_revoked",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-rebind",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-rebind",
+        "rule": "valid_pq_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          },
+          {
+            "A": 3500,
+            "B": 3500,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-rebind",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-rebind",
+          "rule": "valid_pq_companion"
+        },
+        "state": "in_force",
+        "t": 3500
+      },
+      "index_zero_based": 4,
+      "informative_8547": {
+        "A": 3500,
+        "B": 3500,
+        "authority": true,
+        "binding": "seller-rebind",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": null,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "within_authority_interval",
+        "t": 3500
+      },
+      "informative_expected": true,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": false,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-rebind",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolved": "seller-rebind",
+        "state": "in_force",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-rebind",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-rebind",
+        "rule": "valid_pq_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          },
+          {
+            "A": 3500,
+            "B": 3500,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-rebind",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-rebind",
+          "rule": "valid_pq_companion"
+        },
+        "state": "in_force",
+        "t": 4000
+      },
+      "index_zero_based": 5,
+      "informative_8547": {
+        "A": 3500,
+        "B": 3500,
+        "authority": true,
+        "binding": "seller-rebind",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": null,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "within_authority_interval",
+        "t": 4000
+      },
+      "informative_expected": true,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": false,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-rebind",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolved": "seller-rebind",
+        "state": "in_force",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-genesis",
+          "rule": "valid_pq_companion"
+        },
+        "state": "in_force",
+        "t": 2500
+      },
+      "index_zero_based": 6,
+      "informative_8547": {
+        "A": 1000,
+        "B": 1000,
+        "authority": true,
+        "binding": "seller-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": null,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "within_authority_interval",
+        "t": 2500
+      },
+      "informative_expected": true,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": false,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolved": "seller-genesis",
+        "state": "in_force",
+        "synthetic_revocations": {}
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-genesis",
+          "rule": "valid_pq_companion"
+        },
+        "state": "in_force",
+        "t": 3200
+      },
+      "index_zero_based": 7,
+      "informative_8547": {
+        "A": 1000,
+        "B": 1000,
+        "authority": false,
+        "binding": "seller-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": 2000,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "ended_by_transfer",
+        "t": 3200
+      },
+      "informative_expected": false,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": true,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolved": null,
+        "state": "authority_revoked",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "buyer-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "buyer-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 3000,
+            "B": 3000,
+            "classical": "0xb0e70000000000000000000000000000000000b1",
+            "name": "buyer-genesis",
+            "pq": "b07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07e"
+          }
+        ],
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "buyer-genesis",
+          "rule": "valid_pq_companion"
+        },
+        "state": "in_force",
+        "t": 3200
+      },
+      "index_zero_based": 8,
+      "informative_8547": {
+        "A": 3000,
+        "B": 3000,
+        "authority": true,
+        "binding": "buyer-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": true,
+        "first_transfer_away_after_anchor": null,
+        "owner_at_binding_anchor": "0xb0e70000000000000000000000000000000000b1",
+        "reason": "within_authority_interval",
+        "t": 3200
+      },
+      "informative_expected": true,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": false,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "buyer-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolved": "buyer-genesis",
+        "state": "in_force",
+        "synthetic_revocations": {}
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "REJECT",
+          "evidence": "refuted",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-genesis",
+          "rule": "post_cutoff_no_valid_companion"
+        },
+        "state": "in_force",
+        "t": 2500
+      },
+      "index_zero_based": 9,
+      "informative_8547": {
+        "A": 1000,
+        "B": 1000,
+        "authority": false,
+        "binding": "seller-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": 2000,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "ended_by_transfer",
+        "t": 2500
+      },
+      "informative_expected": false,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": false,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolved": null,
+        "state": "authority_revoked",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 1000,
+            "B": 1000,
+            "classical": "0x5e11e40000000000000000000000000000000a01",
+            "name": "seller-genesis",
+            "pq": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b"
+          }
+        ],
+        "result": {
+          "decision": "REJECT",
+          "evidence": "refuted",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "seller-genesis",
+          "rule": "post_cutoff_no_valid_companion"
+        },
+        "state": "in_force",
+        "t": 2500
+      },
+      "index_zero_based": 10,
+      "informative_8547": {
+        "A": 1000,
+        "B": 1000,
+        "authority": false,
+        "binding": "seller-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": false,
+        "first_transfer_away_after_anchor": 2000,
+        "owner_at_binding_anchor": "0x5e11e40000000000000000000000000000000a01",
+        "reason": "ended_by_transfer",
+        "t": 2500
+      },
+      "informative_expected": false,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": false,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "seller-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolved": null,
+        "state": "authority_revoked",
+        "synthetic_revocations": {
+          "seller-genesis": 2000
+        }
+      }
+    },
+    {
+      "accept_any_key": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "buyer-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "classification": {
+        "ambiguity": "NONE_FOR_STIPULATED_RESOLUTION_AND_DECISION",
+        "applicability": "admitted_authenticated_chain_and_stipulated_checks",
+        "behavioral_impact": "IDENTICAL_ON_MODELED_INPUTS",
+        "normative_category": "EXISTING_BEHAVIOR"
+      },
+      "expected": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "buyer-genesis",
+        "rule": "post_cutoff_no_valid_companion"
+      },
+      "head": {
+        "C": 1800,
+        "chain": [
+          {
+            "A": 3000,
+            "B": 3000,
+            "classical": "0xb0e70000000000000000000000000000000000b1",
+            "name": "buyer-genesis",
+            "pq": "b07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07eb07e"
+          }
+        ],
+        "result": {
+          "decision": "REJECT",
+          "evidence": "refuted",
+          "resolution_reason": "resolved_at_anchor_time",
+          "resolved": "buyer-genesis",
+          "rule": "post_cutoff_no_valid_companion"
+        },
+        "state": "in_force",
+        "t": 3200
+      },
+      "index_zero_based": 11,
+      "informative_8547": {
+        "A": 3000,
+        "B": 3000,
+        "authority": true,
+        "binding": "buyer-genesis",
+        "equal_time_inbound_precedes_anchor_stipulated": true,
+        "first_transfer_away_after_anchor": null,
+        "owner_at_binding_anchor": "0xb0e70000000000000000000000000000000000b1",
+        "reason": "within_authority_interval",
+        "t": 3200
+      },
+      "informative_expected": true,
+      "informative_match": true,
+      "matches": {
+        "decision": true,
+        "evidence": true,
+        "resolution_reason": true,
+        "resolved": true,
+        "rule": true
+      },
+      "mutant_changes_decision": false,
+      "skip_companion": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "buyer-genesis",
+        "rule": "valid_pq_companion"
+      },
+      "transfer_as_revocation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "resolved": "buyer-genesis",
+        "state": "in_force",
+        "synthetic_revocations": {}
+      }
+    }
+  ],
+  "scope_reservations": [
+    "L200_editorial_suggestion_only",
+    "8547_cases_8_and_11_order_stipulated_not_authenticated",
+    "identity_and_terminality_open",
+    "cross_PR_2339_reconciliation_open"
+  ],
+  "summary": {
+    "accept_any_key_changed_cases": [
+      11
+    ],
+    "admit_all_decision_only_matches": 9,
+    "all_expected_decisions_admit": false,
+    "already_rejected": [
+      9,
+      10,
+      11
+    ],
+    "case_matches": 12,
+    "field_matches": 60,
+    "informative_matches": 12,
+    "mutant_changed_cases": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "mutant_controls": [
+      0,
+      4,
+      5,
+      6,
+      8
+    ],
+    "skip_companion_changed_cases": [
+      9,
+      10,
+      11
+    ],
+    "skip_companion_original_nine_fields_matched": 45
+  }
+}
