@@ -1,0 +1,153 @@
+file: 8500 bytes, sha256 b2fc0e692bf3a6b29a8e0eca93bd321636bf5996e114c49c2b4e1936198f8716
+PASS  file digest equals the one posted to the list
+PASS  Ed25519 self-test, RFC 8032 Section 7.1 test 1
+PASS  seed is the SHA-256 of the published label
+PASS  public key follows from the seed
+PASS  PEM carries the same public key
+PASS  artifact A digest is the SHA-256 of its text
+PASS  artifact B digest is the SHA-256 of its text and differs from A
+PASS  profile: label -70003, payload key x-refs, exclusive carriage, application/cbor
+PASS  profile states that CBOR payloads must be in deterministic form
+PASS  six cases with the ids this reader knows
+PASS  disclosed detached bytes have the published digest
+
+== selected_payload_inspected_and_citation_matches
+PASS  statement bytes are the ones read at 883263d
+PASS  decodes as COSE_Sign1 (tag 18, four elements)  [242 bytes]
+PASS  outer encoding as recorded for this case id, protected header in deterministic form
+PASS  protected header: alg -8, content type application/cbor, CWT claims present
+PASS  signature verifies over the attached payload
+      protected header citation: ABSENT
+      unprotected header citation: ABSENT
+      payload: 77 bytes attached, deterministic form, citation under 'x-refs': ONE A
+PASS  the bytes carry what the case id says
+PASS  given inputs agree with the bytes  [payload, inspected_with_citation]
+PASS  given inputs are the ones recorded for this case id
+PASS  expected has the five reporting fields
+PASS  whole_statement_carriage = CONFORMING
+PASS  authenticated_selected_citation_match = MATCHES
+PASS  match_scope = PAYLOAD_CITATION_ONLY
+PASS  protected_header_citation = ABSENT
+PASS  unprotected_citation = ABSENT
+
+== dual_carrier_same_citation_under_exclusive_carriage
+PASS  statement bytes are the ones read at 883263d
+PASS  decodes as COSE_Sign1 (tag 18, four elements)  [286 bytes]
+PASS  outer encoding as recorded for this case id, protected header in deterministic form
+PASS  protected header: alg -8, content type application/cbor, CWT claims present
+PASS  signature verifies over the attached payload
+      protected header citation: ONE A
+      unprotected header citation: ABSENT
+      payload: 77 bytes attached, deterministic form, citation under 'x-refs': ONE A
+PASS  the bytes carry what the case id says
+PASS  given inputs agree with the bytes  [protected_header, inspected_with_citation]
+PASS  given inputs are the ones recorded for this case id
+PASS  expected has the five reporting fields
+PASS  whole_statement_carriage = NONCONFORMING_DUPLICATE_CARRIAGE
+PASS  authenticated_selected_citation_match = MATCHES
+PASS  match_scope = PROTECTED_HEADER_CITATION_ONLY
+PASS  protected_header_citation = AUTHENTICATED
+PASS  unprotected_citation = ABSENT
+
+== selected_payload_match_with_tampered_unprotected_header
+PASS  statement bytes are the ones read at 883263d
+PASS  decodes as COSE_Sign1 (tag 18, four elements)  [286 bytes]
+PASS  outer encoding as recorded for this case id, protected header in deterministic form
+PASS  protected header: alg -8, content type application/cbor, CWT claims present
+PASS  signature verifies over the attached payload
+      protected header citation: ABSENT
+      unprotected header citation: ONE B
+      payload: 77 bytes attached, deterministic form, citation under 'x-refs': ONE A
+PASS  the bytes carry what the case id says
+PASS  given inputs agree with the bytes  [payload, inspected_with_citation]
+PASS  given inputs are the ones recorded for this case id
+PASS  expected has the five reporting fields
+PASS  whole_statement_carriage = CONFORMING
+PASS  authenticated_selected_citation_match = MATCHES
+PASS  match_scope = PAYLOAD_CITATION_ONLY
+PASS  protected_header_citation = ABSENT
+PASS  unprotected_citation = PRESENT_IGNORED_AND_REPORTED
+
+== dual_carrier_conflicting_citations_under_exclusive_carriage
+PASS  statement bytes are the ones read at 883263d
+PASS  decodes as COSE_Sign1 (tag 18, four elements)  [286 bytes]
+PASS  outer encoding as recorded for this case id, protected header in deterministic form
+PASS  protected header: alg -8, content type application/cbor, CWT claims present
+PASS  signature verifies over the attached payload
+      protected header citation: ONE A
+      unprotected header citation: ABSENT
+      payload: 77 bytes attached, deterministic form, citation under 'x-refs': ONE B
+PASS  the bytes carry what the case id says
+PASS  given inputs agree with the bytes  [protected_header, inspected_with_citation]
+PASS  given inputs are the ones recorded for this case id
+PASS  expected has the five reporting fields
+PASS  whole_statement_carriage = NONCONFORMING_CONFLICTING_CARRIAGE
+PASS  authenticated_selected_citation_match = MATCHES
+PASS  match_scope = PROTECTED_HEADER_CITATION_ONLY
+PASS  protected_header_citation = AUTHENTICATED
+PASS  unprotected_citation = ABSENT
+
+== noncanonical_cbor_carrier_rejected_strict
+PASS  statement bytes are the ones read at 883263d
+PASS  decodes as COSE_Sign1 (tag 18, four elements)  [244 bytes]
+      outer encoding NOT in deterministic form ($: head longer than needed at offset 0)
+PASS  outer encoding as recorded for this case id, protected header in deterministic form  [$: head longer than needed at offset 0]
+PASS  protected header: alg -8, content type application/cbor, CWT claims present
+PASS  signature verifies over the attached payload
+      protected header citation: ABSENT
+      unprotected header citation: ABSENT
+      payload: 78 bytes attached, NOT in deterministic form ($.key0: head longer than needed at offset 1), citation under 'x-refs': ONE A
+PASS  the bytes carry what the case id says
+PASS  given inputs agree with the bytes  [payload, noncanonical_cbor_rejected]
+PASS  given inputs are the ones recorded for this case id
+PASS  expected has the five reporting fields
+PASS  whole_statement_carriage = REJECTED_NONCANONICAL_CBOR
+PASS  authenticated_selected_citation_match = NOT_EVALUATED
+PASS  match_scope = NONE
+PASS  protected_header_citation = NOT_EVALUATED
+PASS  unprotected_citation = NOT_EVALUATED
+
+== section13_protected_ref_visible_payload_withheld
+PASS  statement bytes are the ones read at 883263d
+PASS  decodes as COSE_Sign1 (tag 18, four elements)  [208 bytes]
+PASS  outer encoding as recorded for this case id, protected header in deterministic form
+PASS  protected header: alg -8, content type application/cbor, CWT claims present
+PASS  signature verifies over the disclosed detached bytes
+      protected header citation: ONE A
+      unprotected header citation: ABSENT
+      payload: detached (nil), 59 disclosed bytes, deterministic form, citation under 'x-refs': ABSENT
+PASS  the bytes carry what the case id says
+PASS  given inputs agree with the bytes  [protected_header, detached_signing_input_unavailable]
+PASS  given inputs are the ones recorded for this case id
+PASS  expected has the five reporting fields
+PASS  whole_statement_carriage = INDETERMINATE
+PASS  authenticated_selected_citation_match = NOT_EVALUATED
+PASS  match_scope = NONE
+PASS  protected_header_citation = READ_BUT_UNAUTHENTICATED
+PASS  unprotected_citation = ABSENT
+
+== controls
+PASS  payload-selected case: one bit changed in the payload citation breaks the signature
+PASS  same-citation case: both carriers hold the same 32 bytes; payload equals the first case's
+PASS  same-citation case: one bit changed in the protected citation breaks the signature
+PASS  unprotected-header case: the signature does not cover the unprotected citation (it cites B and the signature still verifies)
+PASS  conflicting case: protected header cites A, payload cites B
+PASS  non-deterministic case: writing the first map key in its shortest form gives the first case's payload
+PASS  non-deterministic case: the signature is over the bytes as sent, not over the shortest form
+PASS  detached case: payload is nil and the signature does not verify over empty bytes
+PASS  detached case: the disclosed bytes carry no citation under 'x-refs'
+
+== notes (not counted)
+1. The same-digest case and the conflicting-digest case now have
+   different expected values for whole_statement_carriage, so the five
+   fields tell them apart.
+2. The profile block now states the deterministic form rule that the
+   expected values of noncanonical_cbor_carrier_rejected_strict rest on.
+   Its note cites RFC 8949 Section 4.2; this reader checks the core
+   requirements of Section 4.2.1.
+3. In noncanonical_cbor_carrier_rejected_strict the tag 18 of the
+   statement is also written in a two-byte head (d8 12). That is outside
+   the payload, so the profile rule does not cover it, and the expected
+   fields do not depend on it.
+
+104 of 104 checks pass
