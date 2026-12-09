@@ -22,6 +22,7 @@ run says so.
 | 2026-12-08 | [ERC-8373 terminal transfers (#2339)](runs/2026-12-08-erc-8373-terminal-transfer-derivation/) | ethereum/ERCs @ b135281f / 26d98cf; #2338 @ d49809f | 13/13 modeled pairs; succession, signer, finality and hold scope open |
 | 2026-12-09 | [common-layer Section 6 exclusive-carriage follow-up](runs/2026-12-09-common-layer-exclusive-followup/) | titan-capital-forensics/scitt-common-layer-interop @ 883263d, carrier_placement_exclusive_followup.json 8ab90aa7...65ef | 97 of 97 checks pass, six signatures verify; two observations, on one result name and on a rule the profile block does not state |
 | 2026-12-09 | [common-layer Section 6 exclusive-carriage follow-up, revised file](runs/2026-12-09-common-layer-exclusive-followup-revised/) | titan-capital-forensics/scitt-common-layer-interop @ 4f47d29, carrier_placement_exclusive_followup.json b2fc0e69...8716 | 104 of 104 checks pass; three changes since 883263d and no others, six statements byte-identical; both earlier observations answered |
+| 2026-12-09 | [DFR correction vector against the live register](runs/2026-12-09-dfr-correction-vector/) | data-fidelity-register/spec @ 389024d, correction-vectors.json b75181ec...528f; releases 74FFA2 and A747A5 as served on 9 December | 35 of 35 checks pass: both roots over 642 seals, four memberships, 91 resealed entries; signatures and Rekor anchors not checked |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 

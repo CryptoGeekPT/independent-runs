@@ -1,0 +1,56 @@
+== the vector file
+      2356 bytes, sha256 b75181ec863c41a2a21881877625c12eaa05dc2ca49e84732d5478959d86528f
+PASS  vector file digest is the one this reader was written for
+PASS  seal of the entry before the correction recomputes from its six fields
+PASS  seal of the entry after the correction recomputes from its six fields
+PASS  the two forms differ in source_url and in nothing else
+PASS  the corrected source_url is the old one with one character added
+PASS  in the vector the successor names its predecessor by the predecessor's commitment
+
+== own RFC 6962 code against the Merkle vectors of the same repository
+      18480 bytes, sha256 f36b540136267025c31cafbfb9b9bb9ae740e084799b5925b7efb2851ef37328
+PASS  all Merkle vectors reproduce from their leaves in input order  [9 of 9]
+
+== release OpenClassrooms-2026-09-27-74FFA2 (before)
+      release.json: 2164 bytes, sha256 6f37e4b580366095c8cb3e1b78b6a0d4b84dc1cca2b1f1fb65fc7661aa920837
+      ledger.json:  411514 bytes, sha256 a03ce155fdbca581a8b51f6b1505732a4088c6f118128e58ec015be82edd499e
+PASS  release.json carries the release id of the vector
+PASS  row count is the one in the vector  [642]
+PASS  release.json carries the commitment given in the vector
+PASS  ledger.json has the SHA-256 that release.json lists for it
+PASS  ledger.json has row_count entries  [642]
+PASS  every entry has the six sealed fields and a seal of 64 lowercase hex characters  [642 of 642]
+PASS  every seal recomputes from the six fields of its entry  [642 of 642 recompute]
+      distinct seals: 642 of 642
+PASS  RFC 6962 root over the sorted seals equals release_commitment  [63003a1b3de25b66427d64cd856c60aa05a1c74c810816f21efa6f2b9019e59a]
+
+== release OpenClassrooms-2026-09-27-A747A5 (after)
+      release.json: 2164 bytes, sha256 58b20a294f1b4511725e9b1f06e9cbbdc9beecf22462c1cf0794a8499684eedc
+      ledger.json:  411605 bytes, sha256 d739baffc2f3f20bddf53c4f7eab9c594c67b75057af80ca86336ad11f9c7661
+PASS  release.json carries the release id of the vector
+PASS  row count is the one in the vector  [642]
+PASS  release.json carries the commitment given in the vector
+PASS  ledger.json has the SHA-256 that release.json lists for it
+PASS  ledger.json has row_count entries  [642]
+PASS  every entry has the six sealed fields and a seal of 64 lowercase hex characters  [642 of 642]
+PASS  every seal recomputes from the six fields of its entry  [642 of 642 recompute]
+      distinct seals: 642 of 642
+PASS  RFC 6962 root over the sorted seals equals release_commitment  [89d2e6a6281915095123c18cb7163a2f14a70d0b3333ae864c070ad009639a11]
+PASS  the successor's release.json names the predecessor's commitment
+
+== the correction
+PASS  old seal is among the seals of the release before
+PASS  old seal is not among the seals of the release after
+PASS  new seal is not among the seals of the release before
+PASS  new seal is among the seals of the release after
+PASS  the entry served under the old seal has the six fields the vector gives
+PASS  the entry served under the new seal has the six fields the vector gives
+PASS  seals that left and seals that entered: the number the vector gives  [91 left, 91 entered, vector says 91]
+PASS  each entry that left pairs with one that entered with the same label, value, unit, period and context
+PASS  in every pair the new source_url is the old one with one character added  [1 distinct URL changes]
+      https://www.bcorporation.net/en-us/find-a-b-corp/company/openclassrooms/
+   -> https://www.bcorporation.net/en-us/find-a-b-corp/company/open-classrooms/
+PASS  change class from the two roots is the one the vector gives  [facts]
+PASS  SHA-256 of the entry's bytes as served in ledger.json is not its seal  [4aa85347a70a88ac1e8df9bd28d203e7d1c245edcd9cb5bed71c1ebdefc54d11]
+
+35 of 35 checks pass
