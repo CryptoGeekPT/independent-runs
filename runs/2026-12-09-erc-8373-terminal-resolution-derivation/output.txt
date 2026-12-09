@@ -1,0 +1,4341 @@
+{
+  "counterfactual_changes": {
+    "authenticated_history_only": [
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 17,
+        "name": "authority_unverifiable#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 18,
+        "name": "authority_unverifiable#2"
+      },
+      {
+        "alternative": {
+          "state": "authority_revoked"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 21,
+        "name": "unverifiable_beats_verified#1"
+      }
+    ],
+    "base_incomparable": [
+      {
+        "alternative": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "head": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 10
+      }
+    ],
+    "equal_endpoint_keys_close_window": [
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 36,
+        "name": "same_key_recovery#1"
+      }
+    ],
+    "exclusive_terminal": [
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 1,
+        "name": "owner_verified#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 8,
+        "name": "incident_recovered#1"
+      },
+      {
+        "alternative": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 15,
+        "name": "incident_after_lift#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 17,
+        "name": "authority_unverifiable#1"
+      }
+    ],
+    "inclusive_checkpoint": [
+      {
+        "alternative": {
+          "state": "authority_revoked"
+        },
+        "head": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 30,
+        "name": "checkpoint_boundary#1"
+      }
+    ],
+    "overlay_only_removed": [
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 1,
+        "name": "owner_verified#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 2,
+        "name": "owner_verified#2"
+      },
+      {
+        "alternative": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 3,
+        "name": "owner_then_successor#0"
+      },
+      {
+        "alternative": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 4,
+        "name": "owner_not_liftable#0"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 6,
+        "name": "incident_no_recovery#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 8,
+        "name": "incident_recovered#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 9,
+        "name": "incident_recovered#2"
+      },
+      {
+        "alternative": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 15,
+        "name": "incident_after_lift#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 17,
+        "name": "authority_unverifiable#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 18,
+        "name": "authority_unverifiable#2"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 20,
+        "name": "unverifiable_beats_verified#0"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 21,
+        "name": "unverifiable_beats_verified#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 27,
+        "name": "history_through_prior_state#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 29,
+        "name": "checkpoint_boundary#0"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 36,
+        "name": "same_key_recovery#1"
+      }
+    ],
+    "successors_only": [
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 1,
+        "name": "owner_verified#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 2,
+        "name": "owner_verified#2"
+      },
+      {
+        "alternative": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 3,
+        "name": "owner_then_successor#0"
+      },
+      {
+        "alternative": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 4,
+        "name": "owner_not_liftable#0"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 6,
+        "name": "incident_no_recovery#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 8,
+        "name": "incident_recovered#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 9,
+        "name": "incident_recovered#2"
+      },
+      {
+        "alternative": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 15,
+        "name": "incident_after_lift#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 17,
+        "name": "authority_unverifiable#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 18,
+        "name": "authority_unverifiable#2"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 20,
+        "name": "unverifiable_beats_verified#0"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 21,
+        "name": "unverifiable_beats_verified#1"
+      },
+      {
+        "alternative": {
+          "binding": "g0",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 24,
+        "name": "history_incomplete#0"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 25,
+        "name": "history_incomplete#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 27,
+        "name": "history_through_prior_state#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 28,
+        "name": "history_through_prior_state#2"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 29,
+        "name": "checkpoint_boundary#0"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 30,
+        "name": "checkpoint_boundary#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 31,
+        "name": "timestamps_unguaranteed#0"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 32,
+        "name": "timestamps_unguaranteed#1"
+      },
+      {
+        "alternative": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "head": {
+          "state": "authority_revoked"
+        },
+        "index": 36,
+        "name": "same_key_recovery#1"
+      }
+    ]
+  },
+  "fixed_evidence_nonretroactivity": [
+    {
+      "index": 0,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 5,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 7,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 14,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 16,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 20,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 26,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 31,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 35,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 38,
+      "removed": 1,
+      "unchanged": true
+    },
+    {
+      "index": 39,
+      "removed": 1,
+      "unchanged": true
+    }
+  ],
+  "groups": {
+    "base_transfer": [
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 0,
+        "match": true,
+        "name": "control: a transfer and no terminal records"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 1,
+        "match": true,
+        "name": "unlifted terminal_incident before the transfer; the seller signs consent"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 2,
+        "match": true,
+        "name": "unlifted terminal_incident before the transfer; the transfer is offered as the lift"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 3,
+        "match": true,
+        "name": "terminal_incident before the transfer, already lifted by a fleet recovery"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 4,
+        "match": true,
+        "name": "unlifted terminal_incident before the transfer; a valid fleet recovery comes with the binding"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 5,
+        "match": true,
+        "name": "terminal_owner before the transfer"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "index": 6,
+        "match": true,
+        "name": "terminal_owner whose authority check cannot run (known limit: holds admission)"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 7,
+        "match": true,
+        "name": "terminal_owner whose authority check ran and failed (forged): not in the terminal history"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 8,
+        "match": true,
+        "name": "terminal_owner entitled only before the transfer, anchored before it"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 9,
+        "match": true,
+        "name": "the same record anchored after the transfer: authority refuted, holds nothing"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "index": 10,
+        "match": true,
+        "name": "the same record on another chain: order against the transfer cannot be decided"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 11,
+        "match": true,
+        "name": "same block: transfer tx 4, binding tx 5, terminal_owner tx 6: applies by anchor time, ties included"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 12,
+        "match": true,
+        "name": "terminal_owner anchored after the binding: does not apply"
+      }
+    ],
+    "conditional_admission": [
+      {
+        "derived": {
+          "2b": {
+            "decision": "admit",
+            "evidence": "verified"
+          },
+          "current": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          }
+        },
+        "expected": {
+          "2b": {
+            "decision": "admit",
+            "evidence": "verified"
+          },
+          "current": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          }
+        },
+        "index": 0,
+        "match": true,
+        "name": "S2 stolen classical key anchors terminal_owner just before the rescue"
+      },
+      {
+        "derived": {
+          "2b": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          },
+          "current": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          }
+        },
+        "expected": {
+          "2b": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          },
+          "current": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          }
+        },
+        "index": 1,
+        "match": true,
+        "name": "S2-pq the owner retires the identity with the binding's PQ key before the transfer"
+      },
+      {
+        "derived": {
+          "2b": {
+            "decision": "admit",
+            "evidence": "verified"
+          },
+          "current": {
+            "decision": "admit",
+            "evidence": "verified"
+          }
+        },
+        "expected": {
+          "2b": {
+            "decision": "admit",
+            "evidence": "verified"
+          },
+          "current": {
+            "decision": "admit",
+            "evidence": "verified"
+          }
+        },
+        "index": 2,
+        "match": true,
+        "name": "S3 stolen classical key anchors terminal_owner after the rescue"
+      },
+      {
+        "derived": {
+          "2b": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          },
+          "current": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          }
+        },
+        "expected": {
+          "2b": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          },
+          "current": {
+            "decision": "refuse",
+            "evidence": "refuted"
+          }
+        },
+        "index": 3,
+        "match": true,
+        "name": "S4 defensive terminal_incident with the classical key before the rescue (2b leaves incidents unchanged)"
+      }
+    ],
+    "conditional_resolution": [
+      {
+        "derived": {
+          "2b": {
+            "binding": "g1",
+            "state": "in_force"
+          },
+          "current": {
+            "state": "authority_revoked"
+          }
+        },
+        "expected": {
+          "2b": {
+            "binding": "g1",
+            "state": "in_force"
+          },
+          "current": {
+            "state": "authority_revoked"
+          }
+        },
+        "index": 0,
+        "match": true,
+        "name": "S2 resolution: classical-key terminal_owner at 300, artifact at 400"
+      },
+      {
+        "derived": {
+          "2b": {
+            "state": "authority_revoked"
+          },
+          "current": {
+            "state": "authority_revoked"
+          }
+        },
+        "expected": {
+          "2b": {
+            "state": "authority_revoked"
+          },
+          "current": {
+            "state": "authority_revoked"
+          }
+        },
+        "index": 1,
+        "match": true,
+        "name": "S2-pq resolution: PQ-signed terminal_owner at 300, artifact at 400"
+      },
+      {
+        "derived": {
+          "2b": {
+            "state": "authority_revoked"
+          },
+          "current": {
+            "state": "authority_revoked"
+          }
+        },
+        "expected": {
+          "2b": {
+            "state": "authority_revoked"
+          },
+          "current": {
+            "state": "authority_revoked"
+          }
+        },
+        "index": 2,
+        "match": true,
+        "name": "S4 resolution: classical-key terminal_incident at 300, no recovery authority, artifact at 400 (permanent for a single owner)"
+      },
+      {
+        "derived": {
+          "2b": {
+            "binding": "g1",
+            "state": "in_force"
+          },
+          "current": {
+            "binding": "g1",
+            "state": "in_force"
+          }
+        },
+        "expected": {
+          "2b": {
+            "binding": "g1",
+            "state": "in_force"
+          },
+          "current": {
+            "binding": "g1",
+            "state": "in_force"
+          }
+        },
+        "index": 3,
+        "match": true,
+        "name": "S4 resolution, earlier artifact at 250 unchanged"
+      }
+    ],
+    "resolution": [
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 0,
+        "match": true,
+        "name": "owner_verified#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 1,
+        "match": true,
+        "name": "owner_verified#1"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 2,
+        "match": true,
+        "name": "owner_verified#2"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 3,
+        "match": true,
+        "name": "owner_then_successor#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 4,
+        "match": true,
+        "name": "owner_not_liftable#0"
+      },
+      {
+        "derived": {
+          "binding": "g0",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g0",
+          "state": "in_force"
+        },
+        "index": 5,
+        "match": true,
+        "name": "incident_no_recovery#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 6,
+        "match": true,
+        "name": "incident_no_recovery#1"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 7,
+        "match": true,
+        "name": "incident_recovered#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 8,
+        "match": true,
+        "name": "incident_recovered#1"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 9,
+        "match": true,
+        "name": "incident_recovered#2"
+      },
+      {
+        "derived": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "index": 10,
+        "match": true,
+        "name": "incident_recovered#3"
+      },
+      {
+        "derived": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "index": 11,
+        "match": true,
+        "name": "incident_recovered#4"
+      },
+      {
+        "derived": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "index": 12,
+        "match": true,
+        "name": "rotation_after_recovery#0"
+      },
+      {
+        "derived": {
+          "binding": "c",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "c",
+          "state": "in_force"
+        },
+        "index": 13,
+        "match": true,
+        "name": "rotation_after_recovery#1"
+      },
+      {
+        "derived": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "index": 14,
+        "match": true,
+        "name": "incident_after_lift#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 15,
+        "match": true,
+        "name": "incident_after_lift#1"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 16,
+        "match": true,
+        "name": "authority_unverifiable#0"
+      },
+      {
+        "derived": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 17,
+        "match": true,
+        "name": "authority_unverifiable#1"
+      },
+      {
+        "derived": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 18,
+        "match": true,
+        "name": "authority_unverifiable#2"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 19,
+        "match": true,
+        "name": "authority_refuted#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 20,
+        "match": true,
+        "name": "unverifiable_beats_verified#0"
+      },
+      {
+        "derived": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_authority_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 21,
+        "match": true,
+        "name": "unverifiable_beats_verified#1"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 22,
+        "match": true,
+        "name": "anchor_refuted#0"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 23,
+        "match": true,
+        "name": "anchor_refuted_authority_unverifiable#0"
+      },
+      {
+        "derived": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 24,
+        "match": true,
+        "name": "history_incomplete#0"
+      },
+      {
+        "derived": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 25,
+        "match": true,
+        "name": "history_incomplete#1"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 26,
+        "match": true,
+        "name": "history_through_prior_state#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 27,
+        "match": true,
+        "name": "history_through_prior_state#1"
+      },
+      {
+        "derived": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 28,
+        "match": true,
+        "name": "history_through_prior_state#2"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 29,
+        "match": true,
+        "name": "checkpoint_boundary#0"
+      },
+      {
+        "derived": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 30,
+        "match": true,
+        "name": "checkpoint_boundary#1"
+      },
+      {
+        "derived": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 31,
+        "match": true,
+        "name": "timestamps_unguaranteed#0"
+      },
+      {
+        "derived": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "expected": {
+          "reason": "terminal_history_unverifiable",
+          "state": "unverifiable"
+        },
+        "index": 32,
+        "match": true,
+        "name": "timestamps_unguaranteed#1"
+      },
+      {
+        "derived": {
+          "binding": "g0",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g0",
+          "state": "in_force"
+        },
+        "index": 33,
+        "match": true,
+        "name": "no_registry#0"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 34,
+        "match": true,
+        "name": "no_registry#1"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 35,
+        "match": true,
+        "name": "same_key_recovery#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 36,
+        "match": true,
+        "name": "same_key_recovery#1"
+      },
+      {
+        "derived": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "b",
+          "state": "in_force"
+        },
+        "index": 37,
+        "match": true,
+        "name": "same_key_recovery#2"
+      },
+      {
+        "derived": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "expected": {
+          "binding": "g1",
+          "state": "in_force"
+        },
+        "index": 38,
+        "match": true,
+        "name": "revocation_unchanged#0"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 39,
+        "match": true,
+        "name": "revocation_unchanged#1"
+      },
+      {
+        "derived": {
+          "state": "authority_revoked"
+        },
+        "expected": {
+          "state": "authority_revoked"
+        },
+        "index": 40,
+        "match": true,
+        "name": "revocation_unchanged#2"
+      }
+    ],
+    "transfer": [
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 0,
+        "match": true,
+        "name": "control: a transfer and no terminal records"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 1,
+        "match": true,
+        "name": "unlifted terminal_incident before the transfer; the seller signs consent"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 2,
+        "match": true,
+        "name": "unlifted terminal_incident before the transfer; the transfer is offered as the lift"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 3,
+        "match": true,
+        "name": "terminal_incident before the transfer, already lifted by a fleet recovery"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 4,
+        "match": true,
+        "name": "unlifted terminal_incident before the transfer; a valid fleet recovery comes with the binding"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 5,
+        "match": true,
+        "name": "terminal_owner before the transfer"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "unverifiable"
+        },
+        "index": 6,
+        "match": true,
+        "name": "terminal_owner whose authority check cannot run (known limit: holds admission)"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 7,
+        "match": true,
+        "name": "terminal_owner whose authority check ran and failed (forged): not in the terminal history"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 8,
+        "match": true,
+        "name": "terminal_owner entitled only before the transfer, anchored before it"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 9,
+        "match": true,
+        "name": "the same record anchored after the transfer: authority refuted, holds nothing"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 10,
+        "match": true,
+        "name": "the same record on another chain: not anchored on the registry's chain, so not a terminal record (refuted, holds nothing)"
+      },
+      {
+        "derived": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "expected": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        },
+        "index": 11,
+        "match": true,
+        "name": "same block: transfer tx 4, binding tx 5, terminal_owner tx 6: applies by anchor time, ties included"
+      },
+      {
+        "derived": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "expected": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 12,
+        "match": true,
+        "name": "terminal_owner anchored after the binding: does not apply"
+      }
+    ]
+  },
+  "notes": [
+    "Conditional signer cases are informative, not normative.",
+    "No terminal signer, anchor, checkpoint, or completeness proof is verified.",
+    "successors_only removes the artifact terminal step, including completeness; overlay_only_removed retains completeness to isolate rules 1-4. Neither defines an alternative complete specification.",
+    "All comparisons use fixture projections; unverifiable is an outcome, not a fourth in-force state.",
+    "Key labels do not select the normative resolution state. The equal-endpoint counterfactual treats identical explicit labels at the ordinary incident binding and admitted recovery successor as closing the window; absent labels do not imply equality."
+  ],
+  "recovery_reference_inspection": {
+    "reexecuted": false,
+    "terminal_siwe_owner_input_cases": [
+      {
+        "index": 4,
+        "mode": "classify"
+      },
+      {
+        "index": 5,
+        "mode": "classify"
+      },
+      {
+        "index": 6,
+        "mode": "classify"
+      },
+      {
+        "index": 7,
+        "mode": "classify"
+      },
+      {
+        "index": 13,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 14,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 15,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 16,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 17,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 18,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 19,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 20,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 21,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 22,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 23,
+        "mode": "bind_gate"
+      },
+      {
+        "index": 24,
+        "mode": "bind_gate"
+      }
+    ],
+    "total_cases": 25
+  },
+  "resolution_derivation_details": [
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 250,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 0,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 300,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 1,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_owner",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 2,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_owner",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 600,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 3,
+      "ordinary": {
+        "resolved": "b",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_owner",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 600,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 4,
+      "ordinary": {
+        "resolved": "b",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_owner",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 150,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 5,
+      "ordinary": {
+        "resolved": "g0",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g0",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 6,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_incident",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 250,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 7,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 300,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 8,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_incident",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 450,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 9,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_incident",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 500,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 10,
+      "ordinary": {
+        "resolved": "b",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "b",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 600,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 11,
+      "ordinary": {
+        "resolved": "b",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "b",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 600,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          },
+          {
+            "B": 800,
+            "id": "c"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 12,
+      "ordinary": {
+        "resolved": "b",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "b",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 900,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          },
+          {
+            "B": 800,
+            "id": "c"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 13,
+      "ordinary": {
+        "resolved": "c",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "c",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 650,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          },
+          {
+            "anchor": "verified",
+            "anchor_time": 700,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 14,
+      "ordinary": {
+        "resolved": "b",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "b",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 700,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          },
+          {
+            "B": 500,
+            "id": "b"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          },
+          {
+            "anchor": "verified",
+            "anchor_time": 700,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 15,
+      "ordinary": {
+        "resolved": "b",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_incident",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 250,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "unverifiable",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 16,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 300,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "unverifiable",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 17,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_authority_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "unverifiable",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 18,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_authority_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "refuted",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 19,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 250,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 200,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          },
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "unverifiable",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 20,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_owner",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 200,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          },
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "unverifiable",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 21,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_authority_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "refuted",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 22,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "refuted",
+            "anchor_time": 300,
+            "authority": "unverifiable",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 23,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 150,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 0,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": []
+      },
+      "index": 24,
+      "ordinary": {
+        "resolved": "g0",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_history_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 0,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": []
+      },
+      "index": 25,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_history_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 250,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 500,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 26,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 500,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 27,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_owner",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 600,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 500,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 28,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_history_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 499,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 500,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 29,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_owner",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 500,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 500,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 30,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_history_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 250,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 500,
+        "monotonic_timestamps": false,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 31,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_history_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 500,
+        "monotonic_timestamps": false,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 32,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_history_unverifiable",
+        "resolved": null,
+        "state": "unverifiable"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 150,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 0,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": false,
+        "terminal_records": []
+      },
+      "index": 33,
+      "ordinary": {
+        "resolved": "g0",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g0",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "id": "g1"
+          }
+        ],
+        "history_through": 0,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": false,
+        "terminal_records": []
+      },
+      "index": 34,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 250,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0",
+            "key": "k0"
+          },
+          {
+            "B": 200,
+            "id": "g1",
+            "key": "k1"
+          },
+          {
+            "B": 500,
+            "id": "b",
+            "key": "k1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 35,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 450,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0",
+            "key": "k0"
+          },
+          {
+            "B": 200,
+            "id": "g1",
+            "key": "k1"
+          },
+          {
+            "B": 500,
+            "id": "b",
+            "key": "k1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 36,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": "terminal_incident",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 600,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0",
+            "key": "k0"
+          },
+          {
+            "B": 200,
+            "id": "g1",
+            "key": "k1"
+          },
+          {
+            "B": 500,
+            "id": "b",
+            "key": "k1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [
+          {
+            "lift_mark": 300,
+            "successor": "b"
+          }
+        ],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_incident"
+          }
+        ]
+      },
+      "index": 37,
+      "ordinary": {
+        "resolved": "b",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "b",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 240,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "R": 250,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 38,
+      "ordinary": {
+        "resolved": "g1",
+        "state": "in_force"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": "g1",
+        "state": "in_force"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 260,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "R": 250,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 39,
+      "ordinary": {
+        "resolved": null,
+        "state": "authority_revoked"
+      },
+      "terminal_result": {
+        "reason": null,
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    },
+    {
+      "effective_inputs": {
+        "artifact_anchor_time": 400,
+        "chain": [
+          {
+            "B": 100,
+            "id": "g0"
+          },
+          {
+            "B": 200,
+            "R": 250,
+            "id": "g1"
+          }
+        ],
+        "history_through": null,
+        "monotonic_timestamps": true,
+        "recoveries": [],
+        "registry": true,
+        "terminal_records": [
+          {
+            "anchor": "verified",
+            "anchor_time": 300,
+            "authority": "verified",
+            "kind": "terminal_owner"
+          }
+        ]
+      },
+      "index": 40,
+      "ordinary": {
+        "resolved": null,
+        "state": "authority_revoked"
+      },
+      "terminal_result": {
+        "reason": "terminal_owner",
+        "resolved": null,
+        "state": "authority_revoked"
+      }
+    }
+  ],
+  "scope": "Conditional model derivation; no evidence establishment or full admission",
+  "summary": {
+    "base_transfer": {
+      "cases": 13,
+      "fields": 26,
+      "matched": 13
+    },
+    "conditional_admission": {
+      "cases": 4,
+      "fields": 16,
+      "matched": 4
+    },
+    "conditional_resolution": {
+      "cases": 4,
+      "fields": 11,
+      "matched": 4
+    },
+    "resolution": {
+      "cases": 41,
+      "fields": 68,
+      "matched": 41
+    },
+    "transfer": {
+      "cases": 13,
+      "fields": 26,
+      "matched": 13
+    }
+  },
+  "text_delta": {
+    "base_to_head": [
+      {
+        "new_end": 182,
+        "new_start": 182,
+        "old_end": 182,
+        "old_start": 182,
+        "operation": "replace"
+      },
+      {
+        "new_end": 208,
+        "new_start": 198,
+        "old_end": 197,
+        "old_start": 198,
+        "operation": "insert"
+      },
+      {
+        "new_end": 223,
+        "new_start": 223,
+        "old_end": 212,
+        "old_start": 212,
+        "operation": "replace"
+      },
+      {
+        "new_end": 256,
+        "new_start": 255,
+        "old_end": 243,
+        "old_start": 244,
+        "operation": "insert"
+      },
+      {
+        "new_end": 281,
+        "new_start": 281,
+        "old_end": 268,
+        "old_start": 268,
+        "operation": "replace"
+      },
+      {
+        "new_end": 283,
+        "new_start": 283,
+        "old_end": 270,
+        "old_start": 270,
+        "operation": "replace"
+      },
+      {
+        "new_end": 287,
+        "new_start": 287,
+        "old_end": 274,
+        "old_start": 274,
+        "operation": "replace"
+      },
+      {
+        "new_end": 290,
+        "new_start": 289,
+        "old_end": 276,
+        "old_start": 276,
+        "operation": "replace"
+      },
+      {
+        "new_end": 368,
+        "new_start": 368,
+        "old_end": 353,
+        "old_start": 354,
+        "operation": "insert"
+      },
+      {
+        "new_end": 396,
+        "new_start": 384,
+        "old_end": 368,
+        "old_start": 369,
+        "operation": "insert"
+      }
+    ],
+    "master_to_base": [
+      {
+        "new_end": 281,
+        "new_start": 254,
+        "old_end": 253,
+        "old_start": 254,
+        "operation": "insert"
+      },
+      {
+        "new_end": 353,
+        "new_start": 353,
+        "old_end": 324,
+        "old_start": 325,
+        "operation": "insert"
+      },
+      {
+        "new_end": 373,
+        "new_start": 373,
+        "old_end": 343,
+        "old_start": 344,
+        "operation": "insert"
+      }
+    ]
+  },
+  "transfer_delta": {
+    "changed_case_objects": [
+      10
+    ],
+    "changed_expected": [
+      10
+    ],
+    "identical_modeled_inputs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "transfer_derivation_details": [
+    {
+      "base_trace": [
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": []
+      },
+      "head_trace": [
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "index": 0,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 7(a)"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {
+          "seller_consent": true
+        },
+        "terminal_records": [
+          {
+            "authority": "verified",
+            "kind": "terminal_incident",
+            "lifted": false,
+            "position": {
+              "blockNumber": 150,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 7(a)"
+        }
+      ],
+      "index": 1,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 7(a)"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {
+          "transfer_as_lift": true
+        },
+        "terminal_records": [
+          {
+            "authority": "verified",
+            "kind": "terminal_incident",
+            "lifted": false,
+            "position": {
+              "blockNumber": 150,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 7(a)"
+        }
+      ],
+      "index": 2,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": "verified",
+            "kind": "terminal_incident",
+            "lifted": true,
+            "position": {
+              "blockNumber": 150,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "index": 3,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "stipulated fleet recovery"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {
+          "fleet_recovery": true
+        },
+        "terminal_records": [
+          {
+            "authority": "verified",
+            "kind": "terminal_incident",
+            "lifted": false,
+            "position": {
+              "blockNumber": 150,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "stipulated fleet recovery"
+        }
+      ],
+      "index": 4,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 6(a)"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": "verified",
+            "kind": "terminal_owner",
+            "position": {
+              "blockNumber": 150,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 6(a)"
+        }
+      ],
+      "index": 5,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "unverifiable",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 220,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 1"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": "unverifiable",
+            "kind": "terminal_owner",
+            "position": {
+              "blockNumber": 220,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "unverifiable",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 220,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 1"
+        }
+      ],
+      "index": 6,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "refuted",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 220,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": "refuted",
+            "kind": "terminal_owner",
+            "position": {
+              "blockNumber": 220,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "refuted",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 220,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "index": 7,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 6(a)"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": {
+              "entitled_if": "before_transfer"
+            },
+            "kind": "terminal_owner",
+            "position": {
+              "blockNumber": 150,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": -1,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 6(a)"
+        }
+      ],
+      "index": 8,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "refuted",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 220,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": {
+              "entitled_if": "before_transfer"
+            },
+            "kind": "terminal_owner",
+            "position": {
+              "blockNumber": 220,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "refuted",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 220,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "index": 9,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "unverifiable",
+          "order_against_transfer": null,
+          "position": {
+            "blockNumber": 150,
+            "chainId": 8453,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "admission step 1"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": {
+              "entitled_if": "before_transfer"
+            },
+            "kind": "terminal_owner",
+            "position": {
+              "blockNumber": 150,
+              "chainId": 8453,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "anchor": "refuted",
+          "position": {
+            "blockNumber": 150,
+            "chainId": 8453,
+            "logIndex": 0,
+            "transactionIndex": 1
+          },
+          "rule": "L207 registry chain"
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "index": 10,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 200,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 6
+          }
+        },
+        {
+          "rule": "admission step 6(a)"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 200,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 5
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": "verified",
+            "kind": "terminal_owner",
+            "position": {
+              "blockNumber": 200,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 6
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 200,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 6
+          }
+        },
+        {
+          "rule": "admission step 6(a)"
+        }
+      ],
+      "index": 11,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    },
+    {
+      "base_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 300,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "effective_inputs": {
+        "binding": {
+          "position": {
+            "blockNumber": 250,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        "presented": {},
+        "terminal_records": [
+          {
+            "authority": "verified",
+            "kind": "terminal_owner",
+            "position": {
+              "blockNumber": 300,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            }
+          }
+        ]
+      },
+      "head_trace": [
+        {
+          "authority": "verified",
+          "order_against_transfer": 1,
+          "position": {
+            "blockNumber": 300,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          }
+        },
+        {
+          "rule": "terminal steps do not block"
+        }
+      ],
+      "index": 12,
+      "transfer": {
+        "position": {
+          "blockNumber": 200,
+          "chainId": 1,
+          "logIndex": 0,
+          "transactionIndex": 4
+        }
+      }
+    }
+  ]
+}
