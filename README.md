@@ -25,6 +25,7 @@ run says so.
 | 2026-12-09 | [DFR correction vector against the live register](runs/2026-12-09-dfr-correction-vector/) | data-fidelity-register/spec @ 389024d, correction-vectors.json b75181ec...528f; releases 74FFA2 and A747A5 as served on 9 December | 35 of 35 checks pass: both roots over 642 seals, four memberships, 91 resealed entries; signatures and Rekor anchors not checked |
 | 2026-12-09 | [common-layer Section 6 exclusive-carriage follow-up, corrected](runs/2026-12-09-common-layer-exclusive-followup-corrected/) | titan-capital-forensics/scitt-common-layer-interop @ 4f47d29, carrier_placement_exclusive_followup.json b2fc0e69...8716 | 104 of 104 checks pass; corrects the two runs above, which reported the outer encoding of the non-canonical case as deterministic (its tag 18 is written d8 12) |
 | 2026-12-09 | [ERC-8373 terminal resolution (#2361)](runs/2026-12-09-erc-8373-terminal-resolution-derivation/) | ethereum/ERCs @ 9430a5b2 / b135281f | 41/41 resolution; 13/13 transfer; conditional signer and open text findings |
+| 2026-12-11 | [Receipt Gate evidence pack verification](runs/2026-12-11-receipt-gate-evidence-verification/) | verticecriativo/receipt-gate-evidence release 2026-12-10 @ 571a90fd, receipt-gate-evidence-pack-2026-12-10.zip 8937c1bd...7e142 | 30476/30476 signatures; 25148/25148 inclusion proofs; 1107 anchors linked to the chain and confirmed on the operator's own node; fingerprint matches separate-channel confirmation; attestations and policies not recomputed |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 
