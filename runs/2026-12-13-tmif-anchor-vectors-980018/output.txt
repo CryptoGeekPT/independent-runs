@@ -1,0 +1,104 @@
+Independent reading of sebbi.pro anchor vectors v1.1
+input: anchor-vectors-v1.1.json, 32041 bytes, sha256 b3a512cf3a4a4d8b3fab53d44bd00a0818e04f0ef7a2508d41275ecabf8dbe54
+
+== Test key
+PASS public key derives from the published seed (RFC 8032 5.1.5)
+
+== Checkpoints
+PASS cpA3 Ed25519 signature over signed bytes
+PASS cpA3 signed bytes are the sorted-key no-whitespace JSON of the checkpoint
+PASS cpA3 checkpoint_digest is SHA-256 of signed bytes
+PASS cpA3 root_hash recomputed from the entries
+PASS cpA4 Ed25519 signature over signed bytes
+PASS cpA4 signed bytes are the sorted-key no-whitespace JSON of the checkpoint
+PASS cpA4 checkpoint_digest is SHA-256 of signed bytes
+PASS cpA4 root_hash recomputed from the entries
+PASS cpB4 Ed25519 signature over signed bytes
+PASS cpB4 signed bytes are the sorted-key no-whitespace JSON of the checkpoint
+PASS cpB4 checkpoint_digest is SHA-256 of signed bytes
+PASS cpB4 root_hash recomputed from the entries
+PASS cpLate Ed25519 signature over signed bytes
+PASS cpLate signed bytes are the sorted-key no-whitespace JSON of the checkpoint
+PASS cpLate checkpoint_digest is SHA-256 of signed bytes
+PASS cpLate root_hash recomputed from the entries
+
+== Proofs regenerated from the entries (RFC 9162 2.1.3.1 and 2.1.4.1)
+PASS AV-1 consistency proof 3->4 equals SUBPROOF over branch A
+PASS AV-2 consistency proof cpA3->cpA4 equals SUBPROOF over branch A
+PASS AV-2 consistency proof cpA3->cpB4 equals SUBPROOF over branch B
+PASS AV-2 inclusion path of entry 3 in cpA4 equals PATH over branch A
+PASS AV-2 inclusion path of entry 3 in cpB4 equals PATH over branch B
+PASS entry 3 of branch A verifies in cpA4
+PASS entry 3 of branch B verifies in cpB4
+PASS entry 3 of branch B does not verify in cpA4
+
+== Anchor batch (RFC 6962 audit paths)
+PASS cpA3 leaf is 'sebbi-notary/1|' + checkpoint_digest
+PASS cpA3 audit path to batch root (index 0 of 6)
+PASS cpA3 batch_root field equals the batch root
+PASS cpA3 proof_bytes_b64 is the batch OTS proof, byte for byte
+PASS cpA4 leaf is 'sebbi-notary/1|' + checkpoint_digest
+PASS cpA4 audit path to batch root (index 1 of 6)
+PASS cpA4 batch_root field equals the batch root
+PASS cpA4 proof_bytes_b64 is the batch OTS proof, byte for byte
+PASS cpB4 leaf is 'sebbi-notary/1|' + checkpoint_digest
+PASS cpB4 audit path to batch root (index 2 of 6)
+PASS cpB4 batch_root field equals the batch root
+PASS cpB4 proof_bytes_b64 is the batch OTS proof, byte for byte
+PASS cpLate leaf is 'sebbi-notary/1|' + checkpoint_digest
+PASS cpLate audit path to batch root (index 3 of 6)
+PASS cpLate batch_root field equals the batch root
+PASS cpLate proof_bytes_b64 is the batch OTS proof, byte for byte
+PASS audit paths agree with each other (leaves 0-3 rebuild the shared nodes)
+note: batch leaves 4 and 5 are not in the file; only the subtree hash for them is.
+
+== OpenTimestamps proof of the batch root
+proof: 2600 bytes, sha256 e1553bba06078e7041b6222049b8207d90e498c98bbbdf4c86b56a540cd12aa0
+PASS proof stamps the batch root
+attestations: 2 bitcoin, 3 pending, 0 other
+  pending https://finney.calendar.eternitywall.com after 12 ops
+  pending https://alice.btc.calendar.opentimestamps.org after 12 ops
+  bitcoin height 980018 after 72 ops, merkle root (display order) 127f4250b26977070b8f1fe35a5d3c425a731d9e52f58912b6db215dfbac7e4f
+    through transaction 4f3612e9083f7a2f6841ea18a9d424a7b03f72f63590481c48bbc169fc9ea3ea
+  pending https://bob.btc.calendar.opentimestamps.org after 18 ops
+  bitcoin height 980018 after 78 ops, merkle root (display order) 127f4250b26977070b8f1fe35a5d3c425a731d9e52f58912b6db215dfbac7e4f
+    through transaction ebcea794558a782ac664df1ef9c7965d4380a2a6eb35d72d70dcc8059fe77e72
+PASS every Bitcoin attestation is at height 980018
+PASS every Bitcoin attestation replays to the same 32-byte merkle root
+PASS that root equals merkle_root_the_ots_proof_replays_to
+PASS proof has no attestation of an unknown kind
+
+== Block header from the operator's own node
+PASS header is 80 bytes
+  header hashes to   000000000000000000017ff5ba10892a515ad971189f16f80729fcf7be6f0633
+PASS header hash equals the hash the node gave for height 980018
+PASS header hash equals block_hash in the file
+PASS header hash meets the target in its own bits field (0x17021709)
+  header merkle root 127f4250b26977070b8f1fe35a5d3c425a731d9e52f58912b6db215dfbac7e4f
+PASS header merkle root equals the root every Bitcoin attestation replays to
+  header time        1797189835 = 2026-12-13T19:23:55Z
+PASS header time equals block_time_utc in the file
+  node tip 980029, so 12 confirmations
+  node mediantime    1797187670 = 2026-12-13T18:47:50Z (header time minus 2165 s)
+  The proof fixes the height and the merkle root, not a time. AV-3, AV-4 and AV-7
+  use the block time, which is a second fact from outside the file.
+
+== Cases, decided from the rules stated in the file
+PASS every anchor_time_utc equals the block time
+AV-7 deadline for cpB4 (claimed_time + max_anchor_delay_s): 2026-12-15T19:00:00Z
+AV-7 t2 is a stated hypothetical (no anchor presented after the deadline); the verdict follows
+     the rule in the case text, it is not derived from the proof.
+PASS AV-1 Consistent growth : got CONSISTENT, expected CONSISTENT
+PASS AV-2 Fork caught by anchors alone : got FORK_DETECTED, expected FORK_DETECTED
+PASS AV-3 Late anchor : got LATE_ANCHOR, expected LATE_ANCHOR
+PASS AV-4 On-time anchor : got ANCHORED_ON_TIME, expected ANCHORED_ON_TIME
+PASS AV-5 Anchor proof by value, dead URI : got ANCHORED, expected ANCHORED
+PASS AV-6 Anchor proof by reference only, dead URI : got ANCHOR_UNVERIFIABLE, expected ANCHOR_UNVERIFIABLE
+PASS AV-7 Unanchored checkpoint refused (suggested by Staford Titus S.) : got {'t1': 'NOT_YET_ANCHORED', 't2': 'REJECTED'}, expected {'t1': 'NOT_YET_ANCHORED (do not rely on it)', 't2': 'REJECTED'}
+
+== Arithmetic
+AV-4 delay: 1435 s against max 172800 s (within)
+AV-3 delay: 606235 s = 7 d 1435 s against max 86400 s (over)
+AV-4 delay measured to the block's mediantime instead: -730 s
+
+RESULT: 61 of 61 checks pass

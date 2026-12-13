@@ -27,6 +27,7 @@ run says so.
 | 2026-12-09 | [ERC-8373 terminal resolution (#2361)](runs/2026-12-09-erc-8373-terminal-resolution-derivation/) | ethereum/ERCs @ 9430a5b2 / b135281f | 41/41 resolution; 13/13 transfer; conditional signer and open text findings |
 | 2026-12-11 | [Receipt Gate evidence pack verification](runs/2026-12-11-receipt-gate-evidence-verification/) | verticecriativo/receipt-gate-evidence release 2026-12-10 @ 571a90fd, receipt-gate-evidence-pack-2026-12-10.zip 8937c1bd...7e142 | 30476/30476 signatures; 25148/25148 inclusion proofs; 1107 anchors linked to the chain and confirmed on the operator's own node; fingerprint matches separate-channel confirmation; attestations and policies not recomputed |
 | 2026-12-12 | [ERC-8373 terminal resolution and successor paths](runs/2026-12-12-erc-8373-terminal-resolution-faf0146/) | ethereum/ERCs#2361 @ faf01463e31d5b9174f61fb0e491384856d90e91 (base 26d98cf6) | 149/149 cases, 280/280 fields, 17 discriminating counterfactuals; held-rotation admission gap, Abstract and Rationale still say only revocation ends authority, same-key recovery fixtures not admissible; scoped review, not approval |
+| 2026-12-13 | [TMIF anchor vectors at 980018](runs/2026-12-13-tmif-anchor-vectors-980018/) | sebbi.pro anchor vectors v1.1 (SCITT list, 13 December 2026), anchor-vectors-v1.1.json b3a512cf...be54 | 61 of 61 checks pass, header from own node; AV-4 delay is +1435 s to the header time and -730 s to the median time past |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 
