@@ -1,0 +1,3423 @@
+{
+  "annotations": [
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 25
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "applies": false,
+            "kind": "R_lt_B",
+            "start": 25
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "pre_baseline_legacy_admit"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "pre_baseline_legacy_admit"
+      },
+      "index": 0,
+      "input": {
+        "artifact": {
+          "anchor_time": 10,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 30,
+            "binding_anchor_time": 20,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 25
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 25
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "applies": false,
+            "kind": "R_lt_B",
+            "start": 25
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "pre_baseline_legacy_admit"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "pre_baseline_legacy_admit"
+      },
+      "index": 1,
+      "input": {
+        "artifact": {
+          "anchor_time": 24,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 30,
+            "binding_anchor_time": 20,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 25
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 25
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 25
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 2,
+      "input": {
+        "artifact": {
+          "anchor_time": 25,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 30,
+            "binding_anchor_time": 20,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 25
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 25
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 25
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 30,
+            "R": 25,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 3,
+      "input": {
+        "artifact": {
+          "anchor_time": 35,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 30,
+            "binding_anchor_time": 20,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 25
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": false,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "anchored_before_cutoff"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "index": 4,
+      "input": {
+        "artifact": {
+          "anchor_time": 15,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 40,
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 30
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": false,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "anchored_before_cutoff"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "index": 5,
+      "input": {
+        "artifact": {
+          "anchor_time": 25,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 40,
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 30
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 6,
+      "input": {
+        "artifact": {
+          "anchor_time": 30,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 40,
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 30
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 7,
+      "input": {
+        "artifact": {
+          "anchor_time": 35,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 40,
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 30
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 30
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 30,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 8,
+      "input": {
+        "artifact": {
+          "anchor_time": 45,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 40,
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 30
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 50,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "rotation",
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "anchored_before_cutoff"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 50,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "rotation",
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "anchored_before_cutoff"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "index": 9,
+      "input": {
+        "artifact": {
+          "anchor_time": 45,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 40,
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 50
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "rule": "no_in_force_binding"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 50,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "no_in_force_binding",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "refuted",
+          "rule": "no_in_force_binding"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 40,
+            "R": 50,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "no_in_force_binding",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "refuted",
+          "rule": "no_in_force_binding"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "rule": "no_in_force_binding"
+      },
+      "index": 10,
+      "input": {
+        "artifact": {
+          "anchor_time": 55,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 40,
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 50
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "rule": "no_in_force_binding"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 50,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 50,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 11,
+      "input": {
+        "artifact": {
+          "anchor_time": 15,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 45,
+            "binding_anchor_time": 50,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 50,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 50,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 12,
+      "input": {
+        "artifact": {
+          "anchor_time": 49,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 45,
+            "binding_anchor_time": 50,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 50,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 50,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 13,
+      "input": {
+        "artifact": {
+          "anchor_time": 50,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 45,
+            "binding_anchor_time": 50,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 50,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 50,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 14,
+      "input": {
+        "artifact": {
+          "anchor_time": 51,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 45,
+            "binding_anchor_time": 50,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "nonforward_chain"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 60,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 55,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "nonforward_chain"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 60,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 55,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 15,
+      "input": {
+        "artifact": {
+          "anchor_time": 15,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 60,
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 55,
+            "binding_anchor_time": 50,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "nonforward_chain"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 60,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 55,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "nonforward_chain"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 60,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 55,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 16,
+      "input": {
+        "artifact": {
+          "anchor_time": 49,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 60,
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 55,
+            "binding_anchor_time": 50,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "nonforward_chain"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 60,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 55,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "nonforward_chain"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 60,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 55,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 17,
+      "input": {
+        "artifact": {
+          "anchor_time": 50,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 60,
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 55,
+            "binding_anchor_time": 50,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "nonforward_chain"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 60,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 55,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 50,
+            "applies": true,
+            "kind": "nonforward_chain"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 60,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 50,
+            "B": 55,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 18,
+      "input": {
+        "artifact": {
+          "anchor_time": 51,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 60,
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "activated_at": 55,
+            "binding_anchor_time": 50,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 20
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "applies": false,
+            "kind": "R_lt_B",
+            "start": 20
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "anchored_before_cutoff"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "index": 19,
+      "input": {
+        "artifact": {
+          "anchor_time": 12,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 15
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 20
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "applies": false,
+            "kind": "R_lt_B",
+            "start": 20
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "anchored_before_cutoff"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "index": 20,
+      "input": {
+        "artifact": {
+          "anchor_time": 17,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 15
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 20
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 20
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 21,
+      "input": {
+        "artifact": {
+          "anchor_time": 20,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 15
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 20
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "applies": true,
+            "kind": "R_lt_B",
+            "start": 20
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 10,
+            "B": 10,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          },
+          {
+            "A": 20,
+            "B": 20,
+            "R": 15,
+            "content_address": "rotation",
+            "name": "rotation"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 22,
+      "input": {
+        "artifact": {
+          "anchor_time": 25,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": 10,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "binding_anchor_time": 20,
+            "content_address": "rotation",
+            "name": "rotation",
+            "pq_pubkey": "5e8c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "revoked_at": 15
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 100,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 100,
+            "B": 100,
+            "R": null,
+            "content_address": null,
+            "name": "kya-l4-genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 100,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 100,
+            "B": 100,
+            "R": null,
+            "content_address": null,
+            "name": "kya-l4-genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 23,
+      "input": {
+        "artifact": {
+          "anchor_time": 50,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 0,
+            "binding_anchor_time": 100,
+            "name": "kya-l4-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "secp256k1_pubkey": "0xFf9a176577Fb42b6bc9c19fd05a241e8fCd0ca14"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": null,
+      "literal_match": null,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 100,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 100,
+            "B": 100,
+            "R": null,
+            "content_address": null,
+            "name": "kya-l4-genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 100,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 100,
+            "B": 100,
+            "R": null,
+            "content_address": null,
+            "name": "kya-l4-genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 24,
+      "input": {
+        "artifact": {
+          "anchor_time": 100,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 0,
+            "binding_anchor_time": 100,
+            "name": "kya-l4-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "secp256k1_pubkey": "0xFf9a176577Fb42b6bc9c19fd05a241e8fCd0ca14"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": null,
+      "literal_match": null,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 100,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 100,
+            "B": 100,
+            "R": null,
+            "content_address": null,
+            "name": "kya-l4-genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [
+          {
+            "anchor": 100,
+            "applies": true,
+            "kind": "activation_before_anchor"
+          }
+        ],
+        "normalized_chain": [
+          {
+            "A": 100,
+            "B": 100,
+            "R": null,
+            "content_address": null,
+            "name": "kya-l4-genesis"
+          }
+        ],
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "chain_malformed"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "chain_malformed"
+      },
+      "index": 25,
+      "input": {
+        "artifact": {
+          "anchor_time": 150,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "activated_at": 0,
+            "binding_anchor_time": 100,
+            "name": "kya-l4-genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa",
+            "secp256k1_pubkey": "0xFf9a176577Fb42b6bc9c19fd05a241e8fCd0ca14"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": null,
+      "literal_match": null,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "pre_baseline_legacy_admit"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "pre_baseline_legacy_admit"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "pre_baseline_legacy_admit"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "pre_baseline_legacy_admit"
+      },
+      "index": 26,
+      "input": {
+        "artifact": {
+          "anchor_time": 10,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": null,
+            "content_address": "u1",
+            "name": "unanchored",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "binding_anchor_time": 20,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": null,
+      "literal_match": null,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "derived_literal": {
+        "lines": "184-196,259-268,294",
+        "malformations": [],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "anchored_before_cutoff"
+        }
+      },
+      "derived_v1": {
+        "lines": "184-196,259-268,294",
+        "malformations": [],
+        "normalized_chain": [
+          {
+            "A": 20,
+            "B": 20,
+            "R": null,
+            "content_address": "genesis",
+            "name": "genesis"
+          }
+        ],
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "result": {
+          "decision": "ADMIT",
+          "evidence": "verified",
+          "rule": "anchored_before_cutoff"
+        }
+      },
+      "head_annotation": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "rule": "anchored_before_cutoff"
+      },
+      "index": 27,
+      "input": {
+        "artifact": {
+          "anchor_time": 25,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": null,
+            "content_address": "u1",
+            "name": "unanchored",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          },
+          {
+            "binding_anchor_time": 20,
+            "content_address": "genesis",
+            "name": "genesis",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": null,
+      "literal_match": null,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "binding_anchor_unavailable"
+      },
+      "derived_literal": {
+        "lines": "170,184,266",
+        "malformations": [],
+        "normalized_chain": [],
+        "resolution_reason": "binding_anchor_unavailable",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "binding_anchor_unavailable"
+        }
+      },
+      "derived_v1": {
+        "lines": "170,184,266",
+        "malformations": [],
+        "normalized_chain": [],
+        "resolution_reason": "binding_anchor_unavailable",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "unverifiable",
+          "rule": "binding_anchor_unavailable"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "rule": "binding_anchor_unavailable"
+      },
+      "index": 28,
+      "input": {
+        "artifact": {
+          "anchor_time": 10,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [
+          {
+            "binding_anchor_time": null,
+            "content_address": "u1",
+            "name": "unanchored",
+            "pq_pubkey": "638c79a2210c85e8cb349fc72a6583b7ff82e003ff02117f8f7f9d8cc3fb92a33e7496d987beb05f22bf12ecf34bc7aa"
+          }
+        ],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": null,
+      "literal_match": null,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    },
+    {
+      "base_annotation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "rule": "no_bindings_in_chain"
+      },
+      "derived_literal": {
+        "lines": "170,184,266",
+        "malformations": [],
+        "normalized_chain": [],
+        "resolution_reason": "no_bindings_in_chain",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "refuted",
+          "rule": "no_bindings_in_chain"
+        }
+      },
+      "derived_v1": {
+        "lines": "170,184,266",
+        "malformations": [],
+        "normalized_chain": [],
+        "resolution_reason": "no_bindings_in_chain",
+        "resolved": null,
+        "result": {
+          "decision": "REJECT",
+          "evidence": "refuted",
+          "rule": "no_bindings_in_chain"
+        }
+      },
+      "head_annotation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "rule": "no_bindings_in_chain"
+      },
+      "index": 29,
+      "input": {
+        "artifact": {
+          "anchor_time": 10,
+          "anchored": true,
+          "pq_companion": null
+        },
+        "bindings": [],
+        "consumer_cutoff": 100,
+        "revocations": []
+      },
+      "literal_annotation": {
+        "decision": "REJECT",
+        "evidence": "refuted",
+        "rule": "no_bindings_in_chain"
+      },
+      "literal_match": true,
+      "match": true,
+      "poison_and_removal_unchanged": true
+    }
+  ],
+  "base": "b336f7b5a33164f07e3bbc5e72e88a510b7cc672",
+  "consumer_audit": "outside_this_script_see_README",
+  "description_matches_scoped_comparison": true,
+  "different_cutoff_controls": [
+    {
+      "asof": 23,
+      "asof_C": 100,
+      "cutoff": 17,
+      "frozen_C": 1790000000,
+      "frozen_derived": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_expected": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    }
+  ],
+  "differing_literal_indices": [
+    0,
+    1,
+    4,
+    5,
+    19,
+    20
+  ],
+  "exact_input_twins": [
+    {
+      "asof": 1,
+      "asof_C": 100,
+      "cutoff": 42,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "rule": "pre_baseline_legacy_admit"
+      },
+      "frozen_expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "pre_baseline",
+        "resolved": null,
+        "rule": "pre_baseline_legacy_admit"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    },
+    {
+      "asof": 2,
+      "asof_C": 100,
+      "cutoff": 41,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_expected": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    },
+    {
+      "asof": 3,
+      "asof_C": 100,
+      "cutoff": 43,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_expected": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    },
+    {
+      "asof": 4,
+      "asof_C": 100,
+      "cutoff": 45,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "frozen_expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    },
+    {
+      "asof": 5,
+      "asof_C": 100,
+      "cutoff": 46,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "frozen_expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    },
+    {
+      "asof": 6,
+      "asof_C": 100,
+      "cutoff": 47,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_expected": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    },
+    {
+      "asof": 8,
+      "asof_C": 100,
+      "cutoff": 48,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_expected": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    },
+    {
+      "asof": 20,
+      "asof_C": 100,
+      "cutoff": 51,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "frozen_expected": {
+        "decision": "ADMIT",
+        "evidence": "verified",
+        "resolution_reason": "resolved_at_anchor_time",
+        "resolved": "genesis",
+        "rule": "anchored_before_cutoff"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    },
+    {
+      "asof": 21,
+      "asof_C": 100,
+      "cutoff": 52,
+      "frozen_C": 100,
+      "frozen_derived": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_expected": {
+        "decision": "REJECT",
+        "evidence": "unverifiable",
+        "resolution_reason": "chain_malformed",
+        "resolved": null,
+        "rule": "chain_malformed"
+      },
+      "frozen_match": true,
+      "v1_annotation_match": true
+    }
+  ],
+  "head": "376b992551f8cf7f03a2d9099e2c61fc41573fb4",
+  "semantic_diff": [
+    {
+      "after": "ADMIT",
+      "before": "REJECT",
+      "path": "/cases/0/whole_chain_v1/decision"
+    },
+    {
+      "after": "verified",
+      "before": "unverifiable",
+      "path": "/cases/0/whole_chain_v1/evidence"
+    },
+    {
+      "after": "pre_baseline_legacy_admit",
+      "before": "chain_malformed",
+      "path": "/cases/0/whole_chain_v1/rule"
+    },
+    {
+      "after": "ADMIT",
+      "before": "REJECT",
+      "path": "/cases/1/whole_chain_v1/decision"
+    },
+    {
+      "after": "verified",
+      "before": "unverifiable",
+      "path": "/cases/1/whole_chain_v1/evidence"
+    },
+    {
+      "after": "pre_baseline_legacy_admit",
+      "before": "chain_malformed",
+      "path": "/cases/1/whole_chain_v1/rule"
+    },
+    {
+      "after": "ADMIT",
+      "before": "REJECT",
+      "path": "/cases/4/whole_chain_v1/decision"
+    },
+    {
+      "after": "verified",
+      "before": "unverifiable",
+      "path": "/cases/4/whole_chain_v1/evidence"
+    },
+    {
+      "after": "anchored_before_cutoff",
+      "before": "chain_malformed",
+      "path": "/cases/4/whole_chain_v1/rule"
+    },
+    {
+      "after": "ADMIT",
+      "before": "REJECT",
+      "path": "/cases/5/whole_chain_v1/decision"
+    },
+    {
+      "after": "verified",
+      "before": "unverifiable",
+      "path": "/cases/5/whole_chain_v1/evidence"
+    },
+    {
+      "after": "anchored_before_cutoff",
+      "before": "chain_malformed",
+      "path": "/cases/5/whole_chain_v1/rule"
+    },
+    {
+      "after": "ADMIT",
+      "before": "REJECT",
+      "path": "/cases/19/whole_chain_v1/decision"
+    },
+    {
+      "after": "verified",
+      "before": "unverifiable",
+      "path": "/cases/19/whole_chain_v1/evidence"
+    },
+    {
+      "after": "anchored_before_cutoff",
+      "before": "chain_malformed",
+      "path": "/cases/19/whole_chain_v1/rule"
+    },
+    {
+      "after": "ADMIT",
+      "before": "REJECT",
+      "path": "/cases/20/whole_chain_v1/decision"
+    },
+    {
+      "after": "verified",
+      "before": "unverifiable",
+      "path": "/cases/20/whole_chain_v1/evidence"
+    },
+    {
+      "after": "anchored_before_cutoff",
+      "before": "chain_malformed",
+      "path": "/cases/20/whole_chain_v1/rule"
+    },
+    {
+      "after_sha256": "ee427170156178df94d9fc6bd4b49129d3fcf5ce59f266cc24a1b28218eca399",
+      "before_sha256": "42c2920c41852c0b5e2ce96723190a4cc44923f005b9b2c9d418fe1dab918c96",
+      "path": "/description"
+    }
+  ],
+  "summary": {
+    "base_v1_matches": 24,
+    "cases": 30,
+    "changed_fields": 19,
+    "exact_twins": 9,
+    "literal_matches": 24,
+    "literal_present": 24,
+    "poison_removal_controls": 30,
+    "v1_matches": 30
+  }
+}
