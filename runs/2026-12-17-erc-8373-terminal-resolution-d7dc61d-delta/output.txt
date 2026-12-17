@@ -1,0 +1,342 @@
+{
+  "counterfactuals": {
+    "block_for_2c": [
+      {
+        "counterfactual": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 9,
+        "normative": {
+          "decision": "refuse",
+          "evidence": "unverifiable",
+          "reason": "rotation_ownership_unverifiable"
+        }
+      }
+    ],
+    "block_for_3": [
+      {
+        "counterfactual": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 10,
+        "normative": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      }
+    ],
+    "position_for_2c": [
+      {
+        "counterfactual": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 5,
+        "normative": {
+          "decision": "refuse",
+          "evidence": "unverifiable",
+          "reason": "rotation_ownership_unverifiable"
+        }
+      },
+      {
+        "counterfactual": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 6,
+        "normative": {
+          "decision": "refuse",
+          "evidence": "unverifiable",
+          "reason": "rotation_ownership_unverifiable"
+        }
+      },
+      {
+        "counterfactual": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 9,
+        "normative": {
+          "decision": "refuse",
+          "evidence": "unverifiable",
+          "reason": "rotation_ownership_unverifiable"
+        }
+      }
+    ],
+    "position_for_3": [
+      {
+        "counterfactual": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 7,
+        "normative": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      },
+      {
+        "counterfactual": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 8,
+        "normative": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      },
+      {
+        "counterfactual": {
+          "decision": "admit",
+          "evidence": "verified"
+        },
+        "index": 10,
+        "normative": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      }
+    ]
+  },
+  "delta": [
+    {
+      "derivation": {
+        "decision": "refuse",
+        "evidence": "unverifiable",
+        "lines": "225,234,313",
+        "reason": "rotation_ownership_unverifiable",
+        "step": "2(c)"
+      },
+      "derived": {
+        "decision": "refuse",
+        "evidence": "unverifiable",
+        "reason": "rotation_ownership_unverifiable"
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "unverifiable",
+        "reason": "rotation_ownership_unverifiable"
+      },
+      "index": 9,
+      "match": true,
+      "model_input": {
+        "binding": {
+          "anchor_time": 1800,
+          "continuity_signature": "predecessor_pq",
+          "id": "owner-rotation-2",
+          "pos": {
+            "blockNumber": 1800,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 0
+          },
+          "possession": "verified",
+          "pq_pubkey": "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1",
+          "predecessor": "seller-genesis",
+          "secp256k1_pubkey": "0x5e11e40000000000000000000000000000000a01",
+          "succession_transfer": null
+        },
+        "held_rotations": [
+          {
+            "anchor_time": 1800,
+            "id": "held-rotation",
+            "pos": {
+              "blockNumber": 1801,
+              "chainId": 1,
+              "logIndex": 0,
+              "transactionIndex": 1
+            },
+            "reason": "rotation_ownership_unverifiable"
+          }
+        ],
+        "recovery": null,
+        "registry": true,
+        "terminal": {
+          "terminal_owner": false,
+          "unlifted_incident": false
+        },
+        "tip": {
+          "anchor_time": 1000,
+          "id": "seller-genesis",
+          "pos": {
+            "blockNumber": 1000,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 0
+          },
+          "pq_pubkey": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b",
+          "secp256k1_pubkey": "0x5e11e40000000000000000000000000000000a01"
+        },
+        "transfers": [],
+        "transfers_complete": true
+      },
+      "name": "H: distinct hold in next block at the same time"
+    },
+    {
+      "derivation": {
+        "decision": "refuse",
+        "evidence": "refuted",
+        "lines": "235",
+        "reason": null,
+        "step": "3"
+      },
+      "derived": {
+        "decision": "refuse",
+        "evidence": "refuted"
+      },
+      "expected": {
+        "decision": "refuse",
+        "evidence": "refuted"
+      },
+      "index": 10,
+      "match": true,
+      "model_input": {
+        "binding": {
+          "anchor_time": 1000,
+          "continuity_signature": "predecessor_pq",
+          "id": "owner-rotation-2",
+          "pos": {
+            "blockNumber": 1001,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 1
+          },
+          "possession": "verified",
+          "pq_pubkey": "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1",
+          "predecessor": "seller-genesis",
+          "secp256k1_pubkey": "0x5e11e40000000000000000000000000000000a01",
+          "succession_transfer": null
+        },
+        "held_rotations": [],
+        "recovery": null,
+        "registry": true,
+        "terminal": {
+          "terminal_owner": false,
+          "unlifted_incident": false
+        },
+        "tip": {
+          "anchor_time": 1000,
+          "id": "seller-genesis",
+          "pos": {
+            "blockNumber": 1000,
+            "chainId": 1,
+            "logIndex": 0,
+            "transactionIndex": 0
+          },
+          "pq_pubkey": "6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b6e2b",
+          "secp256k1_pubkey": "0x5e11e40000000000000000000000000000000a01"
+        },
+        "transfers": [],
+        "transfers_complete": true
+      },
+      "name": "T: successor in next block at the same time"
+    }
+  ],
+  "delta_group": "successor-paths/held_rotation_admission_cases",
+  "groups": {
+    "successor-paths/anchor_finality_cases": {
+      "cases": 9,
+      "fields": 15,
+      "matching": 9,
+      "previous_identical": 9
+    },
+    "successor-paths/held_rotation_admission_cases": {
+      "cases": 11,
+      "fields": 28,
+      "matching": 11,
+      "previous_identical": 9
+    },
+    "successor-paths/recovery_distinct_key_cases": {
+      "cases": 5,
+      "fields": 10,
+      "matching": 5,
+      "previous_identical": 5
+    },
+    "successor-paths/rotation_resolution_cases": {
+      "cases": 5,
+      "fields": 10,
+      "matching": 5,
+      "previous_identical": 5
+    },
+    "successor-paths/succession_cases": {
+      "cases": 32,
+      "fields": 71,
+      "matching": 32,
+      "previous_identical": 32
+    },
+    "terminal-message/cases": {
+      "cases": 7,
+      "fields": 14,
+      "matching": 7,
+      "previous_identical": 7
+    },
+    "terminal-resolution/cases": {
+      "cases": 63,
+      "fields": 103,
+      "matching": 63,
+      "previous_identical": 63
+    },
+    "terminal-signer/cases": {
+      "cases": 14,
+      "fields": 28,
+      "matching": 14,
+      "previous_identical": 14
+    },
+    "terminal-signer/resolution_cases": {
+      "cases": 9,
+      "fields": 15,
+      "matching": 9,
+      "previous_identical": 9
+    },
+    "terminal-transfer/cases": {
+      "cases": 13,
+      "fields": 26,
+      "matching": 13,
+      "previous_identical": 13
+    }
+  },
+  "head": "d7dc61d9fe8eba2ec488a7e4a4bde3fe2043929c",
+  "previous_groups_sha256": "2febf5014c540c821e8301f08ad38b7c7abba7b53cbf45a3b6eda131d35599e7",
+  "previous_head": "3308489354dfdb6ba305ca12db3ff5aad1d2549d",
+  "reference_comparison": {
+    "delta": [
+      {
+        "index": 9,
+        "reference": {
+          "decision": "refuse",
+          "evidence": "unverifiable",
+          "reason": "rotation_ownership_unverifiable"
+        }
+      },
+      {
+        "index": 10,
+        "reference": {
+          "decision": "refuse",
+          "evidence": "refuted"
+        }
+      }
+    ],
+    "groups": {
+      "successor-paths/anchor_finality_cases": 9,
+      "successor-paths/held_rotation_admission_cases": 11,
+      "successor-paths/recovery_distinct_key_cases": 5,
+      "successor-paths/rotation_resolution_cases": 5,
+      "successor-paths/succession_cases": 32,
+      "terminal-message/cases": 7,
+      "terminal-resolution/cases": 63,
+      "terminal-signer/cases": 14,
+      "terminal-signer/resolution_cases": 9,
+      "terminal-transfer/cases": 13
+    },
+    "matching": 168
+  },
+  "totals": {
+    "cases": 168,
+    "fields": 320,
+    "matching": 168,
+    "previous_identical": 166
+  }
+}
