@@ -1,0 +1,561 @@
+{
+  "title": "ERC-8404 combined failures | Field comparison",
+  "head": "a479a7b01dc640bc09c4b74d0cca7acd4ec6984c",
+  "frozenDerivationSha256": "af757534acd5c64afa3d4cc3a51a57a29c5c3ac67f6025a4f0f9fda247ca9c09",
+  "inputsSha256": "35f04fb4013de642701ae6d627f5876252a385a422d5551c9ae0c05fa8f28827",
+  "releaseSha256": "5887d8b602b2a22a85f6e7e20d0cdf8264767ce32221775f07d94e7c0c661445",
+  "restoredSource": {
+    "bytes": 83257,
+    "sha256": "ef9e72db6643033bfc4381be67d6ccbfccc0da4f9a4dee4822b19ee7c96a9ff5",
+    "gitBlob": "a2c0c55b3395b7bbfc8d4115ffc25665a4e471c2"
+  },
+  "summary": {
+    "reports": 10,
+    "allComparableFieldsAgree": 10,
+    "byField": {
+      "disposition": {
+        "compared": 10,
+        "matched": 10
+      },
+      "evaluationPerformed": {
+        "compared": 10,
+        "matched": 10
+      },
+      "decisivePredicate": {
+        "compared": 10,
+        "matched": 10
+      },
+      "originalChecks": {
+        "compared": 3,
+        "matched": 3
+      },
+      "rawOriginal": {
+        "compared": 3,
+        "matched": 3
+      },
+      "candidateOutcome": {
+        "compared": 1,
+        "matched": 1
+      }
+    },
+    "directCompared": 27,
+    "directMatched": 27,
+    "releasedFields": 38,
+    "unscoredFields": 1,
+    "controlsCountedAsReports": 0
+  },
+  "predicateToReason": {
+    "envelope_shape": "PROFILE_SCHEMA_INVALID",
+    "profile_identity": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "payload_gap": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "package_gap": "DEPENDENCY_UNAVAILABLE",
+    "package_integrity": "DEPENDENCY_DIGEST_MISMATCH",
+    "supplied_identity": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+    "supplied_projection": "ORIGINAL_PROJECTION_MISMATCH",
+    "witness_projection": "ORIGINAL_PROJECTION_MISMATCH",
+    "four_way_equality": "IDENTICAL",
+    "candidate_difference": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED"
+  },
+  "cases": {
+    "C1": {
+      "line": "L705",
+      "terminalStep": "1",
+      "terminalCheck": "generic manifest schema validation",
+      "checks": {
+        "disposition": {
+          "released": "GATE_REJECTED",
+          "comparedWith": "GATE_REJECTED",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": false,
+          "comparedWith": false,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "PROFILE_SCHEMA_INVALID",
+          "comparedWith": "PROFILE_SCHEMA_INVALID",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "envelope_shape"
+        }
+      },
+      "omittedScopeFields": [
+        "originalChecks",
+        "rawOriginal"
+      ],
+      "unscored": {},
+      "comparableFieldsAgree": true
+    },
+    "C2": {
+      "line": "L706",
+      "terminalStep": "2",
+      "terminalCheck": "verificationProfileDigest comparison",
+      "checks": {
+        "disposition": {
+          "released": "GATE_REJECTED",
+          "comparedWith": "GATE_REJECTED",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": false,
+          "comparedWith": false,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "comparedWith": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "profile_identity"
+        }
+      },
+      "omittedScopeFields": [
+        "originalChecks",
+        "rawOriginal"
+      ],
+      "unscored": {},
+      "comparableFieldsAgree": true
+    },
+    "C3": {
+      "line": "L707",
+      "terminalStep": "3",
+      "terminalCheck": "enumerable PRESENT payload availability",
+      "checks": {
+        "disposition": {
+          "released": "CANNOT_RECOMPUTE",
+          "comparedWith": "CANNOT_RECOMPUTE",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": false,
+          "comparedWith": false,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "comparedWith": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "payload_gap"
+        }
+      },
+      "omittedScopeFields": [
+        "originalChecks",
+        "rawOriginal"
+      ],
+      "unscored": {},
+      "comparableFieldsAgree": true
+    },
+    "C4": {
+      "line": "L708",
+      "terminalStep": "3",
+      "terminalCheck": "required dependency resolution",
+      "checks": {
+        "disposition": {
+          "released": "CANNOT_RECOMPUTE",
+          "comparedWith": "CANNOT_RECOMPUTE",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": false,
+          "comparedWith": false,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "DEPENDENCY_UNAVAILABLE",
+          "comparedWith": "DEPENDENCY_UNAVAILABLE",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "package_gap"
+        }
+      },
+      "omittedScopeFields": [
+        "originalChecks",
+        "rawOriginal"
+      ],
+      "unscored": {},
+      "comparableFieldsAgree": true
+    },
+    "C5": {
+      "line": "L709",
+      "terminalStep": "3",
+      "terminalCheck": "required dependency byte pin",
+      "checks": {
+        "disposition": {
+          "released": "CANNOT_RECOMPUTE",
+          "comparedWith": "CANNOT_RECOMPUTE",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": false,
+          "comparedWith": false,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "DEPENDENCY_DIGEST_MISMATCH",
+          "comparedWith": "DEPENDENCY_DIGEST_MISMATCH",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "package_integrity"
+        }
+      },
+      "omittedScopeFields": [
+        "originalChecks",
+        "rawOriginal"
+      ],
+      "unscored": {},
+      "comparableFieldsAgree": true
+    },
+    "C6": {
+      "line": "L710",
+      "terminalStep": "4d",
+      "terminalCheck": "supplied canonical result digest",
+      "checks": {
+        "disposition": {
+          "released": "GATE_REJECTED",
+          "comparedWith": "GATE_REJECTED",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": false,
+          "comparedWith": false,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+          "comparedWith": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "supplied_identity"
+        }
+      },
+      "omittedScopeFields": [
+        "originalChecks",
+        "rawOriginal"
+      ],
+      "unscored": {},
+      "comparableFieldsAgree": true
+    },
+    "C7": {
+      "line": "L711",
+      "terminalStep": "4d",
+      "terminalCheck": "supplied result projections",
+      "checks": {
+        "disposition": {
+          "released": "GATE_REJECTED",
+          "comparedWith": "GATE_REJECTED",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": false,
+          "comparedWith": false,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "ORIGINAL_PROJECTION_MISMATCH",
+          "comparedWith": "ORIGINAL_PROJECTION_MISMATCH",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "supplied_projection"
+        }
+      },
+      "omittedScopeFields": [
+        "originalChecks",
+        "rawOriginal"
+      ],
+      "unscored": {},
+      "comparableFieldsAgree": true,
+      "readings": {
+        "suppliedOriginal": true,
+        "absentWithReconstruction": {
+          "terminalStep": "5",
+          "predicate": "payload_consistency",
+          "sameDisposition": true,
+          "sameInvocation": true,
+          "samePredicate": false
+        },
+        "presenceExplicitInCondition": false,
+        "availabilityDefault": "L701",
+        "alternativeRetained": true,
+        "interpretation": "The reason selects a projection. With no invocation this is 4d. L701 supplies availability, but L398 defines absence by actual supply or resolution. Without that link, the input premise remains material. Under permitted deferral, L413 would reject the payload first."
+      }
+    },
+    "A1": {
+      "line": "L719",
+      "terminalStep": "10",
+      "terminalCheck": "all four identities equal",
+      "checks": {
+        "disposition": {
+          "released": "REPRODUCED",
+          "comparedWith": "REPRODUCED",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": true,
+          "comparedWith": true,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "IDENTICAL",
+          "comparedWith": "IDENTICAL",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "four_way_equality"
+        },
+        "originalChecks": {
+          "released": "MATCHING_WITNESS_VALIDATED",
+          "comparedWith": "MATCHING_WITNESS_VALIDATED",
+          "basis": "direct",
+          "match": true
+        },
+        "rawOriginal": {
+          "released": "NOT_PERFORMED",
+          "comparedWith": "NOT_PERFORMED",
+          "basis": "direct",
+          "match": true
+        }
+      },
+      "omittedScopeFields": [],
+      "unscored": {},
+      "comparableFieldsAgree": true
+    },
+    "A2": {
+      "line": "L720",
+      "terminalStep": "9",
+      "terminalCheck": "candidate result digest inequality",
+      "checks": {
+        "disposition": {
+          "released": "DIVERGED",
+          "comparedWith": "DIVERGED",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "status"
+        },
+        "evaluationPerformed": {
+          "released": true,
+          "comparedWith": true,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+          "comparedWith": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "candidate_difference"
+        },
+        "originalChecks": {
+          "released": "NO_MATCHING_WITNESS",
+          "comparedWith": "NO_MATCHING_WITNESS",
+          "basis": "direct",
+          "match": true
+        },
+        "rawOriginal": {
+          "released": "NOT_PERFORMED",
+          "comparedWith": "NOT_PERFORMED",
+          "basis": "direct",
+          "match": true
+        },
+        "candidateOutcome": {
+          "released": "VERIFIED",
+          "comparedWith": "VERIFIED",
+          "basis": "direct",
+          "match": true
+        }
+      },
+      "omittedScopeFields": [],
+      "unscored": {
+        "candidateReason": {
+          "released": "rvr.v0.digest_match",
+          "classification": "not determined in phase 1",
+          "basis": "L54 and L419 leave the candidate reason to the profile or a named contract. A verification outcome alone does not determine it."
+        }
+      },
+      "comparableFieldsAgree": true
+    },
+    "A3": {
+      "line": "L721",
+      "terminalStep": "9",
+      "terminalCheck": "matching witness projections",
+      "checks": {
+        "disposition": {
+          "released": "GATE_REJECTED",
+          "comparedWith": "GATE_REJECTED",
+          "basis": "direct",
+          "match": true,
+          "wireKey": "disposition"
+        },
+        "evaluationPerformed": {
+          "released": true,
+          "comparedWith": true,
+          "basis": "direct",
+          "match": true
+        },
+        "decisivePredicate": {
+          "released": "ORIGINAL_PROJECTION_MISMATCH",
+          "comparedWith": "ORIGINAL_PROJECTION_MISMATCH",
+          "basis": "post-freeze name mapping",
+          "match": true,
+          "wireKey": "reason",
+          "predicate": "witness_projection"
+        },
+        "originalChecks": {
+          "released": "FAILED",
+          "comparedWith": "FAILED",
+          "basis": "direct",
+          "match": true
+        },
+        "rawOriginal": {
+          "released": "NOT_PERFORMED",
+          "comparedWith": "NOT_PERFORMED",
+          "basis": "direct",
+          "match": true
+        }
+      },
+      "omittedScopeFields": [],
+      "unscored": {},
+      "comparableFieldsAgree": true
+    }
+  },
+  "controls": {
+    "requirement": "- a combined control in which a step-3 failure takes precedence over a contradictory original projection, and a companion control that restores availability and reaches the projection gate;",
+    "line": "L479",
+    "separateReports": 0,
+    "K1": {
+      "invariant": {
+        "terminalStep": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "originalValidationScope": {
+          "originalChecks": "NOT_REACHED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "recomputationStatus",
+        "associatedResult": "absent"
+      },
+      "satisfiesPrecedence": {
+        "dependency_missing": true,
+        "dependency_mismatch": true,
+        "payload_missing": true
+      },
+      "subcheckDeterminedByL479": false,
+      "tableRelation": "C4 at L708 directly realizes the missing-dependency variant. L694 gives the same status for a missing required dependency. C3 and C5 demonstrate step 3 but lack the same projection conflict.",
+      "C4": {
+        "terminalStep": "3",
+        "predicate": "package_gap",
+        "comparableFieldsAgree": true,
+        "fieldMatches": {
+          "disposition": true,
+          "evaluationPerformed": true,
+          "decisivePredicate": true
+        }
+      }
+    },
+    "K2": {
+      "invariant": {
+        "disposition": "GATE_REJECTED",
+        "observationArm": "admissionDisposition",
+        "associatedResult": "absent"
+      },
+      "satisfiesProjectionGate": {
+        "supplied": true,
+        "reconstructed": true
+      },
+      "timingDeterminedByL479": false,
+      "relatedText": "L478 requires a projection control preserving the result digest. L695 covers either representation. L668 illustrates the post-invocation gate. None establishes a paired replay.",
+      "tableRelation": "No released report identifies itself as the restored companion. C7 matches the supplied route but adds a wrong resolved payload. A3 matches the reconstructed route on a different original-input premise.",
+      "overlaps": {
+        "L711": {
+          "supplied": {
+            "terminalStep": "4d",
+            "predicate": "supplied_projection",
+            "comparableFieldsAgree": true,
+            "fieldMatches": {
+              "disposition": true,
+              "evaluationPerformed": true,
+              "decisivePredicate": true
+            }
+          },
+          "reconstructed": {
+            "terminalStep": "9",
+            "predicate": "witness_projection",
+            "comparableFieldsAgree": false,
+            "fieldMatches": {
+              "disposition": true,
+              "evaluationPerformed": false,
+              "decisivePredicate": true
+            }
+          }
+        },
+        "L721": {
+          "supplied": {
+            "terminalStep": "4d",
+            "predicate": "supplied_projection",
+            "comparableFieldsAgree": false,
+            "fieldMatches": {
+              "disposition": true,
+              "evaluationPerformed": false,
+              "decisivePredicate": true,
+              "originalChecks": true,
+              "rawOriginal": false
+            }
+          },
+          "reconstructed": {
+            "terminalStep": "9",
+            "predicate": "witness_projection",
+            "comparableFieldsAgree": true,
+            "fieldMatches": {
+              "disposition": true,
+              "evaluationPerformed": true,
+              "decisivePredicate": true,
+              "originalChecks": true,
+              "rawOriginal": true
+            }
+          }
+        }
+      },
+      "reportedCompanion": "none identified",
+      "isolatedRestoration": "Remove only the missing dependency defect from C4 while retaining the L701 supplied-input reading. L411 rejects at 4d before invocation. The absent-original route instead needs a matching witness under L420."
+    },
+    "limits": "L479 specifies a pair of controls. L402, L411, L420 and L441-L443 provide their consequences. The overlaps establish observable agreement only, without proving a paired execution."
+  },
+  "limits": [
+    "Reason names were mapped after release. No report supplies an explicit step number.",
+    "Missing scope fields in a reduced report are unobserved, never defaulted.",
+    "No authenticated common report contract and options were supplied. No report-byte match is claimed under L456-L460."
+  ]
+}

@@ -1,0 +1,793 @@
+{
+  "title": "ERC-8404 independent normative derivation of combined failures",
+  "phase": 1,
+  "head": "a479a7b01dc640bc09c4b74d0cca7acd4ec6984c",
+  "inputZipSha256": "35f04fb4013de642701ae6d627f5876252a385a422d5551c9ae0c05fa8f28827",
+  "redactedSha256": "c38d88a5476d8527faffff55ae27af83d7b762d73b72a8bcade9e4fe3815684b",
+  "conditionsSha256": "0a83cd18ce9fbcf73bdb68b075cb313c4b6a0522e02238fa5d7b22763a3fe4aa",
+  "source": "https://github.com/ethereum/ERCs/blob/a479a7b01dc640bc09c4b74d0cca7acd4ec6984c/ERCS/erc-8404.md",
+  "method": "Ordered model of abstract conditions. No production verifier or local report encoding. Labels name checks, not example diagnostics. Evaluation flags describe the modeled invocation.",
+  "rulesForAll": [
+    "L317, L398, L424, L426: the authenticated procedure controls. Stop at the first terminal check. Never substitute a stored answer.",
+    "L60-L66, L415-L416, L430-L450: invocation begins at 7. A gate has no status or outcome. The named observation arm fixes applicable fields. Each result here is a derivation record. Labels and unspecified values are metadata outside the wire report.",
+    "L432-L435, L450: scope describes actual original checks. A raw ingress pass alone does not validate the supplied result. No supplied ingress occurs on reconstruction.",
+    "L670, L701, L715: the combined examples use status even for a gate. The original-availability examples use disposition for a gate. A reduced illustration need not display every semantic field.",
+    "L701: unnamed inputs in C are valid and available. See the C7 presence boundary below. A receipt projection disagreement is only relational (L81, L392-L394, L409). The descriptor sequence is enumerable with usable statuses and locators (L402).",
+    "L319-L321, L398, L411, L715, L723: A has no original bytes and earlier checks pass. Reconstruction is permitted and all applicable independent obligations are met. An unmet actual-byte requirement would instead stop at 4d.",
+    "L414-L420, L422: a successful candidate uses the authenticated canonical-result contract. Only a matching witness permits projection checks without supplied bytes. Identity comparison at 10 follows successful original checks."
+  ],
+  "cases": {
+    "C1": {
+      "line": "L705",
+      "condition": "Generic manifest schema violation and manifest digest mismatch",
+      "premises": "L701",
+      "facts": [
+        "schema_bad",
+        "manifest_mismatch"
+      ],
+      "result": {
+        "terminalStep": "1",
+        "terminalCheck": "generic manifest schema validation",
+        "disposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "localLabel": "envelope_shape",
+        "originalValidationScope": {
+          "originalChecks": "NOT_REACHED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "admissionDisposition",
+        "associatedResult": "absent",
+        "why": "The authenticated generic schema rejects the manifest before its identity can be compared at step 2.",
+        "rules": [
+          "L212-L233",
+          "L350",
+          "L400-L401",
+          "L441"
+        ],
+        "path": [
+          "1"
+        ]
+      }
+    },
+    "C2": {
+      "line": "L706",
+      "condition": "Manifest digest mismatch and unavailable required dependency",
+      "premises": "L701",
+      "facts": [
+        "manifest_mismatch",
+        "dependency_missing"
+      ],
+      "result": {
+        "terminalStep": "2",
+        "terminalCheck": "verificationProfileDigest comparison",
+        "disposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "localLabel": "profile_identity",
+        "originalValidationScope": {
+          "originalChecks": "NOT_REACHED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "admissionDisposition",
+        "associatedResult": "absent",
+        "why": "The canonical manifest hash differs from the receipt commitment. Neither the next pin comparison nor dependency retrieval is reached.",
+        "rules": [
+          "L125-L132",
+          "L350",
+          "L401-L402",
+          "L441"
+        ],
+        "path": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    "C3": {
+      "line": "L707",
+      "condition": "Missing committed-present payload and original result digest mismatch",
+      "premises": "L701",
+      "facts": [
+        "payload_missing",
+        "original_mismatch"
+      ],
+      "result": {
+        "terminalStep": "3",
+        "terminalCheck": "enumerable PRESENT payload availability",
+        "disposition": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "localLabel": "payload_gap",
+        "originalValidationScope": {
+          "originalChecks": "NOT_REACHED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "recomputationStatus",
+        "associatedResult": "absent",
+        "why": "The descriptor commits to PRESENT and the payload cannot be resolved. This precedes any supplied-result digest or projection check.",
+        "rules": [
+          "L153-L163",
+          "L184",
+          "L402",
+          "L411",
+          "L443"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3.dependencies",
+          "3"
+        ]
+      }
+    },
+    "C4": {
+      "line": "L708",
+      "condition": "Missing required dependency and contradictory receipt projection",
+      "premises": "L701",
+      "facts": [
+        "dependency_missing",
+        "projection_conflict"
+      ],
+      "result": {
+        "terminalStep": "3",
+        "terminalCheck": "required dependency resolution",
+        "disposition": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "localLabel": "package_gap",
+        "originalValidationScope": {
+          "originalChecks": "NOT_REACHED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "recomputationStatus",
+        "associatedResult": "absent",
+        "why": "No bytes are available for a required dependency. This blocks invocation before any projection check.",
+        "rules": [
+          "L62",
+          "L244",
+          "L339-L348",
+          "L402",
+          "L411",
+          "L420",
+          "L443"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    "C5": {
+      "line": "L709",
+      "condition": "Wrong required dependency digest and bytes claiming an unsupported dialect",
+      "premises": "L701",
+      "facts": [
+        "dependency_mismatch",
+        "dialect_claim"
+      ],
+      "result": {
+        "terminalStep": "3",
+        "terminalCheck": "required dependency byte pin",
+        "disposition": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "localLabel": "package_integrity",
+        "originalValidationScope": {
+          "originalChecks": "NOT_REACHED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "recomputationStatus",
+        "associatedResult": "absent",
+        "why": "The required bytes fail their SHA-256 pin. They cannot be interpreted, including any claim about dialect support. No projection check is reached.",
+        "rules": [
+          "L62",
+          "L339-L348",
+          "L386",
+          "L402",
+          "L405-L407",
+          "L443"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    "C6": {
+      "line": "L710",
+      "condition": "Original result digest mismatch and contradictory receipt projection, all inputs available",
+      "premises": "L701",
+      "facts": [
+        "original_mismatch",
+        "projection_conflict"
+      ],
+      "result": {
+        "terminalStep": "4d",
+        "terminalCheck": "supplied canonical result digest",
+        "disposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "localLabel": "supplied_identity",
+        "originalValidationScope": {
+          "originalChecks": "FAILED",
+          "rawOriginal": "INGRESS_PASSED"
+        },
+        "observationArm": "admissionDisposition",
+        "associatedResult": "absent",
+        "why": "After ingress and shape checks, compare the canonical digest first. Its mismatch ends 4d before either projection comparison. The same substep does not make these checks simultaneous.",
+        "rules": [
+          "L134-L135",
+          "L297-L303",
+          "L411",
+          "L424",
+          "L452",
+          "L441"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3.dependencies",
+          "3.availability",
+          "4.capability",
+          "4a",
+          "4b",
+          "4c",
+          "4d"
+        ]
+      }
+    },
+    "C7": {
+      "line": "L711",
+      "condition": "Contradictory receipt projection and a resolved PRESENT payload with the wrong bytes",
+      "premises": "L701",
+      "facts": [
+        "projection_conflict",
+        "resolved_bytes_bad"
+      ],
+      "result": {
+        "terminalStep": "4d",
+        "terminalCheck": "supplied result projections",
+        "disposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "localLabel": "supplied_projection",
+        "originalValidationScope": {
+          "originalChecks": "FAILED",
+          "rawOriginal": "INGRESS_PASSED"
+        },
+        "observationArm": "admissionDisposition",
+        "associatedResult": "absent",
+        "why": "The supplied result passes its digest check. A receipt projection then disagrees. A resolved payload passed availability even if its bytes are wrong. Consistency belongs to step 5.",
+        "rules": [
+          "L163",
+          "L392-L394",
+          "L402",
+          "L409",
+          "L411",
+          "L413",
+          "L441"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3.dependencies",
+          "3.availability",
+          "4.capability",
+          "4a",
+          "4b",
+          "4c",
+          "4d"
+        ]
+      }
+    },
+    "A1": {
+      "line": "L719",
+      "condition": "No original bytes, all identities match, and both projections validate on the reconstructed witness",
+      "premises": "L715",
+      "facts": [
+        "no_original",
+        "equal_result",
+        "other_identities_equal",
+        "projections_equal"
+      ],
+      "result": {
+        "terminalStep": "10",
+        "terminalCheck": "all four identities equal",
+        "disposition": "REPRODUCED",
+        "evaluationPerformed": true,
+        "localLabel": "four_way_equality",
+        "originalValidationScope": {
+          "originalChecks": "MATCHING_WITNESS_VALIDATED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "recomputationStatus",
+        "associatedResult": "exact valid candidate bytes",
+        "why": "Both projections match the reconstructed witness. Claim, evidence set, profile and canonical result identities all match. No defect decides. No supplied representation was examined.",
+        "rules": [
+          "L60",
+          "L73-L78",
+          "L411",
+          "L414-L417",
+          "L420",
+          "L422",
+          "L448",
+          "L450",
+          "L445"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3.dependencies",
+          "3.availability",
+          "4.capability",
+          "4a",
+          "4b",
+          "4c",
+          "4d.defer",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9.witness",
+          "10"
+        ],
+        "verificationOutcomeScope": "CANDIDATE",
+        "requiredButUnspecified": [
+          "canonicalResultDigest",
+          "verificationOutcome"
+        ]
+      }
+    },
+    "A2": {
+      "line": "L720",
+      "condition": "No original bytes, the valid candidate result hashes differently, and its outcome is VERIFIED",
+      "premises": "L715",
+      "facts": [
+        "no_original",
+        "different_result",
+        "candidate_verified"
+      ],
+      "result": {
+        "terminalStep": "9",
+        "terminalCheck": "candidate result digest inequality",
+        "disposition": "DIVERGED",
+        "evaluationPerformed": true,
+        "localLabel": "candidate_difference",
+        "originalValidationScope": {
+          "originalChecks": "NO_MATCHING_WITNESS",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "recomputationStatus",
+        "associatedResult": "exact valid candidate bytes",
+        "why": "The candidate digest differs. No matching witness exists. The original shape and projections remain unvalidated. VERIFIED describes the candidate alone. Step 10 is unnecessary.",
+        "rules": [
+          "L61",
+          "L411",
+          "L415-L419",
+          "L448",
+          "L450",
+          "L446"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3.dependencies",
+          "3.availability",
+          "4.capability",
+          "4a",
+          "4b",
+          "4c",
+          "4d.defer",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "verificationOutcomeScope": "CANDIDATE",
+        "requiredButUnspecified": [
+          "canonicalResultDigest"
+        ],
+        "verificationOutcome": "VERIFIED"
+      }
+    },
+    "A3": {
+      "line": "L721",
+      "condition": "No original bytes, matching result digest, and one receipt projection contradicts the reconstructed witness",
+      "premises": "L715",
+      "facts": [
+        "no_original",
+        "equal_result",
+        "projection_conflict"
+      ],
+      "result": {
+        "terminalStep": "9",
+        "terminalCheck": "matching witness projections",
+        "disposition": "GATE_REJECTED",
+        "evaluationPerformed": true,
+        "localLabel": "witness_projection",
+        "originalValidationScope": {
+          "originalChecks": "FAILED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "admissionDisposition",
+        "associatedResult": "absent",
+        "why": "Equal digests permit use of the exact candidate bytes as witness. A projection fails after invocation. No status, outcome or candidate bytes attach to this gate, even if another identity differs.",
+        "rules": [
+          "L64",
+          "L392-L394",
+          "L411",
+          "L415-L417",
+          "L420",
+          "L437",
+          "L450",
+          "L442"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3.dependencies",
+          "3.availability",
+          "4.capability",
+          "4a",
+          "4b",
+          "4c",
+          "4d.defer",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      }
+    },
+    "K1": {
+      "line": "L479",
+      "condition": "combined control: a step-3 failure takes precedence over a contradictory original projection",
+      "invariant": {
+        "terminalStep": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "originalValidationScope": {
+          "originalChecks": "NOT_REACHED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "recomputationStatus",
+        "associatedResult": "absent"
+      },
+      "alternatives": {
+        "dependency_missing": {
+          "terminalStep": "3",
+          "terminalCheck": "required dependency resolution",
+          "disposition": "CANNOT_RECOMPUTE",
+          "evaluationPerformed": false,
+          "localLabel": "package_gap",
+          "originalValidationScope": {
+            "originalChecks": "NOT_REACHED",
+            "rawOriginal": "NOT_PERFORMED"
+          },
+          "observationArm": "recomputationStatus",
+          "associatedResult": "absent",
+          "why": "No bytes are available for a required dependency. This blocks invocation before any projection check.",
+          "rules": [
+            "L62",
+            "L244",
+            "L339-L348",
+            "L402",
+            "L411",
+            "L420",
+            "L443"
+          ],
+          "path": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "dependency_mismatch": {
+          "terminalStep": "3",
+          "terminalCheck": "required dependency byte pin",
+          "disposition": "CANNOT_RECOMPUTE",
+          "evaluationPerformed": false,
+          "localLabel": "package_integrity",
+          "originalValidationScope": {
+            "originalChecks": "NOT_REACHED",
+            "rawOriginal": "NOT_PERFORMED"
+          },
+          "observationArm": "recomputationStatus",
+          "associatedResult": "absent",
+          "why": "The required bytes fail their SHA-256 pin. They cannot be interpreted, including any claim about dialect support. No projection check is reached.",
+          "rules": [
+            "L62",
+            "L339-L348",
+            "L386",
+            "L402",
+            "L405-L407",
+            "L443"
+          ],
+          "path": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "payload_missing": {
+          "terminalStep": "3",
+          "terminalCheck": "enumerable PRESENT payload availability",
+          "disposition": "CANNOT_RECOMPUTE",
+          "evaluationPerformed": false,
+          "localLabel": "payload_gap",
+          "originalValidationScope": {
+            "originalChecks": "NOT_REACHED",
+            "rawOriginal": "NOT_PERFORMED"
+          },
+          "observationArm": "recomputationStatus",
+          "associatedResult": "absent",
+          "why": "The descriptor commits to PRESENT and the payload cannot be resolved. This precedes any supplied-result digest or projection check.",
+          "rules": [
+            "L153-L163",
+            "L184",
+            "L402",
+            "L411",
+            "L443"
+          ],
+          "path": [
+            "1",
+            "2",
+            "3.dependencies",
+            "3"
+          ]
+        }
+      }
+    },
+    "K2": {
+      "line": "L479",
+      "condition": "companion control: restores availability and reaches the projection gate",
+      "invariant": {
+        "disposition": "GATE_REJECTED",
+        "observationArm": "admissionDisposition",
+        "associatedResult": "absent"
+      },
+      "alternatives": {
+        "supplied": {
+          "terminalStep": "4d",
+          "terminalCheck": "supplied result projections",
+          "disposition": "GATE_REJECTED",
+          "evaluationPerformed": false,
+          "localLabel": "supplied_projection",
+          "originalValidationScope": {
+            "originalChecks": "FAILED",
+            "rawOriginal": "INGRESS_PASSED"
+          },
+          "observationArm": "admissionDisposition",
+          "associatedResult": "absent",
+          "why": "The supplied result passes its digest check. A receipt projection then disagrees. A resolved payload passed availability even if its bytes are wrong. Consistency belongs to step 5.",
+          "rules": [
+            "L163",
+            "L392-L394",
+            "L402",
+            "L409",
+            "L411",
+            "L413",
+            "L441"
+          ],
+          "path": [
+            "1",
+            "2",
+            "3.dependencies",
+            "3.availability",
+            "4.capability",
+            "4a",
+            "4b",
+            "4c",
+            "4d"
+          ]
+        },
+        "reconstructed": {
+          "terminalStep": "9",
+          "terminalCheck": "matching witness projections",
+          "disposition": "GATE_REJECTED",
+          "evaluationPerformed": true,
+          "localLabel": "witness_projection",
+          "originalValidationScope": {
+            "originalChecks": "FAILED",
+            "rawOriginal": "NOT_PERFORMED"
+          },
+          "observationArm": "admissionDisposition",
+          "associatedResult": "absent",
+          "why": "Equal digests permit use of the exact candidate bytes as witness. A projection fails after invocation. No status, outcome or candidate bytes attach to this gate, even if another identity differs.",
+          "rules": [
+            "L64",
+            "L392-L394",
+            "L411",
+            "L415-L417",
+            "L420",
+            "L437",
+            "L450",
+            "L442"
+          ],
+          "path": [
+            "1",
+            "2",
+            "3.dependencies",
+            "3.availability",
+            "4.capability",
+            "4a",
+            "4b",
+            "4c",
+            "4d.defer",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        }
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "cases": [
+        "K1"
+      ],
+      "lines": [
+        "L402",
+        "L473-L475",
+        "L479"
+      ],
+      "scope": "control specificity",
+      "detail": "L479 fixes step 3 and precedence, without naming the obstacle. A missing required dependency, failed required pin or unresolved committed-present payload each suffices. Restoring a failed pin requires providing the correct bytes. If restoration means retrieval alone, only the two missing-input realizations fit. The subcheck and local label are conditional."
+    },
+    {
+      "id": "F2",
+      "cases": [
+        "K2"
+      ],
+      "lines": [
+        "L398",
+        "L411",
+        "L415-L417",
+        "L420",
+        "L441-L442",
+        "L450",
+        "L478-L479",
+        "L486"
+      ],
+      "scope": "control specificity",
+      "detail": "L479 requires reaching the projection gate after restoration. It does not explicitly require original bytes. With supplied bytes and a matching digest, 4d rejects before invocation. With permitted reconstruction and a matching candidate digest, 9 rejects after invocation. The latter requires a reconstruction-capable profile. An unequal digest on that route never reaches the projection gate. The gate and absence of an associated result are invariant."
+    },
+    {
+      "id": "F3",
+      "cases": [
+        "C4",
+        "C6",
+        "C7",
+        "A3",
+        "K1",
+        "K2"
+      ],
+      "lines": [
+        "L392-L394",
+        "L409",
+        "L411",
+        "L420",
+        "L424",
+        "L452"
+      ],
+      "scope": "projection granularity",
+      "detail": "A contradictory projection need not specify outcome versus reasonCode. There is no prescribed order between those two comparisons. A contradiction is distinct from a generic receipt error or namespace violation. No particular projection, tie-break or diagnostic is inferred. C4, C6 and K1 do not reach the contradiction."
+    },
+    {
+      "id": "F4",
+      "cases": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "lines": [
+        "L317",
+        "L424",
+        "L430-L437",
+        "L452",
+        "L456-L460",
+        "L670",
+        "L701",
+        "L715"
+      ],
+      "scope": "semantic versus illustrative fields",
+      "detail": "The text fixes the first terminal check and observation arm. It does not supply enough information to derive the local reason spellings, exact reduced field sets or report bytes. A contract may choose among separately established facts of the same substep and disposition. It cannot reach a skipped check. A1 does not specify a candidate outcome. Neither A1 nor A2 gives exact candidate bytes, an exact digest value or a profile reason."
+    }
+  ],
+  "boundaries": [
+    {
+      "cases": [
+        "C7"
+      ],
+      "lines": [
+        "L398",
+        "L402",
+        "L411",
+        "L413",
+        "L701",
+        "L715"
+      ],
+      "detail": "C7 uses the L701 valid-and-available default for the original. If availability of an optional representation does not mean supplied or resolved, the condition alone lacks a presence bit. With no original and permitted reconstruction, the alternative below reaches step 5 first. The same gate and invocation flag then have a different cause. This is a sensitivity to the original-input premise, not a second run counted in the twelve.",
+      "ifAbsentAndReconstructionPermitted": {
+        "terminalStep": "5",
+        "terminalCheck": "resolved PRESENT byte consistency",
+        "disposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "localLabel": "payload_consistency",
+        "originalValidationScope": {
+          "originalChecks": "NOT_REACHED",
+          "rawOriginal": "NOT_PERFORMED"
+        },
+        "observationArm": "admissionDisposition",
+        "associatedResult": "absent",
+        "why": "Resolution succeeded at step 3. With the original checks deferred, the descriptor mismatch is terminal before any possible witness comparison.",
+        "rules": [
+          "L163",
+          "L402",
+          "L411",
+          "L413",
+          "L420",
+          "L441"
+        ],
+        "path": [
+          "1",
+          "2",
+          "3.dependencies",
+          "3.availability",
+          "4.capability",
+          "4a",
+          "4b",
+          "4c",
+          "4d.defer",
+          "5"
+        ]
+      }
+    },
+    {
+      "cases": [
+        "C3"
+      ],
+      "lines": [
+        "L151-L163",
+        "L402",
+        "L701"
+      ],
+      "detail": "The missing payload is distinct from an unusable descriptor locator. L402 defers the whole sequence if enumeration, status or locator fails. L701 supplies no such defect. L153-L161 list no separate locator field, so the abstract control cannot identify the lookup mechanism."
+    },
+    {
+      "cases": [
+        "C6"
+      ],
+      "lines": [
+        "L411",
+        "L424",
+        "L452",
+        "L753"
+      ],
+      "detail": "The supplied canonical digest check precedes projection checks within 4d. A separate local diagnostic cannot change the first terminal check."
+    },
+    {
+      "cases": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "lines": [
+        "L419-L422",
+        "L435",
+        "L445-L450",
+        "L486-L487"
+      ],
+      "detail": "Only A2 specifies the candidate outcome. A3 does not require the other identities to match. A matching digest alone would not prove all four identities equal."
+    }
+  ]
+}
