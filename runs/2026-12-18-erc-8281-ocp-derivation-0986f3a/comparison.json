@@ -1,0 +1,576 @@
+{
+  "commit": "0986f3adf0f888f07df8d5be05e8a44c5bc38558",
+  "suite_sha256": "850b2c96e3f357c51e6cae09e1825069a8ee088690e6b95dfb14eeb5e51fcef8",
+  "output_sha256": "2a4e11eebbcc1732fc907116daade2a1690e0c32b6ad2626c04972c23ee0ddfd",
+  "receipt_model": "transaction-keyed",
+  "agreement": "33/33",
+  "agreed": 33,
+  "total": 33,
+  "verdicts_agreed": 33,
+  "disagreements": [],
+  "rejection_reasons_agreed": 26,
+  "rejection_reasons_total": 26,
+  "unconditional_response": {
+    "agreement": "32/33",
+    "agreed": 32,
+    "total": 33,
+    "verdicts_agreed": 32,
+    "disagreements": [
+      {
+        "id": "31",
+        "derived": "accept",
+        "expected": "reject",
+        "lines": [
+          "L154",
+          "L146-L152",
+          "L135-L142",
+          "L90",
+          "L115",
+          "L138",
+          "L160"
+        ],
+        "verdict_agrees": false,
+        "derived_code": "verified",
+        "mapped_reason": null,
+        "expected_reason": "receipt_not_found",
+        "reason_agrees": false,
+        "agrees": false,
+        "reason": "The observation digest, selected log, committer and block satisfy all applicable checks."
+      }
+    ]
+  },
+  "vectors": [
+    {
+      "id": "01",
+      "derived": "accept",
+      "expected": "pass",
+      "lines": [
+        "L154",
+        "L146-L152",
+        "L135-L142",
+        "L90",
+        "L115",
+        "L138",
+        "L160"
+      ],
+      "verdict_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "02",
+      "derived": "accept",
+      "expected": "pass",
+      "lines": [
+        "L154",
+        "L146-L152",
+        "L135-L142",
+        "L90",
+        "L115",
+        "L138",
+        "L160"
+      ],
+      "verdict_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "03",
+      "derived": "accept",
+      "expected": "pass",
+      "lines": [
+        "L154",
+        "L146-L152",
+        "L135-L142",
+        "L90",
+        "L115",
+        "L138",
+        "L160"
+      ],
+      "verdict_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "03b",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L149",
+        "L148",
+        "L84",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "recomputed_digest",
+      "mapped_reason": "digest_mismatch",
+      "expected_reason": "digest_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "04",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L149",
+        "L148",
+        "L84",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "recomputed_digest",
+      "mapped_reason": "digest_mismatch",
+      "expected_reason": "digest_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "05",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L150",
+        "L139",
+        "L136",
+        "L115",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "logged_digest",
+      "mapped_reason": "onchain_digest_mismatch",
+      "expected_reason": "onchain_digest_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "06",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L151",
+        "L140",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "committer",
+      "mapped_reason": "committer_mismatch",
+      "expected_reason": "committer_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "07",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L152",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "block_number",
+      "mapped_reason": "block_number_mismatch",
+      "expected_reason": "block_number_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "08",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L82",
+        "L74",
+        "L148",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "hash_function",
+      "mapped_reason": "hash_function_not_allowed",
+      "expected_reason": "hash_function_not_allowed",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "09",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L135",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "status",
+      "mapped_reason": "receipt_reverted",
+      "expected_reason": "receipt_reverted",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "10",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L136",
+        "L113",
+        "L115",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "position",
+      "mapped_reason": "log_position_out_of_range",
+      "expected_reason": "log_position_out_of_range",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "11",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L137",
+        "L70",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "emitter",
+      "mapped_reason": "contract_mismatch",
+      "expected_reason": "contract_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "12",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L142",
+        "L127",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "block_hash",
+      "mapped_reason": "block_hash_mismatch",
+      "expected_reason": "block_hash_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "13",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L117",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "committer_checksum",
+      "mapped_reason": "eip55_checksum_invalid",
+      "expected_reason": "eip55_checksum_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "14",
+      "derived": "match",
+      "expected": "constants",
+      "lines": [
+        "L62",
+        "L66",
+        "L58",
+        "L64"
+      ],
+      "verdict_agrees": true,
+      "computed": {
+        "topic0": "0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497",
+        "interface_id": "0xb5c645bd"
+      },
+      "vector_values": {
+        "topic0": "0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497",
+        "interface_id": "0xb5c645bd"
+      },
+      "suite_values": {
+        "topic0": "0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497",
+        "interface_id": "0xb5c645bd"
+      },
+      "constants_agree": true,
+      "agrees": true
+    },
+    {
+      "id": "15",
+      "derived": "accept",
+      "expected": "pass",
+      "lines": [
+        "L154",
+        "L146-L152",
+        "L135-L142",
+        "L90",
+        "L115",
+        "L138",
+        "L160"
+      ],
+      "verdict_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "16",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L135",
+        "L109",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "chain",
+      "mapped_reason": "chain_id_mismatch",
+      "expected_reason": "chain_id_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "17",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L138",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "topic_count",
+      "mapped_reason": "topic_count_invalid",
+      "expected_reason": "topic_count_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "18",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L138",
+        "L62",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "topic0",
+      "mapped_reason": "topic0_mismatch",
+      "expected_reason": "topic0_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "19",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L138",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "topic_count",
+      "mapped_reason": "topic_count_invalid",
+      "expected_reason": "topic_count_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "20",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L150",
+        "L139",
+        "L136",
+        "L115",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "logged_digest",
+      "mapped_reason": "onchain_digest_mismatch",
+      "expected_reason": "onchain_digest_mismatch",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "21",
+      "derived": "accept",
+      "expected": "pass",
+      "lines": [
+        "L154",
+        "L146-L152",
+        "L135-L142",
+        "L90",
+        "L115",
+        "L138",
+        "L160"
+      ],
+      "verdict_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "22",
+      "derived": "accept",
+      "expected": "pass",
+      "lines": [
+        "L154",
+        "L146-L152",
+        "L135-L142",
+        "L90",
+        "L115",
+        "L138",
+        "L160"
+      ],
+      "verdict_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "23",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L129",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "version",
+      "mapped_reason": "version_not_supported",
+      "expected_reason": "version_not_supported",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "24",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L129",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "version",
+      "mapped_reason": "version_not_supported",
+      "expected_reason": "version_not_supported",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "25",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L108",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "digest_format",
+      "mapped_reason": "digest_format_invalid",
+      "expected_reason": "digest_format_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "26",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L109",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "chain_id_format",
+      "mapped_reason": "chain_id_format_invalid",
+      "expected_reason": "chain_id_format_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "27",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L111",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "tx_hash_format",
+      "mapped_reason": "tx_hash_format_invalid",
+      "expected_reason": "tx_hash_format_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "28",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L112",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "block_number_format",
+      "mapped_reason": "block_number_format_invalid",
+      "expected_reason": "block_number_format_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "29",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L113",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "receipt_log_position_format",
+      "mapped_reason": "log_position_format_invalid",
+      "expected_reason": "log_position_format_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "30",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L127",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "block_hash_format",
+      "mapped_reason": "block_hash_format_invalid",
+      "expected_reason": "block_hash_format_invalid",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "31",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L135",
+        "L160",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "no_receipt",
+      "mapped_reason": "receipt_not_found",
+      "expected_reason": "receipt_not_found",
+      "reason_agrees": true,
+      "agrees": true
+    },
+    {
+      "id": "32",
+      "derived": "reject",
+      "expected": "reject",
+      "lines": [
+        "L135",
+        "L158"
+      ],
+      "verdict_agrees": true,
+      "derived_code": "missing_status",
+      "mapped_reason": "receipt_status_missing",
+      "expected_reason": "receipt_status_missing",
+      "reason_agrees": true,
+      "agrees": true
+    }
+  ]
+}
