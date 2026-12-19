@@ -1,0 +1,1945 @@
+{
+  "models": [
+    "direct",
+    "indexed",
+    "indexed_with_override"
+  ],
+  "head": {
+    "commit": "3e3979472064f2135593fea18b2e458fe08d0a4a",
+    "spec_sha256": "9b0803163bb5e7c5c969bd133815c00370d59e4e495f1e59b8c3641daca73af5",
+    "projection_sha256": "4192bd7d957f582913168665d2b8ca7b6bfddc1f7b0067bff144b4fe9b6e599f",
+    "known_answers": {
+      "topic0": "0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497",
+      "interface_id": "0xb5c645bd",
+      "keccak256_empty": "0xc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470"
+    },
+    "vectors": [
+      {
+        "id": "01",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "02",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "keccak-256",
+              "H_prime": "0x319edbc1c499a7eccdc8a1a4d5bc6f9bd64feba0fc22c19ffaec6742713cbd2e",
+              "requested": "0xfcf8b7a73f598162dab9d6008dff7cc15d0907372530bdb0b3eec43b1b437866",
+              "returned": "0xfcf8b7a73f598162dab9d6008dff7cc15d0907372530bdb0b3eec43b1b437866",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x319edbc1c499a7eccdc8a1a4d5bc6f9bd64feba0fc22c19ffaec6742713cbd2e",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "03",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "blake2b-256",
+              "H_prime": "0xf4e85d5d8c54378ff3f7869987bbb0608a7695fcff4e15d559c30ab0909ee23b",
+              "requested": "0x75d3a3c3e17f801f6e036cb11fe6a41e80517d25a66f4d05ed4799f84cdf9eba",
+              "returned": "0x75d3a3c3e17f801f6e036cb11fe6a41e80517d25a66f4d05ed4799f84cdf9eba",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0xf4e85d5d8c54378ff3f7869987bbb0608a7695fcff4e15d559c30ab0909ee23b",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "03b",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "recomputed_digest",
+            "reason": "blake2b-256 gives 0xf4e85d5d8c54378ff3f7869987bbb0608a7695fcff4e15d559c30ab0909ee23b, different from digest 0xbfa24fd3a0b7163dd8691fb59cf44a364061bb68cba0aec336bd33cd3e8c81ad.",
+            "lines": [
+              "L149",
+              "L148",
+              "L84",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "blake2b-256",
+              "H_prime": "0xf4e85d5d8c54378ff3f7869987bbb0608a7695fcff4e15d559c30ab0909ee23b"
+            }
+          }
+        ]
+      },
+      {
+        "id": "04",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "recomputed_digest",
+            "reason": "sha2-256 gives 0x7719544fbd82adffae443327232dcf4b83f4943aa0ed8931a3c6823cd1e88526, different from digest 0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d.",
+            "lines": [
+              "L149",
+              "L148",
+              "L84",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x7719544fbd82adffae443327232dcf4b83f4943aa0ed8931a3c6823cd1e88526"
+            }
+          }
+        ]
+      },
+      {
+        "id": "05",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "logged_digest",
+            "reason": "Topic 1 at position 0 is 0x77f20d73525e8a05424804238c75c4d1a90eadbe503fec8eaedf3e27b5abdfff, different from digest 0xc021e0fa73215698aece86002f68f7b314320e47d64e68f47823bd7076a4a1b9.",
+            "lines": [
+              "L150",
+              "L139",
+              "L136",
+              "L115",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0xc021e0fa73215698aece86002f68f7b314320e47d64e68f47823bd7076a4a1b9",
+              "requested": "0x0167b9198a17d0137a498184bfc0b72d72ca4c33a184e1c11b5dbb43e161d98c",
+              "returned": "0x0167b9198a17d0137a498184bfc0b72d72ca4c33a184e1c11b5dbb43e161d98c",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x77f20d73525e8a05424804238c75c4d1a90eadbe503fec8eaedf3e27b5abdfff",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "06",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "committer",
+            "reason": "Logged address 0xc0aa17de0000000000000000000000000000beef differs from 0x0DDBA1100000000000000000000000000000D1f0.",
+            "lines": [
+              "L151",
+              "L140",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x5cacc3eecec345d5a641ae6af5e4844630845912ded61453fd1ca8166e54c6cb",
+              "requested": "0x4e2af6a7fa6a8fd50a915c88b2ee94b674014555f33313f60e60b367f6002e49",
+              "returned": "0x4e2af6a7fa6a8fd50a915c88b2ee94b674014555f33313f60e60b367f6002e49",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x5cacc3eecec345d5a641ae6af5e4844630845912ded61453fd1ca8166e54c6cb",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "07",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "block_number",
+            "reason": "Receipt block 352800417 differs from 352800999.",
+            "lines": [
+              "L152",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0xd15cc51ff7e46ecce0997787124ddffbb53e99be539a55debcd5015d231301a5",
+              "requested": "0x994f6ffc4bbac7bd1927912c55c9bfd0b3603af4ee8a79ed77acfb2c7f2b416c",
+              "returned": "0x994f6ffc4bbac7bd1927912c55c9bfd0b3603af4ee8a79ed77acfb2c7f2b416c",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0xd15cc51ff7e46ecce0997787124ddffbb53e99be539a55debcd5015d231301a5",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "08",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "hash_function",
+            "reason": "'md5' is outside the closed registry.",
+            "lines": [
+              "L82",
+              "L74",
+              "L148",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "09",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "status",
+            "reason": "Receipt status is 0x0. Success requires 1.",
+            "lines": [
+              "L135",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x09edebb8439f14016760f4f2dfdb7730f95cf33003249670a6af1bac1eac239e",
+              "requested": "0xaa95834e2e8c9497cd8fdb9cff258737e2e30076489b03b782f334e87e190827",
+              "returned": "0xaa95834e2e8c9497cd8fdb9cff258737e2e30076489b03b782f334e87e190827"
+            }
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "position",
+            "reason": "Position 5 is outside a receipt with 1 log(s).",
+            "lines": [
+              "L136",
+              "L113",
+              "L115",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0xb79e133b4be5151f207e99c58ffd213d3f6d641c1bdb94df15b7af4d8aaf45cd",
+              "requested": "0x8c96b815df34f2a09b814e7a5abe954e7534eb30a7ae55595f665374ed308329",
+              "returned": "0x8c96b815df34f2a09b814e7a5abe954e7534eb30a7ae55595f665374ed308329",
+              "receipt_log_position": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "emitter",
+            "reason": "Emitter 0x0ddba1100000000000000000000000000000d1f0 differs from contract 0x0C0117AC70000000000000000000000000000001.",
+            "lines": [
+              "L137",
+              "L70",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x10bc65d20f991b9ab65477c5e64d7ae9aec86bc6db362187232b703ae2f13eb1",
+              "requested": "0xfbc9bd1514d9e58815488ce2488c2acda77ffed7b7b309d236df68059fd1bec2",
+              "returned": "0xfbc9bd1514d9e58815488ce2488c2acda77ffed7b7b309d236df68059fd1bec2",
+              "receipt_log_position": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "12",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "block_hash",
+            "reason": "Receipt blockHash 0x31147401e22d1747af6e1411cf8837a12f27a08d6397e363cd93230059557c3d differs from 0xd10c75eb5f2306df7b22b09e4816ee161abf25ea327d241b5015c5843994ba8b.",
+            "lines": [
+              "L142",
+              "L127",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x81fb2805155fac655fa94a07895f4b9c250652028ee9f2e3194c5aaf08f3e3e8",
+              "requested": "0x3f7c3207109159fcbff9236c86fbc7859eb41de374af5a19cd83ed69881188c2",
+              "returned": "0x3f7c3207109159fcbff9236c86fbc7859eb41de374af5a19cd83ed69881188c2",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x81fb2805155fac655fa94a07895f4b9c250652028ee9f2e3194c5aaf08f3e3e8",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "13",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "committer_checksum",
+            "reason": "committer 0xC0Aa17dE0000000000000000000000000000beEf fails ERC-55. Canonical form is 0xc0Aa17dE0000000000000000000000000000beEf.",
+            "lines": [
+              "L117",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "14",
+        "kind": "constants",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "match",
+            "code": "constants",
+            "reason": "Both signatures yield the ERC literals.",
+            "lines": [
+              "L62",
+              "L66",
+              "L58",
+              "L64"
+            ],
+            "trace": {
+              "topic0": "0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497",
+              "interface_id": "0xb5c645bd"
+            }
+          }
+        ]
+      },
+      {
+        "id": "15",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x7a95602acba58d2c85fe3b4a17f6ee48b1cb494a23b7c42d9af531f4bd29a219",
+              "requested": "0xc03658e7f26f67fd9de3f9fbe41a3c80c14f44f0d7a95f2f2e80dbe25c12d007",
+              "returned": "0xc03658e7f26f67fd9de3f9fbe41a3c80c14f44f0d7a95f2f2e80dbe25c12d007",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x7a95602acba58d2c85fe3b4a17f6ee48b1cb494a23b7c42d9af531f4bd29a219",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "16",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "chain",
+            "reason": "Endpoint chain 11155111 differs from chain 42161.",
+            "lines": [
+              "L135",
+              "L109",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0xef6ff529328d73903ca646fdfadb02a92e65138de633c331e1ef335adb57d293"
+            }
+          }
+        ]
+      },
+      {
+        "id": "17",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "topic_count",
+            "reason": "Selected topic count is 1. Exactly three are required.",
+            "lines": [
+              "L138",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x7c066a4dfd62cb3b210be5b02734ad3d1068b781a63c68c8e8a62c1d246e6511",
+              "requested": "0x94fd9cb2fa4e73c3219bca4f1cb6f3a1c31a8842641747e4b50ce33f13cf743e",
+              "returned": "0x94fd9cb2fa4e73c3219bca4f1cb6f3a1c31a8842641747e4b50ce33f13cf743e",
+              "receipt_log_position": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "18",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "topic0",
+            "reason": "Topic 0 0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef differs from 0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497.",
+            "lines": [
+              "L138",
+              "L62",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "19",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "topic_count",
+            "reason": "Selected topic count is 4. Exactly three are required.",
+            "lines": [
+              "L138",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "20",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "logged_digest",
+            "reason": "Topic 1 at position 0 is 0x1111111111111111111111111111111111111111111111111111111111111111, different from digest 0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d.",
+            "lines": [
+              "L150",
+              "L139",
+              "L136",
+              "L115",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x1111111111111111111111111111111111111111111111111111111111111111",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "21",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "22",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "23",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "version",
+            "reason": "'erc8281/2' does not match erc8281/1 exactly.",
+            "lines": [
+              "L129",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "24",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "version",
+            "reason": "'ERC8281/1' does not match erc8281/1 exactly.",
+            "lines": [
+              "L129",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "25",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "digest_format",
+            "reason": "digest '0x9F7F3830E030FD0C326A1F4E231C65B97583F06F264DFAE60D02A6F8B775445D' requires 0x and 64 lowercase hex digits.",
+            "lines": [
+              "L108",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "26",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "chain_id_format",
+            "reason": "chain_id '042161' is not canonical decimal.",
+            "lines": [
+              "L109",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "27",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "tx_hash_format",
+            "reason": "tx_hash '0x2AD1A7BBF87DF18E6FC0C190AA6FA5639CDEF2BDC94A3765F7C2E789EA877854' requires 0x and 64 lowercase hex digits.",
+            "lines": [
+              "L111",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "28",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "block_number_format",
+            "reason": "block_number '0352800417' is not canonical decimal.",
+            "lines": [
+              "L112",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "29",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "receipt_log_position_format",
+            "reason": "receipt_log_position '00' is not canonical decimal.",
+            "lines": [
+              "L113",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "30",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "block_hash_format",
+            "reason": "block_hash '0x1234' requires 0x and 64 lowercase hex digits.",
+            "lines": [
+              "L127",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "31",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct"
+            ],
+            "verdict": "reject",
+            "code": "receipt_hash",
+            "reason": "The returned transactionHash differs from tx_hash as 32 bytes.",
+            "lines": [
+              "L135",
+              "L133",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0xabababababababababababababababababababababababababababababababab"
+            }
+          },
+          {
+            "models": [
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "no_receipt",
+            "reason": "The lookup returns no receipt for the requested transaction.",
+            "lines": [
+              "L135",
+              "L160",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "32",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "missing_status",
+            "reason": "Receipt has no status.",
+            "lines": [
+              "L135",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854"
+            }
+          }
+        ]
+      },
+      {
+        "id": "34",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "receipt_hash",
+            "reason": "The returned transactionHash differs from tx_hash as 32 bytes.",
+            "lines": [
+              "L135",
+              "L133",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0xabababababababababababababababababababababababababababababababab"
+            }
+          },
+          {
+            "models": [
+              "indexed"
+            ],
+            "verdict": "reject",
+            "code": "no_receipt",
+            "reason": "The lookup returns no receipt for the requested transaction.",
+            "lines": [
+              "L135",
+              "L160",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": null
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "base": {
+    "commit": "0986f3adf0f888f07df8d5be05e8a44c5bc38558",
+    "spec_sha256": "4bbc331b7fed0ddbf1e5673bdd858ceb525c39982d44acc2d00809c860fd933b",
+    "projection_sha256": "3020dfd44cec641518ed82aabcab2a491a4fc853678d0e1187d9ba1e9a09cfb8",
+    "known_answers": {
+      "topic0": "0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497",
+      "interface_id": "0xb5c645bd",
+      "keccak256_empty": "0xc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470"
+    },
+    "vectors": [
+      {
+        "id": "01",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "02",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "keccak-256",
+              "H_prime": "0x319edbc1c499a7eccdc8a1a4d5bc6f9bd64feba0fc22c19ffaec6742713cbd2e",
+              "requested": "0xfcf8b7a73f598162dab9d6008dff7cc15d0907372530bdb0b3eec43b1b437866",
+              "returned": "0xfcf8b7a73f598162dab9d6008dff7cc15d0907372530bdb0b3eec43b1b437866",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x319edbc1c499a7eccdc8a1a4d5bc6f9bd64feba0fc22c19ffaec6742713cbd2e",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "03",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "blake2b-256",
+              "H_prime": "0xf4e85d5d8c54378ff3f7869987bbb0608a7695fcff4e15d559c30ab0909ee23b",
+              "requested": "0x75d3a3c3e17f801f6e036cb11fe6a41e80517d25a66f4d05ed4799f84cdf9eba",
+              "returned": "0x75d3a3c3e17f801f6e036cb11fe6a41e80517d25a66f4d05ed4799f84cdf9eba",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0xf4e85d5d8c54378ff3f7869987bbb0608a7695fcff4e15d559c30ab0909ee23b",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "03b",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "recomputed_digest",
+            "reason": "blake2b-256 gives 0xf4e85d5d8c54378ff3f7869987bbb0608a7695fcff4e15d559c30ab0909ee23b, different from digest 0xbfa24fd3a0b7163dd8691fb59cf44a364061bb68cba0aec336bd33cd3e8c81ad.",
+            "lines": [
+              "L149",
+              "L148",
+              "L84",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "blake2b-256",
+              "H_prime": "0xf4e85d5d8c54378ff3f7869987bbb0608a7695fcff4e15d559c30ab0909ee23b"
+            }
+          }
+        ]
+      },
+      {
+        "id": "04",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "recomputed_digest",
+            "reason": "sha2-256 gives 0x7719544fbd82adffae443327232dcf4b83f4943aa0ed8931a3c6823cd1e88526, different from digest 0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d.",
+            "lines": [
+              "L149",
+              "L148",
+              "L84",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x7719544fbd82adffae443327232dcf4b83f4943aa0ed8931a3c6823cd1e88526"
+            }
+          }
+        ]
+      },
+      {
+        "id": "05",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "logged_digest",
+            "reason": "Topic 1 at position 0 is 0x77f20d73525e8a05424804238c75c4d1a90eadbe503fec8eaedf3e27b5abdfff, different from digest 0xc021e0fa73215698aece86002f68f7b314320e47d64e68f47823bd7076a4a1b9.",
+            "lines": [
+              "L150",
+              "L139",
+              "L136",
+              "L115",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0xc021e0fa73215698aece86002f68f7b314320e47d64e68f47823bd7076a4a1b9",
+              "requested": "0x0167b9198a17d0137a498184bfc0b72d72ca4c33a184e1c11b5dbb43e161d98c",
+              "returned": "0x0167b9198a17d0137a498184bfc0b72d72ca4c33a184e1c11b5dbb43e161d98c",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x77f20d73525e8a05424804238c75c4d1a90eadbe503fec8eaedf3e27b5abdfff",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "06",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "committer",
+            "reason": "Logged address 0xc0aa17de0000000000000000000000000000beef differs from 0x0DDBA1100000000000000000000000000000D1f0.",
+            "lines": [
+              "L151",
+              "L140",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x5cacc3eecec345d5a641ae6af5e4844630845912ded61453fd1ca8166e54c6cb",
+              "requested": "0x4e2af6a7fa6a8fd50a915c88b2ee94b674014555f33313f60e60b367f6002e49",
+              "returned": "0x4e2af6a7fa6a8fd50a915c88b2ee94b674014555f33313f60e60b367f6002e49",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x5cacc3eecec345d5a641ae6af5e4844630845912ded61453fd1ca8166e54c6cb",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "07",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "block_number",
+            "reason": "Receipt block 352800417 differs from 352800999.",
+            "lines": [
+              "L152",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0xd15cc51ff7e46ecce0997787124ddffbb53e99be539a55debcd5015d231301a5",
+              "requested": "0x994f6ffc4bbac7bd1927912c55c9bfd0b3603af4ee8a79ed77acfb2c7f2b416c",
+              "returned": "0x994f6ffc4bbac7bd1927912c55c9bfd0b3603af4ee8a79ed77acfb2c7f2b416c",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0xd15cc51ff7e46ecce0997787124ddffbb53e99be539a55debcd5015d231301a5",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "08",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "hash_function",
+            "reason": "'md5' is outside the closed registry.",
+            "lines": [
+              "L82",
+              "L74",
+              "L148",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "09",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "status",
+            "reason": "Receipt status is 0x0. Success requires 1.",
+            "lines": [
+              "L135",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x09edebb8439f14016760f4f2dfdb7730f95cf33003249670a6af1bac1eac239e",
+              "requested": "0xaa95834e2e8c9497cd8fdb9cff258737e2e30076489b03b782f334e87e190827",
+              "returned": "0xaa95834e2e8c9497cd8fdb9cff258737e2e30076489b03b782f334e87e190827"
+            }
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "position",
+            "reason": "Position 5 is outside a receipt with 1 log(s).",
+            "lines": [
+              "L136",
+              "L113",
+              "L115",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0xb79e133b4be5151f207e99c58ffd213d3f6d641c1bdb94df15b7af4d8aaf45cd",
+              "requested": "0x8c96b815df34f2a09b814e7a5abe954e7534eb30a7ae55595f665374ed308329",
+              "returned": "0x8c96b815df34f2a09b814e7a5abe954e7534eb30a7ae55595f665374ed308329",
+              "receipt_log_position": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "emitter",
+            "reason": "Emitter 0x0ddba1100000000000000000000000000000d1f0 differs from contract 0x0C0117AC70000000000000000000000000000001.",
+            "lines": [
+              "L137",
+              "L70",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x10bc65d20f991b9ab65477c5e64d7ae9aec86bc6db362187232b703ae2f13eb1",
+              "requested": "0xfbc9bd1514d9e58815488ce2488c2acda77ffed7b7b309d236df68059fd1bec2",
+              "returned": "0xfbc9bd1514d9e58815488ce2488c2acda77ffed7b7b309d236df68059fd1bec2",
+              "receipt_log_position": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "12",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "block_hash",
+            "reason": "Receipt blockHash 0x31147401e22d1747af6e1411cf8837a12f27a08d6397e363cd93230059557c3d differs from 0xd10c75eb5f2306df7b22b09e4816ee161abf25ea327d241b5015c5843994ba8b.",
+            "lines": [
+              "L142",
+              "L127",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x81fb2805155fac655fa94a07895f4b9c250652028ee9f2e3194c5aaf08f3e3e8",
+              "requested": "0x3f7c3207109159fcbff9236c86fbc7859eb41de374af5a19cd83ed69881188c2",
+              "returned": "0x3f7c3207109159fcbff9236c86fbc7859eb41de374af5a19cd83ed69881188c2",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x81fb2805155fac655fa94a07895f4b9c250652028ee9f2e3194c5aaf08f3e3e8",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "13",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "committer_checksum",
+            "reason": "committer 0xC0Aa17dE0000000000000000000000000000beEf fails ERC-55. Canonical form is 0xc0Aa17dE0000000000000000000000000000beEf.",
+            "lines": [
+              "L117",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "14",
+        "kind": "constants",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "match",
+            "code": "constants",
+            "reason": "Both signatures yield the ERC literals.",
+            "lines": [
+              "L62",
+              "L66",
+              "L58",
+              "L64"
+            ],
+            "trace": {
+              "topic0": "0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497",
+              "interface_id": "0xb5c645bd"
+            }
+          }
+        ]
+      },
+      {
+        "id": "15",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x7a95602acba58d2c85fe3b4a17f6ee48b1cb494a23b7c42d9af531f4bd29a219",
+              "requested": "0xc03658e7f26f67fd9de3f9fbe41a3c80c14f44f0d7a95f2f2e80dbe25c12d007",
+              "returned": "0xc03658e7f26f67fd9de3f9fbe41a3c80c14f44f0d7a95f2f2e80dbe25c12d007",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x7a95602acba58d2c85fe3b4a17f6ee48b1cb494a23b7c42d9af531f4bd29a219",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "16",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "chain",
+            "reason": "Endpoint chain 11155111 differs from chain 42161.",
+            "lines": [
+              "L135",
+              "L109",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0xef6ff529328d73903ca646fdfadb02a92e65138de633c331e1ef335adb57d293"
+            }
+          }
+        ]
+      },
+      {
+        "id": "17",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "topic_count",
+            "reason": "Selected topic count is 1. Exactly three are required.",
+            "lines": [
+              "L138",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x7c066a4dfd62cb3b210be5b02734ad3d1068b781a63c68c8e8a62c1d246e6511",
+              "requested": "0x94fd9cb2fa4e73c3219bca4f1cb6f3a1c31a8842641747e4b50ce33f13cf743e",
+              "returned": "0x94fd9cb2fa4e73c3219bca4f1cb6f3a1c31a8842641747e4b50ce33f13cf743e",
+              "receipt_log_position": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "18",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "topic0",
+            "reason": "Topic 0 0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef differs from 0xdca60c2087041cbb12d9a57628c6cad28ecbd0437e47c7ab6c3aa6e162bf4497.",
+            "lines": [
+              "L138",
+              "L62",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "19",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "topic_count",
+            "reason": "Selected topic count is 4. Exactly three are required.",
+            "lines": [
+              "L138",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0
+            }
+          }
+        ]
+      },
+      {
+        "id": "20",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "logged_digest",
+            "reason": "Topic 1 at position 0 is 0x1111111111111111111111111111111111111111111111111111111111111111, different from digest 0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d.",
+            "lines": [
+              "L150",
+              "L139",
+              "L136",
+              "L115",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x1111111111111111111111111111111111111111111111111111111111111111",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "21",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "22",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        ]
+      },
+      {
+        "id": "23",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "version",
+            "reason": "'erc8281/2' does not match erc8281/1 exactly.",
+            "lines": [
+              "L129",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "24",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "version",
+            "reason": "'ERC8281/1' does not match erc8281/1 exactly.",
+            "lines": [
+              "L129",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "25",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "digest_format",
+            "reason": "digest '0x9F7F3830E030FD0C326A1F4E231C65B97583F06F264DFAE60D02A6F8B775445D' requires 0x and 64 lowercase hex digits.",
+            "lines": [
+              "L108",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "26",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "chain_id_format",
+            "reason": "chain_id '042161' is not canonical decimal.",
+            "lines": [
+              "L109",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "27",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "tx_hash_format",
+            "reason": "tx_hash '0x2AD1A7BBF87DF18E6FC0C190AA6FA5639CDEF2BDC94A3765F7C2E789EA877854' requires 0x and 64 lowercase hex digits.",
+            "lines": [
+              "L111",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "28",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "block_number_format",
+            "reason": "block_number '0352800417' is not canonical decimal.",
+            "lines": [
+              "L112",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "29",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "receipt_log_position_format",
+            "reason": "receipt_log_position '00' is not canonical decimal.",
+            "lines": [
+              "L113",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "30",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "block_hash_format",
+            "reason": "block_hash '0x1234' requires 0x and 64 lowercase hex digits.",
+            "lines": [
+              "L127",
+              "L158"
+            ],
+            "trace": {}
+          }
+        ]
+      },
+      {
+        "id": "31",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct"
+            ],
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0xabababababababababababababababababababababababababababababababab",
+              "receipt_log_position": 0,
+              "on_chain_digest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "on_chain_committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          },
+          {
+            "models": [
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "no_receipt",
+            "reason": "The lookup returns no receipt for the requested transaction.",
+            "lines": [
+              "L135",
+              "L160",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "32",
+        "kind": "envelope",
+        "decisions": [
+          {
+            "models": [
+              "direct",
+              "indexed",
+              "indexed_with_override"
+            ],
+            "verdict": "reject",
+            "code": "missing_status",
+            "reason": "Receipt has no status.",
+            "lines": [
+              "L135",
+              "L158"
+            ],
+            "trace": {
+              "hash_function": "sha2-256",
+              "H_prime": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "requested": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "returned": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "delta": {
+    "replaced": [
+      "L133",
+      "L135"
+    ],
+    "inserted_in_head": [
+      "L232"
+    ],
+    "unchanged_projected_rows": 33,
+    "added_id": "34",
+    "same_inputs_except_id_and_provider_mode": "31",
+    "provider_mode": "return_fixture",
+    "shared_vector_changes": {
+      "direct": [
+        {
+          "id": "31",
+          "base": {
+            "verdict": "accept",
+            "code": "verified",
+            "reason": "The observation digest, selected log, committer and block satisfy all applicable checks.",
+            "lines": [
+              "L154",
+              "L146-L152",
+              "L135-L142",
+              "L90",
+              "L115",
+              "L138",
+              "L160"
+            ]
+          },
+          "head": {
+            "verdict": "reject",
+            "code": "receipt_hash",
+            "reason": "The returned transactionHash differs from tx_hash as 32 bytes.",
+            "lines": [
+              "L135",
+              "L133",
+              "L158"
+            ]
+          }
+        }
+      ],
+      "indexed": [],
+      "indexed_with_override": []
+    }
+  }
+}
