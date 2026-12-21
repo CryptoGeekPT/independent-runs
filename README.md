@@ -42,7 +42,7 @@ Each run folder has a `SHA256SUMS` file for its contents.
 
 ## Contributions
 
-Vectors written for other repositories and checked there by their
+Vectors and text written for other repositories and checked there by their
 maintainers. These are not independent runs: the reading belongs to
 the maintainer.
 
@@ -51,6 +51,7 @@ the maintainer.
 | 2026-12-05 | cti_collision triad (s1, s2, s3) for Open Issue 9 of draft-mih-scitt-common-layer-00 | [titan-capital-forensics/scitt-common-layer-interop#2](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/2), merged as b139a34 | maintainer's Python and Rust verifiers at d547db9 |
 | 2026-12-07 | Signed carrier-placement pair for Section 6 of draft-mih-scitt-common-layer-00 (two COSE_Sign1 statements for two cases of a list fixture) | [titan-capital-forensics/scitt-common-layer-interop#3](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/3), merged as eaadc40 | maintainer's Python and Rust verifiers at 4d938cc |
 | 2026-12-07 | Signed carrier-placement vectors for the remaining six cases of the same fixture (six COSE_Sign1 statements, one of them a COSE Hash Envelope) | [titan-capital-forensics/scitt-common-layer-interop#4](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/4), merged as 8c57902 | maintainer's Python and Rust verifiers at 2f48127 |
+| 2026-12-21 | Implementation status of sebbi.pro in draft-ietf-scitt-receipts-mmr-profile: its receipts now use the leaf values of the current text (from the corrected as-of-T run of 21 December) | [ietf-wg-scitt/draft-ietf-scitt-receipts-mmr-profile#91](https://github.com/ietf-wg-scitt/draft-ietf-scitt-receipts-mmr-profile/pull/91), open | not yet reviewed |
 
 License: MIT, see `LICENSE`.
 
