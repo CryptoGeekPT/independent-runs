@@ -1,0 +1,762 @@
+{
+  "phase": 1,
+  "repository": "ethereum/ERCs",
+  "commit": "1325d22d77de61030c2a4b7fe26a7b74c286486a",
+  "previousCommit": "a479a7b01dc640bc09c4b74d0cca7acd4ec6984c",
+  "inputSha256": "c1ba2f3d40874242d065c814c07fe117a2fd87788a7c46ead2529cce7113a4ba",
+  "redactedTextSha256": "5dc5148818be6da10e3beaee8a1cbac1e56c953a68c9c7eb4f893e5c4acae25b",
+  "procedure": "L402-L430",
+  "defaults": {
+    "N": "L710",
+    "V": "L754",
+    "C": "L710",
+    "A": "L726"
+  },
+  "withheldRows": [
+    {
+      "id": "N1",
+      "source": "L721",
+      "condition": "The only evidence member has status `PRESENT` and a valid `id`. Its `digest` is missing and its payload cannot be resolved.",
+      "decision": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "A PRESENT member has no resolved payload.",
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "path": [
+          {
+            "fact": "A usable ID and status permit lookup even without the descriptor digest.",
+            "lines": [
+              "L408"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "N2",
+      "source": "L722",
+      "condition": "The only evidence member has status `PRESENT` and a valid `id`. Its `digest` is missing and its payload is supplied.",
+      "decision": {
+        "step": "5",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The payload is available but its PRESENT descriptor lacks the required digest.",
+        "lines": [
+          "L419",
+          "L153",
+          "L160",
+          "L163",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "path": [
+          {
+            "fact": "A usable ID and status permit lookup even without the descriptor digest.",
+            "lines": [
+              "L408"
+            ]
+          },
+          {
+            "fact": "Every PRESENT member has at least one entry. Shape, count and byte checks wait for step 5.",
+            "lines": [
+              "L408",
+              "L419"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V1",
+      "source": "L758",
+      "condition": "Bootstrap schema unavailable and receipt `reasonCode` is `false`",
+      "change": "Replace the Boolean with an unlisted string",
+      "before": {
+        "step": "1",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The receipt code is Boolean. The string check precedes bootstrap access.",
+        "lines": [
+          "L406",
+          "L81",
+          "L430",
+          "L421",
+          "L447"
+        ]
+      },
+      "after": {
+        "step": "1",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "The trusted bootstrap schema is unavailable.",
+        "lines": [
+          "L406",
+          "L356",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "path": [
+          {
+            "fact": "A string passes the generic type test. Membership waits for 4c.",
+            "lines": [
+              "L406",
+              "L415"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V2",
+      "source": "L759",
+      "condition": "Unlisted `reasonCode` string and a required package dependency missing",
+      "change": "Restore the pinned dependency",
+      "before": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "The required dependency is missing before profile and original checks.",
+        "lines": [
+          "L408",
+          "L415",
+          "L417",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "path": [
+          {
+            "fact": "A string passes the generic type test. Membership waits for 4c.",
+            "lines": [
+              "L406",
+              "L415"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "step": "4c",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The code is outside the pinned verification namespace.",
+        "lines": [
+          "L415",
+          "L308",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "path": [
+          {
+            "fact": "A string passes the generic type test. Membership waits for 4c.",
+            "lines": [
+              "L406",
+              "L415"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V3",
+      "source": "L760",
+      "condition": "Missing `PRESENT` payload and a second, `UNAVAILABLE` member with `id = \"\"`",
+      "change": "Give the second member a distinct valid ID",
+      "before": {
+        "step": "5",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "Closure fails on the unusable ID. The deferred PRESENT member also lacks its required entry.",
+        "lines": [
+          "L419",
+          "L151",
+          "L163",
+          "L408",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "path": [
+          {
+            "fact": "An empty ID defers the whole sequence. No payload lookup runs at step 3.",
+            "lines": [
+              "L408",
+              "L186"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "A PRESENT member has no resolved payload.",
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ]
+      }
+    },
+    {
+      "id": "V4",
+      "source": "L761",
+      "condition": "Two identical payload entries for one `PRESENT` member",
+      "change": "Remove both entries",
+      "before": {
+        "step": "5",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "Two logical entries count twice even with identical bytes.",
+        "lines": [
+          "L419",
+          "L163",
+          "L165",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "path": [
+          {
+            "fact": "Every PRESENT member has at least one entry. Shape, count and byte checks wait for step 5.",
+            "lines": [
+              "L408",
+              "L419"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "A PRESENT member has no resolved payload.",
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ]
+      }
+    },
+    {
+      "id": "V5",
+      "source": "L762",
+      "condition": "Required package snapshot missing and the receipt's `outcome` contradicts the supplied original",
+      "change": "Restore the pinned snapshot",
+      "before": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "The required package source is unresolved before original projections.",
+        "lines": [
+          "L408",
+          "L317",
+          "L319",
+          "L417",
+          "L430",
+          "L421",
+          "L449"
+        ]
+      },
+      "after": {
+        "step": "4d",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The supplied original passes its digest check. A receipt projection then fails before evidence closure.",
+        "lines": [
+          "L417",
+          "L398",
+          "L400",
+          "L419",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "path": [
+          {
+            "fact": "The package dependency is available and pinned. Its declaration and snapshot pass.",
+            "lines": [
+              "L408",
+              "L411",
+              "L319"
+            ]
+          }
+        ]
+      },
+      "conditionalReading": {
+        "condition": "Only if the dependency itself resolves and passes its pin but the required snapshot cannot be extracted from it.",
+        "before": {
+          "step": "4a",
+          "admissionDisposition": "GATE_REJECTED",
+          "evaluationPerformed": false,
+          "firstCheck": "The package dependency passes its pin but snapshot extraction fails.",
+          "lines": [
+            "L411",
+            "L319",
+            "L430",
+            "L421",
+            "L447"
+          ]
+        },
+        "after": {
+          "step": "4d",
+          "admissionDisposition": "GATE_REJECTED",
+          "evaluationPerformed": false,
+          "firstCheck": "The supplied original passes its digest check. A receipt projection then fails before evidence closure.",
+          "lines": [
+            "L417",
+            "L398",
+            "L400",
+            "L419",
+            "L430",
+            "L421",
+            "L447"
+          ],
+          "path": [
+            {
+              "fact": "The package dependency is available and pinned. Its declaration and snapshot pass.",
+              "lines": [
+                "L408",
+                "L411",
+                "L319"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "V6",
+      "source": "L763",
+      "condition": "Required external snapshot with no declared source and a receipt `outcome` that contradicts the supplied original",
+      "change": "Identify a valid, available package snapshot",
+      "before": {
+        "step": "4a",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "Required external bytes have no declared source. There was no declared input to miss at step 3.",
+        "lines": [
+          "L411",
+          "L317",
+          "L319",
+          "L430",
+          "L421",
+          "L447"
+        ]
+      },
+      "after": {
+        "step": "4d",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The supplied original passes its digest check. A receipt projection then fails before evidence closure.",
+        "lines": [
+          "L417",
+          "L398",
+          "L400",
+          "L419",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "path": [
+          {
+            "fact": "The package dependency is available and pinned. Its declaration and snapshot pass.",
+            "lines": [
+              "L408",
+              "L411",
+              "L319"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V7",
+      "source": "L764",
+      "condition": "Required snapshot member is `UNAVAILABLE`",
+      "change": "Supply a valid `PRESENT` descriptor but withhold its payload",
+      "before": {
+        "step": "5",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The designated snapshot member must be PRESENT. UNAVAILABLE fails closure.",
+        "lines": [
+          "L419",
+          "L317",
+          "L319",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "path": [
+          {
+            "fact": "Every PRESENT member has at least one entry. Shape, count and byte checks wait for step 5.",
+            "lines": [
+              "L408",
+              "L419"
+            ]
+          },
+          {
+            "fact": "The declaration has a usable member ID. Member closure waits for step 5.",
+            "lines": [
+              "L319",
+              "L419"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "A PRESENT member has no resolved payload.",
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ]
+      }
+    },
+    {
+      "id": "V8",
+      "source": "L765",
+      "condition": "A non-null `deliveryValidationRule` uses only the committed digest to identify the original. No legacy pin, explicit policy or delivery evidence.",
+      "change": "Declare `RECONSTRUCTION_PERMITTED`",
+      "before": {
+        "step": "4d",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "Required delivery evidence is absent. Identifying the original by digest cannot establish delivery.",
+        "lines": [
+          "L417",
+          "L329",
+          "L331",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "path": [
+          {
+            "fact": "The non-null rule requires delivery evidence even without an explicit policy. It consumes no original bytes.",
+            "lines": [
+              "L325",
+              "L327",
+              "L329"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "step": "4a",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The explicit policy omits the delivery obligation imposed by the rule.",
+        "lines": [
+          "L411",
+          "L325",
+          "L327",
+          "L329",
+          "L430",
+          "L421",
+          "L447"
+        ]
+      }
+    }
+  ],
+  "knownRows": [
+    {
+      "id": "C1",
+      "source": "L714",
+      "condition": "Generic manifest schema violation and manifest digest mismatch",
+      "decision": {
+        "step": "1",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "Generic manifest validation fails before the profile digest comparison.",
+        "lines": [
+          "L406",
+          "L407",
+          "L430",
+          "L421",
+          "L447"
+        ]
+      },
+      "previousSource": "L705",
+      "previousResultRetained": true
+    },
+    {
+      "id": "C2",
+      "source": "L715",
+      "condition": "Manifest digest mismatch and unavailable required dependency",
+      "decision": {
+        "step": "2",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The selected profile digest fails before dependency resolution.",
+        "lines": [
+          "L407",
+          "L408",
+          "L430",
+          "L421",
+          "L447"
+        ]
+      },
+      "previousSource": "L706",
+      "previousResultRetained": true
+    },
+    {
+      "id": "C3",
+      "source": "L716",
+      "condition": "Missing committed-present payload and original result digest mismatch",
+      "decision": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "A PRESENT member has no resolved payload.",
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ]
+      },
+      "previousSource": "L707",
+      "previousResultRetained": true
+    },
+    {
+      "id": "C4",
+      "source": "L717",
+      "condition": "Missing required dependency and contradictory receipt projection",
+      "decision": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "The required dependency is missing before profile and original checks.",
+        "lines": [
+          "L408",
+          "L415",
+          "L417",
+          "L430",
+          "L421",
+          "L449"
+        ]
+      },
+      "previousSource": "L708",
+      "previousResultRetained": true
+    },
+    {
+      "id": "C5",
+      "source": "L718",
+      "condition": "Wrong required dependency digest and bytes claiming an unsupported dialect",
+      "decision": {
+        "step": "3",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "firstCheck": "The dependency fails its byte pin before dialect interpretation.",
+        "lines": [
+          "L408",
+          "L354",
+          "L392",
+          "L430",
+          "L421",
+          "L449"
+        ]
+      },
+      "previousSource": "L709",
+      "previousResultRetained": true
+    },
+    {
+      "id": "C6",
+      "source": "L719",
+      "condition": "Original result digest mismatch and contradictory receipt projection, all inputs available",
+      "decision": {
+        "step": "4d",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The supplied original fails its canonical digest check before either projection.",
+        "lines": [
+          "L417",
+          "L430",
+          "L421",
+          "L447"
+        ]
+      },
+      "previousSource": "L710",
+      "previousResultRetained": true
+    },
+    {
+      "id": "C7",
+      "source": "L720",
+      "condition": "The supplied original result hashes to `resultDigest` after canonicalization, a receipt projection contradicts that result, and a resolved `PRESENT` payload has the wrong bytes",
+      "decision": {
+        "step": "4d",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "firstCheck": "The supplied original passes its digest check. A receipt projection then fails before evidence closure.",
+        "lines": [
+          "L417",
+          "L398",
+          "L400",
+          "L419",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "path": [
+          {
+            "fact": "Every PRESENT member has at least one entry. Shape, count and byte checks wait for step 5.",
+            "lines": [
+              "L408",
+              "L419"
+            ]
+          }
+        ]
+      },
+      "previousSource": "L711",
+      "previousResultRetained": true
+    },
+    {
+      "id": "A1",
+      "source": "L730",
+      "condition": "No original bytes, all identities match, and both projections validate on the reconstructed witness",
+      "decision": {
+        "step": "10",
+        "recomputationStatus": "REPRODUCED",
+        "evaluationPerformed": true,
+        "firstCheck": "All four identities match after the original checks succeed.",
+        "lines": [
+          "L428",
+          "L60",
+          "L430",
+          "L421",
+          "L451"
+        ],
+        "path": [
+          {
+            "fact": "No original is supplied. Reconstruction is permitted and the original checks move to step 9.",
+            "lines": [
+              "L417",
+              "L325"
+            ]
+          },
+          {
+            "fact": "Candidate identities are recomputed. Evaluation runs and produces a valid canonical result.",
+            "lines": [
+              "L420",
+              "L421",
+              "L422"
+            ]
+          },
+          {
+            "fact": "The digest matches and both projections validate on the reconstructed witness.",
+            "lines": [
+              "L423",
+              "L426"
+            ]
+          }
+        ]
+      },
+      "previousSource": "L719",
+      "previousResultRetained": true
+    },
+    {
+      "id": "A2",
+      "source": "L731",
+      "condition": "No original bytes, the valid candidate result hashes differently, and its outcome is VERIFIED",
+      "decision": {
+        "step": "9",
+        "recomputationStatus": "DIVERGED",
+        "evaluationPerformed": true,
+        "firstCheck": "The candidate digest differs. The original remains unvalidated and the candidate outcome has candidate scope.",
+        "lines": [
+          "L425",
+          "L423",
+          "L454",
+          "L430",
+          "L421",
+          "L452"
+        ],
+        "path": [
+          {
+            "fact": "No original is supplied. Reconstruction is permitted and the original checks move to step 9.",
+            "lines": [
+              "L417",
+              "L325"
+            ]
+          },
+          {
+            "fact": "Candidate identities are recomputed. Evaluation runs and produces a valid canonical result.",
+            "lines": [
+              "L420",
+              "L421",
+              "L422"
+            ]
+          },
+          {
+            "fact": "The evaluated VERIFIED outcome applies to the candidate alone.",
+            "lines": [
+              "L425",
+              "L454"
+            ]
+          }
+        ]
+      },
+      "previousSource": "L720",
+      "previousResultRetained": true
+    },
+    {
+      "id": "A3",
+      "source": "L732",
+      "condition": "No original bytes, matching result digest, and one receipt projection contradicts the reconstructed witness",
+      "decision": {
+        "step": "9",
+        "admissionDisposition": "GATE_REJECTED",
+        "evaluationPerformed": true,
+        "firstCheck": "The matching reconstructed witness fails a receipt projection after invocation.",
+        "lines": [
+          "L426",
+          "L423",
+          "L456",
+          "L430",
+          "L421",
+          "L448"
+        ],
+        "path": [
+          {
+            "fact": "No original is supplied. Reconstruction is permitted and the original checks move to step 9.",
+            "lines": [
+              "L417",
+              "L325"
+            ]
+          },
+          {
+            "fact": "Candidate identities are recomputed. Evaluation runs and produces a valid canonical result.",
+            "lines": [
+              "L420",
+              "L421",
+              "L422"
+            ]
+          }
+        ]
+      },
+      "previousSource": "L721",
+      "previousResultRetained": true
+    }
+  ]
+}

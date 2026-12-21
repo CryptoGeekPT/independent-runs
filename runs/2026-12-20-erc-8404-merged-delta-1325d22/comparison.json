@@ -1,0 +1,1168 @@
+{
+  "repository": "ethereum/ERCs",
+  "commit": "1325d22d77de61030c2a4b7fe26a7b74c286486a",
+  "previousCommit": "a479a7b01dc640bc09c4b74d0cca7acd4ec6984c",
+  "sourceZipSha256": "c1ba2f3d40874242d065c814c07fe117a2fd87788a7c46ead2529cce7113a4ba",
+  "releaseZipSha256": "374c573c49f2b1c4e063ef865f03dd00a7dc91823da294d6f18e5959f29bea22",
+  "frozenDerivationSha256": "675b2fc01199a674a323e686b1c41b26f1fb60aa8182e323bb3d7c72b63ce87d",
+  "restoredSource": {
+    "bytes": 88341,
+    "lines": 831,
+    "sha256": "a6f18d2dbbb54d6f6e66d3c4d4d28e820c35459e6b47edf8d9c0eee70322ce1f",
+    "gitBlob": "fc39e81124a0a7e105786cd41fc54161339e0f5c"
+  },
+  "counts": {
+    "newDecisions": {
+      "compared": 18,
+      "matches": 18,
+      "differences": 0,
+      "differingCases": []
+    },
+    "controlCells": {
+      "compared": 16,
+      "matches": 16,
+      "differences": 0,
+      "differingCases": []
+    },
+    "combinedReports": {
+      "compared": 2,
+      "matches": 2,
+      "differences": 0,
+      "differingCases": []
+    },
+    "commonStatement": {
+      "compared": 18,
+      "matches": 18,
+      "differences": 0,
+      "differingCases": []
+    },
+    "previousCases": {
+      "compared": 10,
+      "matches": 10,
+      "differences": 0,
+      "differingCases": []
+    },
+    "directFields": {
+      "compared": 36,
+      "matches": 36,
+      "differences": 0,
+      "differingCases": []
+    },
+    "mappedReasons": {
+      "compared": 2,
+      "matches": 2,
+      "differences": 0,
+      "differingCases": []
+    }
+  },
+  "combined": [
+    {
+      "case": "N1",
+      "derived": {
+        "status": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE"
+      },
+      "comparedWith": {
+        "evaluationPerformed": false,
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L408",
+        "L186",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "source": "L721",
+      "derivedStepOnly": "3",
+      "firstCheck": "A PRESENT member has no resolved payload.",
+      "predicate": "payload_gap"
+    },
+    {
+      "case": "N2",
+      "derived": {
+        "status": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "CLOSURE_INVALID"
+      },
+      "comparedWith": {
+        "evaluationPerformed": false,
+        "reason": "CLOSURE_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "lines": [
+        "L419",
+        "L153",
+        "L160",
+        "L163",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L722",
+      "derivedStepOnly": "5",
+      "firstCheck": "The payload is available but its PRESENT descriptor lacks the required digest.",
+      "predicate": "missing_descriptor_digest"
+    }
+  ],
+  "controls": [
+    {
+      "case": "V1.before",
+      "derived": {
+        "step": "1",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "1",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L406",
+        "L81",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L758",
+      "releasedCell": "Step 1 gate"
+    },
+    {
+      "case": "V1.after",
+      "derived": {
+        "step": "1",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "comparedWith": {
+        "step": "1",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L406",
+        "L356",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "source": "L758",
+      "releasedCell": "Step 1 `CANNOT_RECOMPUTE`"
+    },
+    {
+      "case": "V2.before",
+      "derived": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L408",
+        "L415",
+        "L417",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "source": "L759",
+      "releasedCell": "Step 3 `CANNOT_RECOMPUTE`"
+    },
+    {
+      "case": "V2.after",
+      "derived": {
+        "step": "4c",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "4c",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L415",
+        "L308",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L759",
+      "releasedCell": "Step 4c gate"
+    },
+    {
+      "case": "V3.before",
+      "derived": {
+        "step": "5",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "5",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L419",
+        "L151",
+        "L163",
+        "L408",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L760",
+      "releasedCell": "Step 5 gate"
+    },
+    {
+      "case": "V3.after",
+      "derived": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L408",
+        "L186",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "source": "L760",
+      "releasedCell": "Step 3 `CANNOT_RECOMPUTE`"
+    },
+    {
+      "case": "V4.before",
+      "derived": {
+        "step": "5",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "5",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L419",
+        "L163",
+        "L165",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L761",
+      "releasedCell": "Step 5 gate"
+    },
+    {
+      "case": "V4.after",
+      "derived": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L408",
+        "L186",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "source": "L761",
+      "releasedCell": "Step 3 `CANNOT_RECOMPUTE`"
+    },
+    {
+      "case": "V5.before",
+      "derived": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L408",
+        "L317",
+        "L319",
+        "L417",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "source": "L762",
+      "releasedCell": "Step 3 `CANNOT_RECOMPUTE`"
+    },
+    {
+      "case": "V5.after",
+      "derived": {
+        "step": "4d",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "4d",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L417",
+        "L398",
+        "L400",
+        "L419",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L762",
+      "releasedCell": "Step 4d gate"
+    },
+    {
+      "case": "V6.before",
+      "derived": {
+        "step": "4a",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "4a",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L411",
+        "L317",
+        "L319",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L763",
+      "releasedCell": "Step 4a gate"
+    },
+    {
+      "case": "V6.after",
+      "derived": {
+        "step": "4d",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "4d",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L417",
+        "L398",
+        "L400",
+        "L419",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L763",
+      "releasedCell": "Step 4d gate"
+    },
+    {
+      "case": "V7.before",
+      "derived": {
+        "step": "5",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "5",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L419",
+        "L317",
+        "L319",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L764",
+      "releasedCell": "Step 5 gate"
+    },
+    {
+      "case": "V7.after",
+      "derived": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L408",
+        "L186",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "source": "L764",
+      "releasedCell": "Step 3 `CANNOT_RECOMPUTE`"
+    },
+    {
+      "case": "V8.before",
+      "derived": {
+        "step": "4d",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "comparedWith": {
+        "step": "4d",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L417",
+        "L329",
+        "L331",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "source": "L765",
+      "releasedCell": "Step 4d `CANNOT_RECOMPUTE`"
+    },
+    {
+      "case": "V8.after",
+      "derived": {
+        "step": "4a",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "4a",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L411",
+        "L325",
+        "L327",
+        "L329",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "source": "L765",
+      "releasedCell": "Step 4a gate"
+    }
+  ],
+  "commonStatement": {
+    "source": "L754",
+    "sentence": "Every case has `evaluationPerformed = false`.",
+    "checks": [
+      {
+        "case": "N1",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "differences": []
+      },
+      {
+        "case": "N2",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L419",
+          "L153",
+          "L160",
+          "L163",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V1.before",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L406",
+          "L81",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V1.after",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L406",
+          "L356",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V2.before",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L408",
+          "L415",
+          "L417",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V2.after",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L415",
+          "L308",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V3.before",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L419",
+          "L151",
+          "L163",
+          "L408",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V3.after",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V4.before",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L419",
+          "L163",
+          "L165",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V4.after",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V5.before",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L408",
+          "L317",
+          "L319",
+          "L417",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V5.after",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L417",
+          "L398",
+          "L400",
+          "L419",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V6.before",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L411",
+          "L317",
+          "L319",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V6.after",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L417",
+          "L398",
+          "L400",
+          "L419",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V7.before",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L419",
+          "L317",
+          "L319",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V7.after",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L408",
+          "L186",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V8.before",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L417",
+          "L329",
+          "L331",
+          "L430",
+          "L421",
+          "L449"
+        ],
+        "differences": []
+      },
+      {
+        "case": "V8.after",
+        "derived": {
+          "evaluationPerformed": false
+        },
+        "comparedWith": {
+          "evaluationPerformed": false
+        },
+        "lines": [
+          "L411",
+          "L325",
+          "L327",
+          "L329",
+          "L430",
+          "L421",
+          "L447"
+        ],
+        "differences": []
+      }
+    ]
+  },
+  "V5ConditionalObservationOutsideCounts": {
+    "condition": "Only if the dependency itself resolves and passes its pin but the required snapshot cannot be extracted from it.",
+    "before": {
+      "case": "V5.before",
+      "derived": {
+        "step": "4a",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE"
+      },
+      "lines": [
+        "L411",
+        "L319",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [
+        {
+          "field": "step",
+          "derived": "4a",
+          "comparedWith": "3"
+        },
+        {
+          "field": "state",
+          "derived": "GATE_REJECTED",
+          "comparedWith": "CANNOT_RECOMPUTE"
+        }
+      ],
+      "evaluationPerformed": false
+    },
+    "after": {
+      "case": "V5.after",
+      "derived": {
+        "step": "4d",
+        "state": "GATE_REJECTED"
+      },
+      "comparedWith": {
+        "step": "4d",
+        "state": "GATE_REJECTED"
+      },
+      "lines": [
+        "L417",
+        "L398",
+        "L400",
+        "L419",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "evaluationPerformed": false
+    }
+  },
+  "previousCases": [
+    {
+      "case": "C1",
+      "derived": {
+        "step": "1",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "PROFILE_SCHEMA_INVALID"
+      },
+      "comparedWith": {
+        "step": "1",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "PROFILE_SCHEMA_INVALID"
+      },
+      "lines": [
+        "L406",
+        "L407",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "previousSource": "L705",
+      "source": "L714",
+      "predicate": "envelope_shape",
+      "firstCheck": "Generic manifest validation fails before the profile digest comparison.",
+      "mergedReport": {
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false
+      }
+    },
+    {
+      "case": "C2",
+      "derived": {
+        "step": "2",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH"
+      },
+      "comparedWith": {
+        "step": "2",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH"
+      },
+      "lines": [
+        "L407",
+        "L408",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "previousSource": "L706",
+      "source": "L715",
+      "predicate": "profile_identity",
+      "firstCheck": "The selected profile digest fails before dependency resolution.",
+      "mergedReport": {
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false
+      }
+    },
+    {
+      "case": "C3",
+      "derived": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE"
+      },
+      "lines": [
+        "L408",
+        "L186",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "previousSource": "L707",
+      "source": "L716",
+      "predicate": "payload_gap",
+      "firstCheck": "A PRESENT member has no resolved payload.",
+      "mergedReport": {
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false
+      }
+    },
+    {
+      "case": "C4",
+      "derived": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reason": "DEPENDENCY_UNAVAILABLE"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reason": "DEPENDENCY_UNAVAILABLE"
+      },
+      "lines": [
+        "L408",
+        "L415",
+        "L417",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "previousSource": "L708",
+      "source": "L717",
+      "predicate": "package_gap",
+      "firstCheck": "The required dependency is missing before profile and original checks.",
+      "mergedReport": {
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false
+      }
+    },
+    {
+      "case": "C5",
+      "derived": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reason": "DEPENDENCY_DIGEST_MISMATCH"
+      },
+      "comparedWith": {
+        "step": "3",
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reason": "DEPENDENCY_DIGEST_MISMATCH"
+      },
+      "lines": [
+        "L408",
+        "L354",
+        "L392",
+        "L430",
+        "L421",
+        "L449"
+      ],
+      "differences": [],
+      "previousSource": "L709",
+      "source": "L718",
+      "predicate": "package_integrity",
+      "firstCheck": "The dependency fails its byte pin before dialect interpretation.",
+      "mergedReport": {
+        "state": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false
+      }
+    },
+    {
+      "case": "C6",
+      "derived": {
+        "step": "4d",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH"
+      },
+      "comparedWith": {
+        "step": "4d",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH"
+      },
+      "lines": [
+        "L417",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "previousSource": "L710",
+      "source": "L719",
+      "predicate": "supplied_identity",
+      "firstCheck": "The supplied original fails its canonical digest check before either projection.",
+      "mergedReport": {
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false
+      }
+    },
+    {
+      "case": "C7",
+      "derived": {
+        "step": "4d",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_PROJECTION_MISMATCH"
+      },
+      "comparedWith": {
+        "step": "4d",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_PROJECTION_MISMATCH"
+      },
+      "lines": [
+        "L417",
+        "L398",
+        "L400",
+        "L419",
+        "L430",
+        "L421",
+        "L447"
+      ],
+      "differences": [],
+      "previousSource": "L711",
+      "source": "L720",
+      "predicate": "supplied_projection",
+      "firstCheck": "The supplied original passes its digest check. A receipt projection then fails before evidence closure.",
+      "mergedReport": {
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": false
+      }
+    },
+    {
+      "case": "A1",
+      "derived": {
+        "step": "10",
+        "state": "REPRODUCED",
+        "evaluationPerformed": true,
+        "reason": "IDENTICAL"
+      },
+      "comparedWith": {
+        "step": "10",
+        "state": "REPRODUCED",
+        "evaluationPerformed": true,
+        "reason": "IDENTICAL"
+      },
+      "lines": [
+        "L428",
+        "L60",
+        "L430",
+        "L421",
+        "L451"
+      ],
+      "differences": [],
+      "previousSource": "L719",
+      "source": "L730",
+      "predicate": "four_way_equality",
+      "firstCheck": "All four identities match after the original checks succeed.",
+      "mergedReport": {
+        "state": "REPRODUCED",
+        "evaluationPerformed": true
+      }
+    },
+    {
+      "case": "A2",
+      "derived": {
+        "step": "9",
+        "state": "DIVERGED",
+        "evaluationPerformed": true,
+        "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED"
+      },
+      "comparedWith": {
+        "step": "9",
+        "state": "DIVERGED",
+        "evaluationPerformed": true,
+        "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED"
+      },
+      "lines": [
+        "L425",
+        "L423",
+        "L454",
+        "L430",
+        "L421",
+        "L452"
+      ],
+      "differences": [],
+      "previousSource": "L720",
+      "source": "L731",
+      "predicate": "candidate_difference",
+      "firstCheck": "The candidate digest differs. The original remains unvalidated and the candidate outcome has candidate scope.",
+      "mergedReport": {
+        "state": "DIVERGED",
+        "evaluationPerformed": true
+      },
+      "unscoredCandidateReason": "rvr.v0.digest_match"
+    },
+    {
+      "case": "A3",
+      "derived": {
+        "step": "9",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": true,
+        "reason": "ORIGINAL_PROJECTION_MISMATCH"
+      },
+      "comparedWith": {
+        "step": "9",
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": true,
+        "reason": "ORIGINAL_PROJECTION_MISMATCH"
+      },
+      "lines": [
+        "L426",
+        "L423",
+        "L456",
+        "L430",
+        "L421",
+        "L448"
+      ],
+      "differences": [],
+      "previousSource": "L721",
+      "source": "L732",
+      "predicate": "witness_projection",
+      "firstCheck": "The matching reconstructed witness fails a receipt projection after invocation.",
+      "mergedReport": {
+        "state": "GATE_REJECTED",
+        "evaluationPerformed": true
+      }
+    }
+  ]
+}
