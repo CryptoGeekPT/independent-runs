@@ -1,0 +1,15 @@
+{
+  "block": {
+    "block_index": 76148,
+    "position": 76147,
+    "ts": 1797023816.4412713,
+    "prev_hash": "737a4df9f1acd62985002b5db6bdd52ed349b527edaf13793a61f986f929e65c",
+    "audit_hash": "183cceef98a64e010cac99d97f5829874ffeae0cf9e080caba5458fdcda4358b",
+    "server_recomputes": true,
+    "payload": "withheld",
+    "withheld_reason": "not_on_public_list"
+  },
+  "previous_audit_hash": "737a4df9f1acd62985002b5db6bdd52ed349b527edaf13793a61f986f929e65c",
+  "link_ok": true,
+  "reset": "This chain restarted from genesis on 2026-09-07. A block index quoted before that date belongs to the earlier chain. If the same number exists here, it is a different block."
+}

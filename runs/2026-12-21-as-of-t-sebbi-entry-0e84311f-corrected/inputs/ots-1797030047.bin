@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "stamp_id": "1797030047",
+  "stamped_at": "2026-12-11T23:00:47Z",
+  "tip": "9e2a374c4484597348c9db99432756236cae9ab01cc6e9b0aa95403e90355373",
+  "digest_sha256": "9e2a374c4484597348c9db99432756236cae9ab01cc6e9b0aa95403e90355373",
+  "proof_bytes": 2583,
+  "proof_sha256": "1f64fe88eb816e03fd9007fde474b6574583d978111ba7b05e63c5cbbc21b5b0",
+  "ots_base64": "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",
+  "state": "confirmed",
+  "bitcoin_block_heights": [
+    979731
+  ],
+  "pending_calendars": [
+    "https://alice.btc.calendar.opentimestamps.org",
+    "https://bob.btc.calendar.opentimestamps.org"
+  ],
+  "means": "Committed in Bitcoin block 979731. Verifiable against the blockchain by anyone, with nothing from us.",
+  "read_error": null,
+  "how_to_verify": {
+    "1": "base64 -d the ots_base64 field into tip.ots",
+    "2": "printf '%s' <tip> | xxd -r -p > tip.bin",
+    "3": "ots verify -f tip.bin tip.ots",
+    "4": "if pending: ots upgrade tip.ots",
+    "needs": "pip install opentimestamps-client. Nothing of ours."
+  },
+  "note": "These are the bytes as written at stamping time, plus any Bitcoin path added by upgrading. Nothing regenerated or normalised."
+}

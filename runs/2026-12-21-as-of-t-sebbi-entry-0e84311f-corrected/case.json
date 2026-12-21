@@ -1,0 +1,16 @@
+{
+ "entry_id": "0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665",
+ "service": "https://sebbi.pro",
+ "tolerance_s": 7200,
+ "T": ["2026-12-11T21:00:00Z", "2026-12-11T21:30:00Z", "2026-12-12T01:08:00Z", "2026-12-12T01:09:00Z"],
+ "registration_block": 76148,
+ "head_anchors": [
+  {"ots": "ots-1797030047.bin", "head_block": 76221},
+  {"ots": "ots-1797040858.bin", "head_block": 76355}
+ ],
+ "receipt": "receipt.bin",
+ "keys": "scitt-keys.json",
+ "anchored_receipt": "anchored-receipt.json",
+ "node_headers": "node-headers.txt",
+ "service_answers": ["sebbi-as-of-T-answers.json"]
+}

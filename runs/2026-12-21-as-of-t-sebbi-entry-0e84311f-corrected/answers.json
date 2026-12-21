@@ -1,0 +1,35 @@
+{
+ "entry_id": "0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665",
+ "service": "https://sebbi.pro",
+ "tolerance_s": 7200,
+ "answers": [
+  {
+   "T": "2026-12-11T21:00:00Z",
+   "verdict": "not_established",
+   "t_minus_header_s": -7697,
+   "anchor_block": 979731,
+   "registration_service_clock": "2026-12-11T21:16:56Z"
+  },
+  {
+   "T": "2026-12-11T21:30:00Z",
+   "verdict": "undecidable",
+   "t_minus_header_s": -5897,
+   "anchor_block": 979731,
+   "registration_service_clock": "2026-12-11T21:16:56Z"
+  },
+  {
+   "T": "2026-12-12T01:08:00Z",
+   "verdict": "undecidable",
+   "t_minus_header_s": 7183,
+   "anchor_block": 979731,
+   "registration_service_clock": "2026-12-11T21:16:56Z"
+  },
+  {
+   "T": "2026-12-12T01:09:00Z",
+   "verdict": "held_at_T",
+   "t_minus_header_s": 7243,
+   "anchor_block": 979731,
+   "registration_service_clock": "2026-12-11T21:16:56Z"
+  }
+ ]
+}

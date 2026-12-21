@@ -1,0 +1,14 @@
+{
+ "query": "as of T",
+ "service": "https://sebbi.pro",
+ "entry_id": "0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665",
+ "issuer": "https://softwareassuranceguardian.com",
+ "rule": "held_at_T only if a Bitcoin anchor whose header time is at or before T - 7200 s includes the entry; otherwise not-after bound from the first anchor after T; undecidable if that header time is within 7200 s of T; registered-not-yet-pinned if no anchor includes the entry",
+ "answers": [
+  {"T": "2026-12-11T21:00:00Z", "verdict": "not_registered", "basis": "registered 2026-12-11T21:16:56Z by the service clock, after T"},
+  {"T": "2026-12-11T21:30:00Z", "verdict": "undecidable", "basis": "first anchor including the entry: Bitcoin block 979731, header time 2026-12-11T23:08:17Z, within 7200 s of T; held by 23:08:17Z and unchanged since"},
+  {"T": "2026-12-12T01:08:00Z", "verdict": "undecidable", "basis": "block 979731 header 2026-12-11T23:08:17Z is 7183 s before T, inside the 7200 s tolerance"},
+  {"T": "2026-12-12T01:09:00Z", "verdict": "held_at_T", "basis": "block 979731 header 2026-12-11T23:08:17Z is 7243 s before T; entry included (chain head block 76221), unchanged since"}
+ ],
+ "produced_by": "sebbi.pro Time Machine v1.1.0, 2026-12-20"
+}
