@@ -1,0 +1,84 @@
+As-of-T independent reader, one sebbi.pro entry
+entry_id 0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665
+
+Inputs
+  case.json 568 bytes sha256 ed3d14938fe5f0ad27beb19ad0407a3efba134c73dcc46a4a1b0207b6f7713cb
+  receipt.bin 666 bytes sha256 59df26cdf1baf5f61c1729731894b02764c19afc9c52d92fe4ea3c408ae8e165
+  scitt-keys.json 78 bytes sha256 36a0fcad25faa2cc8dd0387256bcb4d5964a9e9803d997ed1e38a08867a3d902
+  node-headers.txt 699 bytes sha256 7a50b9feb7779203975edc20f405b1f108634a8018be0de5a38292b5691c1f62
+  sebbi-as-of-T-answers.json 1252 bytes sha256 5920379af3a91d9e62c67f3df1c7b828b379a7862587bc87d3017c2e5e4264a7
+  ots-1797030047.bin 4587 bytes sha256 f019bff37e7900091ad88bc30b7ef0a2f47bde4fd91f640eb4a661a91bae1a3d
+  ots-1797040858.bin 6083 bytes sha256 f0587565ccc60e0a27254d46361a762cac18ded8d2aeff47419abce960807d93
+  walk-76148.json 672 bytes sha256 0cfadcaa34cc4e7b3d950baf324d08abdc1f066e639a64d5158982fb21dd51d0
+  walk-76181.json 672 bytes sha256 af123c1636feeca1fb2cfabd4d4b1a0751e7d5087cbf37e1689a9c13a53307f6
+  walk-76221.json 672 bytes sha256 a12e9f65d65103c3cdf0eaac83159a5f4354ff96f8d1809757766014eba7db2e
+
+1. Service key (COSE_KeySet)
+PASS key set is an array of one map
+PASS key is OKP Ed25519 (kty 1, crv 6, alg -8)
+  kid 15b4425a6de008466d7ea8286d9c3b6173756130a7c823dea1553388e1d3e97c
+  x   f8f3fbc3ec304d7c79a510b2f469d9996b4c56be4be65bbd726742dfd22eed49
+
+2. Receipt (COSE_Sign1, MMR profile)
+PASS CBOR tag 18 with four elements
+PASS alg -8 (EdDSA)
+PASS kid matches the published key
+PASS vds 395 = 3 (MMR)
+  iss https://sebbi.pro  sub ztdnaid:772E9936F497DBEA3F65AC2084E041E493EE5F9B83FD28E99AFCB025D6F68203
+PASS payload detached (nil)
+PASS one inclusion proof
+  mmr index 11473, path of 13 hashes, ts-leaf-data 0 bytes
+PASS index is a leaf (height 0)
+  leaf = H(0x00 || pos || H(ts-leaf-data) || entry_id) = 84f733fdba2a80ebf1939f86d2298b7c223295e20e4da87d70df041e8bb1fb1a
+  peak at mmr index 16382 (height 13) = 0653d10492afa10c6aa6b557101e04d2f190d7a370e045cf4aeff6df71f854de
+PASS Ed25519 signature over Sig_structure with the computed peak
+PASS mutation: one bit in the entry_id fails
+PASS mutation: one bit in a path hash fails
+PASS mutation: one bit in the protected header fails
+PASS mutation: one bit in the signature fails
+  Note: the peak closes 8192 leaves of today's log. The receipt shows inclusion now, not at T.
+
+3. Bitcoin headers from the operator's own node
+PASS block 979731: 80 bytes, hash recomputed, proof of work
+  979731 time 1797030497 (2026-12-11T23:08:17Z) merkle root bb8c0ccad363623306b3ae3ea38e04104238bc3b7b18d3fb18cff18dc064e1ab
+PASS block 979742: 80 bytes, hash recomputed, proof of work
+  979742 time 1797042176 (2026-12-12T02:22:56Z) merkle root 404a6513c5495641408d08c8f0ebef0912a56fdb35d44164607b68f71c1cae45
+PASS block 979749: 80 bytes, hash recomputed, proof of work
+  979749 time 1797047174 (2026-12-12T03:46:14Z) merkle root 5ae0ebfee762bd5b2134d9bd3362ada119d9a1869658a40cc4fb87b2deefdab1
+
+4. Anchors (OpenTimestamps, read without the OTS client)
+PASS ots-1797030047.bin: proof bytes match the declared sha256 and size
+PASS ots-1797030047.bin: stamped digest equals the declared tip
+PASS ots-1797030047.bin: tip equals the audit hash of chain block 76221
+PASS ots-1797030047.bin: path of 77 ops reaches the merkle root of block 979731
+PASS ots-1797030047.bin: path of 75 ops reaches the merkle root of block 979731
+  pending calendars in the file: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org
+  anchor: chain head 76221 committed by Bitcoin block 979731, header time 2026-12-11T23:08:17Z
+PASS ots-1797040858.bin: proof bytes match the declared sha256 and size
+PASS ots-1797040858.bin: stamped digest equals the declared tip
+  NOTE chain block 76355 for this tip is service-stated (no walk file)
+PASS ots-1797040858.bin: path of 77 ops reaches the merkle root of block 979742
+PASS ots-1797040858.bin: path of 77 ops reaches the merkle root of block 979742
+PASS ots-1797040858.bin: path of 83 ops reaches the merkle root of block 979749
+  pending calendars in the file: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org
+  anchor: chain head 76355 committed by Bitcoin block 979742, header time 2026-12-12T02:22:56Z
+
+5. Entry to anchored head (the middle link)
+  registration record, chain block 76148, sealed 2026-12-11T21:16:56Z by the service clock
+  MMR checkpoint record, chain block 76181, sealed 2026-12-11T22:02:22Z
+PASS order: registration < checkpoint <= first anchored head
+  block 76148 payload: withheld (not_on_public_list), server_recomputes True
+  block 76181 payload: withheld (not_on_public_list), server_recomputes True
+  block 76221 payload: withheld (not_on_public_list), server_recomputes True
+  RESULT the link entry -> registration record -> MMR checkpoint -> anchored head is service_stated:
+  the payloads are withheld and only the service recomputes the audit hashes, so no third
+  party can recompute that the entry (or the MMR state that holds it) is inside the anchored head.
+
+6. Verdicts by the rule (tolerance 7200 s)
+PASS 2026-12-11T21:00:00Z: not_registered (service: not_registered) : registered 2026-12-11T21:16:56Z by the service clock, after T
+PASS 2026-12-11T21:30:00Z: undecidable (service: undecidable) : Bitcoin block 979731 header time 2026-12-11T23:08:17Z; T minus header time = -5897 s
+PASS 2026-12-12T01:08:00Z: undecidable (service: undecidable) : Bitcoin block 979731 header time 2026-12-11T23:08:17Z; T minus header time = +7183 s
+PASS 2026-12-12T01:09:00Z: held_at_T (service: held_at_T) : Bitcoin block 979731 header time 2026-12-11T23:08:17Z; T minus header time = +7243 s
+
+Summary: 32 checks, 0 failed.
+Verdicts agree with the service on the time arithmetic; the middle link is service_stated.
