@@ -1,0 +1,22 @@
+Depth of Bitcoin block 979731, read from the operator's own node
+
+Inputs
+  node-reading.txt 592 bytes sha256 c100a1630c90e1bd277c5dbf0cc4a2ffdf95f8ca066beea28704f938a8967100
+  node-headers.txt 699 bytes sha256 7a50b9feb7779203975edc20f405b1f108634a8018be0de5a38292b5691c1f62
+
+Reading taken at 2026-12-22T20:02:02Z
+
+PASS block 979731: header is 80 bytes and hashes to the block hash : 000000000000000000016369adcafa064c0dc61f234896d5f0c4edf88a3f17f7
+PASS block 979731: the hash meets the header's own target
+  header time 1797030497 (2026-12-11T23:08:17Z)
+PASS block 979731: same hash and header bytes as in the earlier run
+PASS tip 981218: header is 80 bytes and hashes to the tip hash : 00000000000000000001b3a0d76fcea2cc3e1e070c437eb7f374107a5c753181
+PASS tip 981218: the hash meets the header's own target
+  header time 1797969368 (2026-12-22T19:56:08Z)
+PASS confirmations reported by the node equal tip height - block height + 1 : 1488 = 981218 - 979731 + 1
+
+Depth: 1488 confirmations at tip height 981218.
+That block 979731 is at this height in the node's active chain, and that the tip descends
+from it, are the node's statements (getblockhash by height, confirmations).
+
+Summary: 0 checks failed.
