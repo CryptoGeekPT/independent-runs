@@ -1,0 +1,26 @@
+Tree size and Merkle proofs: two checks
+
+Part A. Inclusion: left-or-right flags and tree size
+  tree shape: for n > 1, split at the largest power of two smaller than n
+PASS self-test: for every pair in sizes 1..64 the path folds to the root and its flags are the ones counted
+PASS example: index 1 of size 2 and index 2 of size 3 have the same flags
+  pairs (tree size, leaf index) in trees of sizes 1..64: 2080
+  pairs whose flags also fit a different index in another tree of size up to 255: 714
+  pairs whose flags also fit some index in another tree of size up to 255: 2078
+PASS pair count is 64 * 65 / 2
+
+Part B. Consistency: which sizes one proof fixes
+  input consistency-proof-76188-91229.json 1672 bytes sha256 d6b5bec2c8e059de7dcb8f36ce0679df5820db52c464d870594291de1e5ea0c6
+  first 76188, second 91229, 15 hashes in the proof
+  first_root  401b9d6f50a73a9af1e9aee15e63c4a7674b757b6e550678d0c80836eef857b4
+  second_root 63c15cce472c5793a66e1b6b449ee7cda409afeac88fae55689f487b02561af2
+PASS the proof verifies for the claimed pair (76188, 91229)
+PASS one bit changed in a proof hash, in the first root or in the second root is rejected
+  newer sizes tried with the older size fixed: 76189 to 1048576
+  newer sizes for which the same proof and roots verify: 16384, in 81921 to 98304
+  older sizes tried with the newer size fixed: 1 to 91228
+  older sizes for which the same proof and roots verify: 76188
+PASS the claimed newer size is among the accepted ones
+PASS the only accepted older size is the claimed one
+
+Summary: 0 checks failed.
