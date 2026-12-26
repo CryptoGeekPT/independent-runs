@@ -1,0 +1,25 @@
+{
+  "tree_size": 97977,
+  "root": "8e68e3b712d24b1d03bfa5c16347b645e7d53baf3f5e1148331142f91fd7c6a3",
+  "consistency_version": "1.0",
+  "algorithm": "RFC 6962 Merkle Tree Hash over audit hashes in write order",
+  "note": "Record this alongside any tip you hold. Later you can ask us to prove the log you saw is a prefix of the log we serve today.",
+  "check": "/x/consistency/proof?first=<your size>&second=97977",
+  "spec": "/x/consistency/spec",
+  "signed_head": {
+    "format": "sebbi-chain-head/1",
+    "log": "https://sebbi.pro/x/consistency",
+    "tree_size": 97977,
+    "root": "8e68e3b712d24b1d03bfa5c16347b645e7d53baf3f5e1148331142f91fd7c6a3",
+    "iat": "2026-12-26T13:57:57Z",
+    "payload_cbor_base64": "pWNpYXQaay/H5WNsb2d4H2h0dHBzOi8vc2ViYmkucHJvL3gvY29uc2lzdGVuY3lkcm9vdFggjmjjtxLSSx0Dv6XBY0e2RefVO68/XhFIMxFC+R/XxqNkc2l6ZRoAAX65ZmZvcm1hdHJzZWJiaS1jaGFpbi1oZWFkLzE=",
+    "head_cose_base64": "0oRYcaQBJwN4IWFwcGxpY2F0aW9uL3NlYmJpLWNoYWluLWhlYWQrY2JvcgRYIBW0Qlpt4AhGbX6oKG2cO2FzdWEwp8gj3qFVM4jh0+l8D6MBcWh0dHBzOi8vc2ViYmkucHJvAmpjaGFpbi1oZWFkBhprL8floPZYQJ6f4+gP17AFGuJGFuvjuOPbuM3TY/qgqpZ9IA/2tpfeGmVG1122qYyxV/9v2exRUQn658C06GKZdDKmhbJe9gE=",
+    "digest": "bb52d108b772b759781e6abbbe98637500f1bbda686cc580f5903c40d4743f6d",
+    "service_key": {
+      "alg": "EdDSA (Ed25519)",
+      "public_key_hex": "f8f3fbc3ec304d7c79a510b2f469d9996b4c56be4be65bbd726742dfd22eed49",
+      "key_set": "https://sebbi.pro/.well-known/scitt-keys"
+    },
+    "spec": "https://sebbi.pro/x/chainhead/spec"
+  }
+}

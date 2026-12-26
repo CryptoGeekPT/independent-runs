@@ -1,0 +1,23 @@
+{
+  "format": "sebbi-chain-head/1",
+  "version": "1.0.0",
+  "log": "https://sebbi.pro/x/consistency",
+  "payload": "deterministic CBOR map {format, log, size, root, iat}: size is an integer, root is 32 bytes, iat is the signing time in seconds",
+  "signature": "COSE_Sign1, tag 18, EdDSA (Ed25519), payload detached and supplied beside it as payload_cbor_base64. Protected header: alg (1), content type (3) application/sebbi-chain-head+cbor, kid (4), CWT claims (15) with iss, sub chain-head and iat",
+  "key": "kid is the RFC 9679 thumbprint; the key set is at https://sebbi.pro/.well-known/scitt-keys",
+  "tree": "RFC 9162 Merkle tree; the leaf rule is at https://sebbi.pro/x/consistency/spec",
+  "where": {
+    "https://sebbi.pro/x/consistency/root": "signed_head",
+    "https://sebbi.pro/x/consistency/ancestor?tip=": "signed_head",
+    "https://sebbi.pro/x/consistency/proof?first=&second=": "first_signed_head and second_signed_head"
+  },
+  "how_to_check": [
+    "Verify the COSE signature over the payload.",
+    "Take the size and the root from the payload, not from the JSON beside it.",
+    "Run the RFC 9162 section 2.1.4.2 consistency check with those sizes and roots.",
+    "Keep the signed heads you receive."
+  ],
+  "iat": "iat is the service's own clock. For an independent time use a Bitcoin anchor: https://sebbi.pro/forever",
+  "two_histories": "Two valid heads for this log with the same size and different roots prove the service showed two histories. A signature makes that provable; comparing heads with other holders is what finds it.",
+  "found_by": "The open newer size was reported on 21 December 2026 by a check of our public consistency proof."
+}

@@ -40,6 +40,7 @@ run says so.
 | 2026-12-22 | [depth of block 979731, own node](runs/2026-12-22-block-979731-depth/) | Bitcoin block 979731, the anchor block of the as-of-T run of 21 December | 1486 confirmations at tip 981216 (19:54 UTC) and 1488 at tip 981218 (20:02 UTC), read from own node; header bytes equal to the 21 December run |
 | 2026-12-23 | [tree size and Merkle proofs, two checks](runs/2026-12-23-ccf-profile-lc-tree-size/) | IETF Last Call on draft-ietf-scitt-receipts-ccf-profile-08: the sentence proposed for Section 3 and the two data points given in the thread | both numbers recomputed: 714 of 2080 pairs share their flags with another index; one consistency proof verifies for 16384 newer sizes (81921 to 98304) and one older size |
 | 2026-12-26 | [ERC-8373 custody after a transfer, merged delta](runs/2026-12-26-erc-8373-custody-merged-delta-ceb9c40/) | ethereum/ERCs#2338 at ceb9c40e, delta from d49809fe | Independent normative derivation. 3/3 withheld cases (15/15 fields) and 9/9 visible cases (45/45 fields). Assumes admitted binding chains. |
+| 2026-12-26 | [signed chain heads on a consistency proof](runs/2026-12-26-sebbi-signed-chain-head/) | sebbi.pro: the signed heads added on 24 December to the consistency proof from 76188 to 91229 | all 51 checks pass: three heads verify (COSE_Sign1, EdDSA); the proof alone still accepts 16384 newer sizes, the signed size leaves one; heads are signed when asked for |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 

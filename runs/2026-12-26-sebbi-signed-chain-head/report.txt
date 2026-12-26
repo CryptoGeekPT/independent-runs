@@ -1,0 +1,84 @@
+Signed chain heads on a consistency proof: sizes 76188 and 91229
+
+Part 1. The reader's own building blocks
+PASS Ed25519: RFC 8032 test vector 1 accepted, altered message and altered signature refused
+PASS CBOR: 11 short forms pass as deterministic (integers, strings, array, map, tag)
+PASS CBOR: the 11 matching longer or reordered forms decode to the same value and are flagged
+PASS CBOR: indefinite length, trailing bytes and a repeated map key are refused
+PASS RFC 9162: every pair of sizes up to 40 verifies on a tree built here, and a changed root is refused
+
+Part 2. Inputs and key set
+  proof-76188-91229.json 3803 bytes sha256 2fed0141e36166768b0ea05a921dd3419e1dc537cbd699f1becdf0b7225dc656
+  root.json 1507 bytes sha256 3593ecb7d168dfbdef6fb3a41d2cba03fbdc98ab695ef580c0cc772106b90664
+  scitt-keys.json 78 bytes sha256 36a0fcad25faa2cc8dd0387256bcb4d5964a9e9803d997ed1e38a08867a3d902
+  consistency-proof-76188-91229-of-21-dec.json 1672 bytes sha256 d6b5bec2c8e059de7dcb8f36ce0679df5820db52c464d870594291de1e5ea0c6
+PASS key set is a deterministic CBOR array of COSE keys
+  key: kty 1 | alg -8 | crv 6 | kid 15b4425a6de008466d7ea8286d9c3b6173756130a7c823dea1553388e1d3e97c
+       x f8f3fbc3ec304d7c79a510b2f469d9996b4c56be4be65bbd726742dfd22eed49
+PASS key is OKP Ed25519 and its kid is the RFC 9679 thumbprint (SHA-256 of the deterministic {1, -1, -2} map)
+PASS key is not of small order
+
+Part 3. The three signed heads
+  first_signed_head of the proof
+PASS   COSE_Sign1 with tag 18, four elements, detached payload (nil)
+PASS   envelope, protected header and payload are each in deterministic form
+PASS   protected header: alg EdDSA (-8), content type application/sebbi-chain-head+cbor, kid, CWT claims iss, sub chain-head, iat
+PASS   unprotected header is empty
+PASS   kid names a key in the key set : 15b4425a6de008466d7ea8286d9c3b6173756130a7c823dea1553388e1d3e97c
+PASS   payload is the map {format, log, size, root, iat} with an integer size and a 32-byte root
+PASS   Ed25519 signature verifies over Sig_structure [Signature1, protected, h'', payload]
+PASS   R is not of small order
+    signed payload: size 76188 | root 401b9d6f50a73a9af1e9aee15e63c4a7674b757b6e550678d0c80836eef857b4 | iat 1798293477 (2026-12-26T13:57:57Z) | log https://sebbi.pro/x/consistency
+PASS   JSON beside the head agrees with the signed payload (tree_size, root, iat, format, log)
+PASS   iat in the CWT claims equals iat in the payload, and iss is the log's own site
+PASS   public_key_hex beside the head is the key the kid names
+    the 'digest' field is the SHA-256 of: the COSE envelope
+PASS   control: the same signature fails for size + 1 and for a root with one bit changed
+  second_signed_head of the proof
+PASS   COSE_Sign1 with tag 18, four elements, detached payload (nil)
+PASS   envelope, protected header and payload are each in deterministic form
+PASS   protected header: alg EdDSA (-8), content type application/sebbi-chain-head+cbor, kid, CWT claims iss, sub chain-head, iat
+PASS   unprotected header is empty
+PASS   kid names a key in the key set : 15b4425a6de008466d7ea8286d9c3b6173756130a7c823dea1553388e1d3e97c
+PASS   payload is the map {format, log, size, root, iat} with an integer size and a 32-byte root
+PASS   Ed25519 signature verifies over Sig_structure [Signature1, protected, h'', payload]
+PASS   R is not of small order
+    signed payload: size 91229 | root 63c15cce472c5793a66e1b6b449ee7cda409afeac88fae55689f487b02561af2 | iat 1798293477 (2026-12-26T13:57:57Z) | log https://sebbi.pro/x/consistency
+PASS   JSON beside the head agrees with the signed payload (tree_size, root, iat, format, log)
+PASS   iat in the CWT claims equals iat in the payload, and iss is the log's own site
+PASS   public_key_hex beside the head is the key the kid names
+    the 'digest' field is the SHA-256 of: the COSE envelope
+PASS   control: the same signature fails for size + 1 and for a root with one bit changed
+  signed_head of /x/consistency/root
+PASS   COSE_Sign1 with tag 18, four elements, detached payload (nil)
+PASS   envelope, protected header and payload are each in deterministic form
+PASS   protected header: alg EdDSA (-8), content type application/sebbi-chain-head+cbor, kid, CWT claims iss, sub chain-head, iat
+PASS   unprotected header is empty
+PASS   kid names a key in the key set : 15b4425a6de008466d7ea8286d9c3b6173756130a7c823dea1553388e1d3e97c
+PASS   payload is the map {format, log, size, root, iat} with an integer size and a 32-byte root
+PASS   Ed25519 signature verifies over Sig_structure [Signature1, protected, h'', payload]
+PASS   R is not of small order
+    signed payload: size 97977 | root 8e68e3b712d24b1d03bfa5c16347b645e7d53baf3f5e1148331142f91fd7c6a3 | iat 1798293477 (2026-12-26T13:57:57Z) | log https://sebbi.pro/x/consistency
+PASS   JSON beside the head agrees with the signed payload (tree_size, root, iat, format, log)
+PASS   iat in the CWT claims equals iat in the payload, and iss is the log's own site
+PASS   public_key_hex beside the head is the key the kid names
+    the 'digest' field is the SHA-256 of: the COSE envelope
+PASS   control: the same signature fails for size + 1 and for a root with one bit changed
+
+Part 4. Consistency with the sizes and roots taken from the signed payloads
+PASS the signed sizes are the ones asked for (76188 and 91229)
+PASS RFC 9162 section 2.1.4.2 verifies for (76188, 91229) with the signed roots and the 15 proof hashes
+PASS the proof hashes and both roots are the ones served on 21 December
+PASS the older root is the one anchored in Bitcoin block 979731 (run of 21 December)
+  iat of the three heads (first, second, tip): 1798293477, 1798293477, 1798293477
+  size of the log at /x/consistency/root: 97977
+
+Part 5. What the proof fixes alone, and what the signature adds
+  proof and roots alone, older size fixed: 16384 newer sizes verify, 81921 to 98304 (tried 76189 to 1048576)
+  proof and roots alone, newer size fixed: older sizes that verify: 76188
+PASS as on 23 December: 16384 newer sizes, 81921 to 98304, and one older size
+PASS the second head's signature fails for every other size tried in that range (413 sizes, both ends and both neighbours included)
+PASS the signed newer size, 91229, is one of the sizes the proof accepts
+  with the size taken from the signed payload, one newer size is left: 91229
+
+Summary: 0 checks failed.

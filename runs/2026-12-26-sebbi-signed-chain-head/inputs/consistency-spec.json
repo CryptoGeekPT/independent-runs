@@ -1,0 +1,14 @@
+{
+  "consistency_version": "1.0",
+  "based_on": "RFC 6962 (Certificate Transparency), deliberately unmodified so existing verifiers work against this without new code",
+  "leaves": "the audit_hash of every chain entry, in write order (id ascending), as lowercase hex strings encoded UTF-8",
+  "empty_root": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "leaf_hash": "sha256(0x00 || leaf_value_utf8)",
+  "node_hash": "sha256(0x01 || left || right)",
+  "split": "for n > 1 leaves, split at k = the largest power of two strictly less than n",
+  "inclusion": "RFC 6962 section 2.1.1 audit path",
+  "consistency": "RFC 6962 section 2.1.2 - proves the tree at size m is a prefix of the tree at size n",
+  "ordered_not_sorted": "This tree is in write order. /x/complete uses a SORTED tree, which answers a different question (absence). Do not confuse the two - the roots will not match and are not meant to.",
+  "how_to_catch_us": "Keep every tip and root we ever hand you. Ask /x/consistency/ancestor about the old ones on a timer. If one ever comes back on_chain false, or a prefix proof fails to verify, we have served two histories and you can prove it without our help.",
+  "why_published": "Because a log nobody can check is a log you are being asked to trust."
+}
