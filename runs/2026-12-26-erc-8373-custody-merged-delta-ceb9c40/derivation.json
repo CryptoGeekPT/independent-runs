@@ -1,0 +1,1347 @@
+{
+  "title": "ERC-8373 custody delta | independent normative derivation",
+  "phase": 1,
+  "merged": "ceb9c40e2f788b61ae8e4bf2f508f4d7d5844fff",
+  "previous": "d49809feab495cefec2a4f4d8b2e10f4ec459290",
+  "inputSha256": "53bd054ba0e0723c5ed270c0eb9541caa246c2ca9e86d7ff63f0c70edf394e32",
+  "redactedSha256": "aed8bc43e63cb33b0dd00733d94562913f109b80614bbb6fddaacc7d9c685806",
+  "profile": "pq_key_binding.v1/cutoff-enforcement",
+  "consumer_cutoff": 1800,
+  "numbering": "one-based file order",
+  "sourceConvention": "L numbers refer to the merged ERC unless marked old. Diagnostic spellings use the visible fixture vocabulary (L202, L391, L410).",
+  "readingBasis": [
+    "L133",
+    "L139",
+    "L161",
+    "L184",
+    "L202",
+    "L211",
+    "L219",
+    "L307",
+    "L317",
+    "L336-L340",
+    "L391",
+    "L393",
+    "L410"
+  ],
+  "primaryReading": "Artifact resolution on an admitted binding chain with final anchors and no terminal or held-rotation overlay. Signature outcomes are inputs.",
+  "blindCases": {
+    "8": {
+      "expected": {
+        "resolved": "seller-genesis",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "valid_pq_companion",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 3200,
+        "B": 1000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "valid under governing key"
+      }
+    },
+    "9": {
+      "expected": {
+        "resolved": "buyer-succession",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "valid_pq_companion",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336",
+          "L310",
+          "L317"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L317"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L317",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L317",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 3200,
+        "B": 3000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "valid under governing key"
+      },
+      "successionContext": {
+        "transferPosition": {
+          "chainId": 1,
+          "blockNumber": 3000,
+          "transactionIndex": 0,
+          "logIndex": 0
+        },
+        "transferTime": 3000,
+        "buyerAnchorTime": 3000,
+        "tipLinkMatches": true,
+        "recipientMatches": true,
+        "bindingPositionsSupplied": false,
+        "admissionProven": false,
+        "sources": [
+          "L66",
+          "L219",
+          "L245",
+          "L270",
+          "L301",
+          "L310",
+          "L312-L317"
+        ]
+      },
+      "ifSuccessionRefusedAndSellerTipOtherwiseEstablished": {
+        "condition": "A separate refusal leaves the prior tip intact. This is not a fallback from an admitted successor.",
+        "sources": [
+          "L241",
+          "L270",
+          "L281",
+          "L310-L315",
+          "L192"
+        ],
+        "expected": {
+          "resolved": "seller-genesis",
+          "resolution_reason": "resolved_at_anchor_time",
+          "rule": "post_cutoff_no_valid_companion",
+          "evidence": "refuted",
+          "decision": "REJECT"
+        },
+        "fieldSources": {
+          "resolved": [
+            "L139",
+            "L161",
+            "L184",
+            "L190",
+            "L192",
+            "L197",
+            "L200",
+            "L211",
+            "L219",
+            "L221",
+            "L291",
+            "L336"
+          ],
+          "resolution_reason": [
+            "L184",
+            "L192",
+            "L202",
+            "L336"
+          ],
+          "rule": [
+            "L120",
+            "L128",
+            "L143",
+            "L145",
+            "L147",
+            "L149",
+            "L155",
+            "L337",
+            "L340"
+          ],
+          "evidence": [
+            "L120",
+            "L128",
+            "L143",
+            "L145",
+            "L147",
+            "L149",
+            "L155",
+            "L337",
+            "L340",
+            "L342",
+            "L344",
+            "L391"
+          ],
+          "decision": [
+            "L120",
+            "L128",
+            "L143",
+            "L145",
+            "L147",
+            "L149",
+            "L155",
+            "L337",
+            "L340",
+            "L344",
+            "L391"
+          ]
+        },
+        "trace": {
+          "t": 3200,
+          "B": 1000,
+          "state": "in_force",
+          "C_eff": 1800,
+          "comparison": "t >= C",
+          "companionTest": "different key"
+        }
+      }
+    },
+    "12": {
+      "expected": {
+        "resolved": "buyer-succession",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "post_cutoff_no_valid_companion",
+        "evidence": "refuted",
+        "decision": "REJECT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336",
+          "L310",
+          "L317"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L317"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L317",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L317",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 3200,
+        "B": 3000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "different key"
+      },
+      "successionContext": {
+        "transferPosition": {
+          "chainId": 1,
+          "blockNumber": 3000,
+          "transactionIndex": 0,
+          "logIndex": 0
+        },
+        "transferTime": 3000,
+        "buyerAnchorTime": 3000,
+        "tipLinkMatches": true,
+        "recipientMatches": true,
+        "bindingPositionsSupplied": false,
+        "admissionProven": false,
+        "sources": [
+          "L66",
+          "L219",
+          "L245",
+          "L270",
+          "L301",
+          "L310",
+          "L312-L317"
+        ]
+      },
+      "ifSuccessionRefusedAndSellerTipOtherwiseEstablished": {
+        "condition": "A separate refusal leaves the prior tip intact. This is not a fallback from an admitted successor.",
+        "sources": [
+          "L241",
+          "L270",
+          "L281",
+          "L310-L315",
+          "L192"
+        ],
+        "expected": {
+          "resolved": "seller-genesis",
+          "resolution_reason": "resolved_at_anchor_time",
+          "rule": "valid_pq_companion",
+          "evidence": "verified",
+          "decision": "ADMIT"
+        },
+        "fieldSources": {
+          "resolved": [
+            "L139",
+            "L161",
+            "L184",
+            "L190",
+            "L192",
+            "L197",
+            "L200",
+            "L211",
+            "L219",
+            "L221",
+            "L291",
+            "L336"
+          ],
+          "resolution_reason": [
+            "L184",
+            "L192",
+            "L202",
+            "L336"
+          ],
+          "rule": [
+            "L120",
+            "L128",
+            "L143",
+            "L145",
+            "L147",
+            "L149",
+            "L155",
+            "L337",
+            "L340"
+          ],
+          "evidence": [
+            "L120",
+            "L128",
+            "L143",
+            "L145",
+            "L147",
+            "L149",
+            "L155",
+            "L337",
+            "L340",
+            "L342",
+            "L344",
+            "L391"
+          ],
+          "decision": [
+            "L120",
+            "L128",
+            "L143",
+            "L145",
+            "L147",
+            "L149",
+            "L155",
+            "L337",
+            "L340",
+            "L344",
+            "L391"
+          ]
+        },
+        "trace": {
+          "t": 3200,
+          "B": 1000,
+          "state": "in_force",
+          "C_eff": 1800,
+          "comparison": "t >= C",
+          "companionTest": "valid under governing key"
+        }
+      }
+    }
+  },
+  "visibleCases": {
+    "1": {
+      "expected": {
+        "resolved": "seller-genesis",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "anchored_before_cutoff",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L143",
+          "L145",
+          "L155",
+          "L337",
+          "L339"
+        ],
+        "evidence": [
+          "L143",
+          "L145",
+          "L155",
+          "L337",
+          "L339",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L143",
+          "L145",
+          "L155",
+          "L337",
+          "L339",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 1500,
+        "B": 1000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t < C",
+        "companionTest": "classical verification stipulated"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    },
+    "2": {
+      "expected": {
+        "resolved": "seller-genesis",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "valid_pq_companion",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 2000,
+        "B": 1000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "valid under governing key"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    },
+    "3": {
+      "expected": {
+        "resolved": "seller-genesis",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "valid_pq_companion",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 2500,
+        "B": 1000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "valid under governing key"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    },
+    "4": {
+      "expected": {
+        "resolved": "seller-genesis",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "valid_pq_companion",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 3200,
+        "B": 1000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "valid under governing key"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    },
+    "5": {
+      "expected": {
+        "resolved": "seller-rebind",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "valid_pq_companion",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 3500,
+        "B": 3500,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "valid under governing key"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    },
+    "6": {
+      "expected": {
+        "resolved": "seller-rebind",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "valid_pq_companion",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 4000,
+        "B": 3500,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "valid under governing key"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    },
+    "7": {
+      "expected": {
+        "resolved": "seller-genesis",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "valid_pq_companion",
+        "evidence": "verified",
+        "decision": "ADMIT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 2500,
+        "B": 1000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "valid under governing key"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    },
+    "10": {
+      "expected": {
+        "resolved": "seller-genesis",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "post_cutoff_no_valid_companion",
+        "evidence": "refuted",
+        "decision": "REJECT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 2500,
+        "B": 1000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "invalid under governing key"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    },
+    "11": {
+      "expected": {
+        "resolved": "seller-genesis",
+        "resolution_reason": "resolved_at_anchor_time",
+        "rule": "post_cutoff_no_valid_companion",
+        "evidence": "refuted",
+        "decision": "REJECT"
+      },
+      "fieldSources": {
+        "resolved": [
+          "L139",
+          "L161",
+          "L184",
+          "L190",
+          "L192",
+          "L197",
+          "L200",
+          "L211",
+          "L219",
+          "L221",
+          "L291",
+          "L336"
+        ],
+        "resolution_reason": [
+          "L184",
+          "L192",
+          "L202",
+          "L336"
+        ],
+        "rule": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340"
+        ],
+        "evidence": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L342",
+          "L344",
+          "L391"
+        ],
+        "decision": [
+          "L120",
+          "L128",
+          "L143",
+          "L145",
+          "L147",
+          "L149",
+          "L155",
+          "L337",
+          "L340",
+          "L344",
+          "L391"
+        ]
+      },
+      "trace": {
+        "t": 2500,
+        "B": 1000,
+        "state": "in_force",
+        "C_eff": 1800,
+        "comparison": "t >= C",
+        "companionTest": "absent"
+      },
+      "continuity": {
+        "sameCaseObject": true,
+        "matchesEarlierExpected": true,
+        "matchesMergedExpected": true
+      }
+    }
+  },
+  "boundaries": [
+    {
+      "cases": [
+        8
+      ],
+      "sources": [
+        "L219",
+        "L221",
+        "L291",
+        "L433"
+      ],
+      "reading": "Sale alone does not end the binding. Authority over the transferred identity is a separate question."
+    },
+    {
+      "cases": [
+        9,
+        12
+      ],
+      "sources": [
+        "L39",
+        "L57",
+        "L65-L66",
+        "L239",
+        "L245",
+        "L301",
+        "L307",
+        "L310-L317"
+      ],
+      "reading": "Equal timestamps permit distinct positions. The transfer tuple is not the successor anchor position. Its indices (0,0) precede any distinct log in that block. A complete admission cannot be derived from these abbreviated records."
+    },
+    {
+      "cases": [
+        5,
+        6
+      ],
+      "sources": [
+        "L133",
+        "L186",
+        "L270-L271",
+        "L319-L323"
+      ],
+      "reading": "The seller rebind is an admitted second entry by premise. The input alone does not establish a rotation, its signatures or ownership evidence."
+    },
+    {
+      "cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sources": [
+        "L204",
+        "L211",
+        "L215",
+        "L342",
+        "L344",
+        "L348",
+        "L426"
+      ],
+      "reading": "If registry history is required but its completeness cannot be established, the artifact is unverifiable (terminal_history_unverifiable), with refusal. This is distinct from a refuted companion."
+    }
+  ],
+  "ownershipChanges": [
+    {
+      "old": "L200.1",
+      "merged": "L219.1",
+      "change": "unchanged",
+      "subject": "chain criterion"
+    },
+    {
+      "old": "L200.2",
+      "merged": "L219.2",
+      "change": "unchanged",
+      "subject": "transfer classification"
+    },
+    {
+      "old": "L200.3",
+      "merged": "L219.3",
+      "change": "unchanged",
+      "subject": "mandatory non-treatment"
+    },
+    {
+      "old": "L200.4",
+      "merged": "L219.4",
+      "change": "unchanged",
+      "subject": "historical evidence"
+    },
+    {
+      "old": null,
+      "merged": "L219.5",
+      "change": "added",
+      "subject": "succession requirement"
+    },
+    {
+      "old": "L202.1",
+      "merged": "L221.1",
+      "change": "revised",
+      "subject": "scope and rotation"
+    },
+    {
+      "old": "L202.2",
+      "merged": "L221.2",
+      "change": "revised",
+      "subject": "external authority example"
+    },
+    {
+      "old": "L202.3",
+      "merged": "L221.3",
+      "change": "unchanged",
+      "subject": "approval only"
+    },
+    {
+      "old": "L204.1",
+      "merged": "L223.1",
+      "change": "unchanged",
+      "subject": "Ethereum anchor"
+    },
+    {
+      "old": "L204.2",
+      "merged": "L223.2",
+      "change": "unchanged",
+      "subject": "contract address scope"
+    }
+  ]
+}

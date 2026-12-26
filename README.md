@@ -39,6 +39,7 @@ run says so.
 | 2026-12-21 | [as of T for one sebbi.pro entry, corrected](runs/2026-12-21-as-of-t-sebbi-entry-0e84311f-corrected/) | same entry; sebbi.pro anchored receipt 659fcec4...a57f (stafordtituss/amep @ 0902312), receipt as served 21 December 59df26cd...e165 | 42 of 42 checks pass, headers from own node: statement hashes to the entry_id, both receipts reach the same leaf, the registration block recomputes and reaches block 979731; corrects the run above |
 | 2026-12-22 | [depth of block 979731, own node](runs/2026-12-22-block-979731-depth/) | Bitcoin block 979731, the anchor block of the as-of-T run of 21 December | 1486 confirmations at tip 981216 (19:54 UTC) and 1488 at tip 981218 (20:02 UTC), read from own node; header bytes equal to the 21 December run |
 | 2026-12-23 | [tree size and Merkle proofs, two checks](runs/2026-12-23-ccf-profile-lc-tree-size/) | IETF Last Call on draft-ietf-scitt-receipts-ccf-profile-08: the sentence proposed for Section 3 and the two data points given in the thread | both numbers recomputed: 714 of 2080 pairs share their flags with another index; one consistency proof verifies for 16384 newer sizes (81921 to 98304) and one older size |
+| 2026-12-26 | [ERC-8373 custody after a transfer, merged delta](runs/2026-12-26-erc-8373-custody-merged-delta-ceb9c40/) | ethereum/ERCs#2338 at ceb9c40e, delta from d49809fe | Independent normative derivation. 3/3 withheld cases (15/15 fields) and 9/9 visible cases (45/45 fields). Assumes admitted binding chains. |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 

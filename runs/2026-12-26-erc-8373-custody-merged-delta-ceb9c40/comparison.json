@@ -1,0 +1,433 @@
+{
+  "title": "ERC-8373 custody delta | comparison after release",
+  "merged": "ceb9c40e2f788b61ae8e4bf2f508f4d7d5844fff",
+  "previous": "d49809feab495cefec2a4f4d8b2e10f4ec459290",
+  "numbering": "One-based case numbers. JSON pointers use zero-based array indices.",
+  "freeze": {
+    "derivationSha256": "9370e284ce7c8a4564324818749fe3ddf3bf27ab87a9f9301506b3cdeec95a5f",
+    "deriveSha256": "ac40aa2610b58a943f47fb49cd429ce9de6b88cc473b17bcbc8c1bcd9fab9421",
+    "replayByteIdentical": true
+  },
+  "inputs": {
+    "inputSha256": "53bd054ba0e0723c5ed270c0eb9541caa246c2ca9e86d7ff63f0c70edf394e32",
+    "releaseSha256": "44ffb8437db90d32a5ee0b7c0302cb5703dfee664e777561ad260f2bef57f959",
+    "manifestsVerified": true,
+    "originalBytes": 25693,
+    "originalSha256": "9260f2b7482156cbdbeacc9d3f0446bf3ff7441581c92a46b60a6082ce51462f",
+    "originalGitBlob": "1aece33d5fee55654bee1a8c063f13af197a5f3b",
+    "extractSha256": "6757da81b33ffa562a8326df1626861b63bd7881f617f1f159b28674e04ce469",
+    "extractMatchesOriginal": true,
+    "redactedSha256": "aed8bc43e63cb33b0dd00733d94562913f109b80614bbb6fddaacc7d9c685806",
+    "redactionByteIdentical": true,
+    "redactionPaths": [
+      "/cases/7/expected",
+      "/cases/7/erc8547_anchor_time_authority",
+      "/cases/7/note",
+      "/cases/8/expected",
+      "/cases/8/erc8547_anchor_time_authority",
+      "/cases/8/note",
+      "/cases/8/bindings/1/note",
+      "/cases/11/name",
+      "/cases/11/expected",
+      "/cases/11/erc8547_anchor_time_authority",
+      "/cases/11/note",
+      "/cases/11/bindings/1/note"
+    ],
+    "changedCasesSincePrevious": [
+      8,
+      9,
+      12
+    ]
+  },
+  "artifactObservations": {
+    "keysAcrossCases": [
+      "anchor_time",
+      "anchored",
+      "pq_companion"
+    ],
+    "cases8And12Identical": true
+  },
+  "scope": "Five primary fields only. Conditional histories and external authority are unscored.",
+  "withheld": {
+    "casesMatched": 3,
+    "casesTotal": 3,
+    "fieldsMatched": 15,
+    "fieldsTotal": 15,
+    "cases": {
+      "8": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-genesis",
+            "expected": "seller-genesis",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "valid_pq_companion",
+            "expected": "valid_pq_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "9": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "buyer-succession",
+            "expected": "buyer-succession",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "valid_pq_companion",
+            "expected": "valid_pq_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "12": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "buyer-succession",
+            "expected": "buyer-succession",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "post_cutoff_no_valid_companion",
+            "expected": "post_cutoff_no_valid_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "refuted",
+            "expected": "refuted",
+            "match": true
+          },
+          "decision": {
+            "predicted": "REJECT",
+            "expected": "REJECT",
+            "match": true
+          }
+        }
+      }
+    }
+  },
+  "visible": {
+    "casesMatched": 9,
+    "casesTotal": 9,
+    "fieldsMatched": 45,
+    "fieldsTotal": 45,
+    "cases": {
+      "1": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-genesis",
+            "expected": "seller-genesis",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "anchored_before_cutoff",
+            "expected": "anchored_before_cutoff",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "2": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-genesis",
+            "expected": "seller-genesis",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "valid_pq_companion",
+            "expected": "valid_pq_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "3": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-genesis",
+            "expected": "seller-genesis",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "valid_pq_companion",
+            "expected": "valid_pq_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "4": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-genesis",
+            "expected": "seller-genesis",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "valid_pq_companion",
+            "expected": "valid_pq_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "5": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-rebind",
+            "expected": "seller-rebind",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "valid_pq_companion",
+            "expected": "valid_pq_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "6": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-rebind",
+            "expected": "seller-rebind",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "valid_pq_companion",
+            "expected": "valid_pq_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "7": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-genesis",
+            "expected": "seller-genesis",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "valid_pq_companion",
+            "expected": "valid_pq_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "verified",
+            "expected": "verified",
+            "match": true
+          },
+          "decision": {
+            "predicted": "ADMIT",
+            "expected": "ADMIT",
+            "match": true
+          }
+        }
+      },
+      "10": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-genesis",
+            "expected": "seller-genesis",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "post_cutoff_no_valid_companion",
+            "expected": "post_cutoff_no_valid_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "refuted",
+            "expected": "refuted",
+            "match": true
+          },
+          "decision": {
+            "predicted": "REJECT",
+            "expected": "REJECT",
+            "match": true
+          }
+        }
+      },
+      "11": {
+        "match": true,
+        "fields": {
+          "resolved": {
+            "predicted": "seller-genesis",
+            "expected": "seller-genesis",
+            "match": true
+          },
+          "resolution_reason": {
+            "predicted": "resolved_at_anchor_time",
+            "expected": "resolved_at_anchor_time",
+            "match": true
+          },
+          "rule": {
+            "predicted": "post_cutoff_no_valid_companion",
+            "expected": "post_cutoff_no_valid_companion",
+            "match": true
+          },
+          "evidence": {
+            "predicted": "refuted",
+            "expected": "refuted",
+            "match": true
+          },
+          "decision": {
+            "predicted": "REJECT",
+            "expected": "REJECT",
+            "match": true
+          }
+        }
+      }
+    }
+  },
+  "total": {
+    "casesMatched": 12,
+    "casesTotal": 12,
+    "fieldsMatched": 60,
+    "fieldsTotal": 60
+  }
+}
