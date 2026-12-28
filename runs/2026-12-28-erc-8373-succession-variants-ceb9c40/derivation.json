@@ -1,0 +1,23 @@
+[
+  {
+    "case": "a",
+    "decision": "admit",
+    "evidence": "verified",
+    "step": "8",
+    "reason": ""
+  },
+  {
+    "case": "b",
+    "decision": "refuse",
+    "evidence": "refuted",
+    "step": "8(b)(iii)",
+    "reason": ""
+  },
+  {
+    "case": "c",
+    "decision": "refuse",
+    "evidence": "unverifiable",
+    "step": "8(b)(iv)",
+    "reason": "transfer_history_unverifiable"
+  }
+]

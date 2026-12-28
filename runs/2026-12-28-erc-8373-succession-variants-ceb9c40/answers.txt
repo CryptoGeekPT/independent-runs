@@ -1,0 +1,3 @@
+a,admit,verified
+b,refuse,refuted
+c,refuse,unverifiable

@@ -42,6 +42,7 @@ run says so.
 | 2026-12-26 | [ERC-8373 custody after a transfer, merged delta](runs/2026-12-26-erc-8373-custody-merged-delta-ceb9c40/) | ethereum/ERCs#2338 at ceb9c40e, delta from d49809fe | Independent normative derivation. 3/3 withheld cases (15/15 fields) and 9/9 visible cases (45/45 fields). Assumes admitted binding chains. |
 | 2026-12-26 | [signed chain heads on a consistency proof](runs/2026-12-26-sebbi-signed-chain-head/) | sebbi.pro: the signed heads added on 24 December to the consistency proof from 76188 to 91229 | all 51 checks pass: three heads verify (COSE_Sign1, EdDSA); the proof alone still accepts 16384 newer sizes, the signed size leaves one; heads are signed when asked for |
 | 2026-12-28 | [ERC-8404 pointer fields](runs/2026-12-28-erc-8404-pointer-fields-1efb7b4/) | pipavlo82/recomputable-verification-receipts#22 at 1efb7b4, procedure ethereum/ERCs@1325d22d | Independent normative derivation, partially blind. 64/64 fields agree across eight cases and two adapters. 8/8 report pairs are byte-identical. An additional control at 6c0f91d reproduces one alternative reading in Python. |
+| 2026-12-28 | [ERC-8373 successor admission, three variants](runs/2026-12-28-erc-8373-succession-variants-ceb9c40/) | ethereum/ERCs#2338 at ceb9c40e, three variants of `succession_cases[0]` | Independent normative derivation of decision and evidence. A admitted with verified evidence, B refused with refuted evidence, C refused with unverifiable evidence. Comparison pending on the PR |
 
 Each run folder has a `SHA256SUMS` file for its contents.
 
