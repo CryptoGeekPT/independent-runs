@@ -1,0 +1,82 @@
+[
+  {
+    "field": "canonicalResultContract.reasonCodeProjection",
+    "scalar": "U+2028",
+    "run": "A",
+    "manifestDigest": "bcd0566918af9e4db61eaf0cc54a01deb29502614f1501b51c2c7f9020ce1342",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "evaluations": "0"
+  },
+  {
+    "field": "canonicalResultContract.reasonCodeProjection",
+    "scalar": "U+2028",
+    "run": "B",
+    "manifestDigest": "bcd0566918af9e4db61eaf0cc54a01deb29502614f1501b51c2c7f9020ce1342",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "evaluations": "0"
+  },
+  {
+    "field": "canonicalResultContract.reasonCodeProjection",
+    "scalar": "U+0085",
+    "run": "A",
+    "manifestDigest": "10dc590ecc52dac753451e8aafa1bbc78b49d98daeea3c910625006bb7e304f6",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "evaluations": "0"
+  },
+  {
+    "field": "canonicalResultContract.reasonCodeProjection",
+    "scalar": "U+0085",
+    "run": "B",
+    "manifestDigest": "10dc590ecc52dac753451e8aafa1bbc78b49d98daeea3c910625006bb7e304f6",
+    "step": "4",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PROFILE_UNSUPPORTED",
+    "evaluations": "0"
+  },
+  {
+    "field": "evidenceSetContract.schemaPointer",
+    "scalar": "U+2028",
+    "run": "A",
+    "manifestDigest": "50d8c3209fb3fdd0b5928c55d269cf48480271e7539eacb4cbbd0ad4a7eaf1bb",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "evaluations": "0"
+  },
+  {
+    "field": "evidenceSetContract.schemaPointer",
+    "scalar": "U+2028",
+    "run": "B",
+    "manifestDigest": "50d8c3209fb3fdd0b5928c55d269cf48480271e7539eacb4cbbd0ad4a7eaf1bb",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "evaluations": "0"
+  },
+  {
+    "field": "evidenceSetContract.schemaPointer",
+    "scalar": "U+0085",
+    "run": "A",
+    "manifestDigest": "aad9d931f4c535e93a094f9dfb54cd6426d3e857fa008500c630737181a18763",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "evaluations": "0"
+  },
+  {
+    "field": "evidenceSetContract.schemaPointer",
+    "scalar": "U+0085",
+    "run": "B",
+    "manifestDigest": "aad9d931f4c535e93a094f9dfb54cd6426d3e857fa008500c630737181a18763",
+    "step": "4",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PROFILE_UNSUPPORTED",
+    "evaluations": "0"
+  }
+]

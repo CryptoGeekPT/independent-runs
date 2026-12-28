@@ -1,0 +1,588 @@
+{
+  "commit": "1efb7b40c8283ca3810de03438df1db100c8700e",
+  "derivationSha256": "b1f256976a122dceaa394f6ea1d9394b3c76c413bc6e5e0928161e4cb690d34d",
+  "observedSha256": "7faff5dbcfd195a0aed880d26d2d6bbbe84aae9eb8c99bdd2685eb6ec1300c01",
+  "baseExitCode": 0,
+  "baseCompleted": true,
+  "summary": {
+    "fieldMatches": 64,
+    "fieldsCompared": 64,
+    "adapterMatches": 16,
+    "adapterComparisons": 16,
+    "identicalStdoutPairs": 8,
+    "stdoutPairs": 8,
+    "caseMatches": 8,
+    "casesCompared": 8,
+    "allMatch": true
+  },
+  "cases": [
+    {
+      "case": "c01",
+      "field": "canonicalResultContract.reasonCodeProjection",
+      "scalar": "U+2028",
+      "run": "A",
+      "manifestDigest": "bcd0566918af9e4db61eaf0cc54a01deb29502614f1501b51c2c7f9020ce1342",
+      "adapters": {
+        "python": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "1",
+              "observed": "1",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_SCHEMA_INVALID",
+              "observed": "PROFILE_SCHEMA_INVALID",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        },
+        "bun": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "1",
+              "observed": "1",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_SCHEMA_INVALID",
+              "observed": "PROFILE_SCHEMA_INVALID",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        }
+      },
+      "stdoutBytesIdentical": true,
+      "matches": true
+    },
+    {
+      "case": "c02",
+      "field": "canonicalResultContract.reasonCodeProjection",
+      "scalar": "U+2028",
+      "run": "B",
+      "manifestDigest": "bcd0566918af9e4db61eaf0cc54a01deb29502614f1501b51c2c7f9020ce1342",
+      "adapters": {
+        "python": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "1",
+              "observed": "1",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_SCHEMA_INVALID",
+              "observed": "PROFILE_SCHEMA_INVALID",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        },
+        "bun": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "1",
+              "observed": "1",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_SCHEMA_INVALID",
+              "observed": "PROFILE_SCHEMA_INVALID",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        }
+      },
+      "stdoutBytesIdentical": true,
+      "matches": true
+    },
+    {
+      "case": "c03",
+      "field": "canonicalResultContract.reasonCodeProjection",
+      "scalar": "U+0085",
+      "run": "A",
+      "manifestDigest": "10dc590ecc52dac753451e8aafa1bbc78b49d98daeea3c910625006bb7e304f6",
+      "adapters": {
+        "python": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "2",
+              "observed": "2",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "SELECTED_PROFILE_DIGEST_MISMATCH",
+              "observed": "SELECTED_PROFILE_DIGEST_MISMATCH",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        },
+        "bun": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "2",
+              "observed": "2",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "SELECTED_PROFILE_DIGEST_MISMATCH",
+              "observed": "SELECTED_PROFILE_DIGEST_MISMATCH",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        }
+      },
+      "stdoutBytesIdentical": true,
+      "matches": true
+    },
+    {
+      "case": "c04",
+      "field": "canonicalResultContract.reasonCodeProjection",
+      "scalar": "U+0085",
+      "run": "B",
+      "manifestDigest": "10dc590ecc52dac753451e8aafa1bbc78b49d98daeea3c910625006bb7e304f6",
+      "adapters": {
+        "python": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "recomputationStatus",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "4",
+              "observed": "4",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "CANNOT_RECOMPUTE",
+              "observed": "CANNOT_RECOMPUTE",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_UNSUPPORTED",
+              "observed": "PROFILE_UNSUPPORTED",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        },
+        "bun": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "recomputationStatus",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "4",
+              "observed": "4",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "CANNOT_RECOMPUTE",
+              "observed": "CANNOT_RECOMPUTE",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_UNSUPPORTED",
+              "observed": "PROFILE_UNSUPPORTED",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        }
+      },
+      "stdoutBytesIdentical": true,
+      "matches": true
+    },
+    {
+      "case": "c05",
+      "field": "evidenceSetContract.schemaPointer",
+      "scalar": "U+2028",
+      "run": "A",
+      "manifestDigest": "50d8c3209fb3fdd0b5928c55d269cf48480271e7539eacb4cbbd0ad4a7eaf1bb",
+      "adapters": {
+        "python": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "1",
+              "observed": "1",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_SCHEMA_INVALID",
+              "observed": "PROFILE_SCHEMA_INVALID",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        },
+        "bun": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "1",
+              "observed": "1",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_SCHEMA_INVALID",
+              "observed": "PROFILE_SCHEMA_INVALID",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        }
+      },
+      "stdoutBytesIdentical": true,
+      "matches": true
+    },
+    {
+      "case": "c06",
+      "field": "evidenceSetContract.schemaPointer",
+      "scalar": "U+2028",
+      "run": "B",
+      "manifestDigest": "50d8c3209fb3fdd0b5928c55d269cf48480271e7539eacb4cbbd0ad4a7eaf1bb",
+      "adapters": {
+        "python": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "1",
+              "observed": "1",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_SCHEMA_INVALID",
+              "observed": "PROFILE_SCHEMA_INVALID",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        },
+        "bun": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "1",
+              "observed": "1",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_SCHEMA_INVALID",
+              "observed": "PROFILE_SCHEMA_INVALID",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        }
+      },
+      "stdoutBytesIdentical": true,
+      "matches": true
+    },
+    {
+      "case": "c07",
+      "field": "evidenceSetContract.schemaPointer",
+      "scalar": "U+0085",
+      "run": "A",
+      "manifestDigest": "aad9d931f4c535e93a094f9dfb54cd6426d3e857fa008500c630737181a18763",
+      "adapters": {
+        "python": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "2",
+              "observed": "2",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "SELECTED_PROFILE_DIGEST_MISMATCH",
+              "observed": "SELECTED_PROFILE_DIGEST_MISMATCH",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        },
+        "bun": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "admissionDisposition",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "2",
+              "observed": "2",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "GATE_REJECTED",
+              "observed": "GATE_REJECTED",
+              "matches": true
+            },
+            "reason": {
+              "expected": "SELECTED_PROFILE_DIGEST_MISMATCH",
+              "observed": "SELECTED_PROFILE_DIGEST_MISMATCH",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        }
+      },
+      "stdoutBytesIdentical": true,
+      "matches": true
+    },
+    {
+      "case": "c08",
+      "field": "evidenceSetContract.schemaPointer",
+      "scalar": "U+0085",
+      "run": "B",
+      "manifestDigest": "aad9d931f4c535e93a094f9dfb54cd6426d3e857fa008500c630737181a18763",
+      "adapters": {
+        "python": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "recomputationStatus",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "4",
+              "observed": "4",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "CANNOT_RECOMPUTE",
+              "observed": "CANNOT_RECOMPUTE",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_UNSUPPORTED",
+              "observed": "PROFILE_UNSUPPORTED",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        },
+        "bun": {
+          "exitCode": 0,
+          "observationAvailable": true,
+          "dispositionField": "recomputationStatus",
+          "issues": [],
+          "expectedEvaluations": "0",
+          "fields": {
+            "step": {
+              "expected": "4",
+              "observed": "4",
+              "matches": true
+            },
+            "disposition": {
+              "expected": "CANNOT_RECOMPUTE",
+              "observed": "CANNOT_RECOMPUTE",
+              "matches": true
+            },
+            "reason": {
+              "expected": "PROFILE_UNSUPPORTED",
+              "observed": "PROFILE_UNSUPPORTED",
+              "matches": true
+            },
+            "evaluationPerformed": {
+              "expected": false,
+              "observed": false,
+              "matches": true
+            }
+          },
+          "matches": true
+        }
+      },
+      "stdoutBytesIdentical": true,
+      "matches": true
+    }
+  ]
+}
