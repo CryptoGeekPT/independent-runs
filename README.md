@@ -56,6 +56,7 @@ the maintainer.
 | 2026-12-07 | Signed carrier-placement pair for Section 6 of draft-mih-scitt-common-layer-00 (two COSE_Sign1 statements for two cases of a list fixture) | [titan-capital-forensics/scitt-common-layer-interop#3](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/3), merged as eaadc40 | maintainer's Python and Rust verifiers at 4d938cc |
 | 2026-12-07 | Signed carrier-placement vectors for the remaining six cases of the same fixture (six COSE_Sign1 statements, one of them a COSE Hash Envelope) | [titan-capital-forensics/scitt-common-layer-interop#4](https://github.com/titan-capital-forensics/scitt-common-layer-interop/pull/4), merged as 8c57902 | maintainer's Python and Rust verifiers at 2f48127 |
 | 2026-12-21 | Implementation status of sebbi.pro in draft-ietf-scitt-receipts-mmr-profile: its receipts now use the leaf values of the current text (from the corrected as-of-T run of 21 December) | [ietf-wg-scitt/draft-ietf-scitt-receipts-mmr-profile#91](https://github.com/ietf-wg-scitt/draft-ietf-scitt-receipts-mmr-profile/pull/91), open | not yet reviewed |
+| 2026-12-28 | Note on "held at T" for the point-in-time design team, co-authored with Justin Dobson, Laurent Lemonnier and Staford Titus Selvaraj. It uses the runs of 21, 22, 23 and 26 December (fourth reading, depth of block 979731, open newer size, signed heads) | [ietf-wg-scitt/examples#14](https://github.com/ietf-wg-scitt/examples/pull/14), open | not yet reviewed |
 
 License: MIT, see `LICENSE`.
 
