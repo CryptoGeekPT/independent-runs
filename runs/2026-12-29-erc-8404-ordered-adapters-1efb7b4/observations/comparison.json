@@ -1,0 +1,2447 @@
+{
+  "commit": "1efb7b40c8283ca3810de03438df1db100c8700e",
+  "predictionsSha256": "a32d5c72283fb8ae856766f7c1a0d823f2f13295dcbf670c08299fdae7cf8f04",
+  "reportContractSha256": "4ab71003386571e9cdc5b1cdf2e9010f7fc63b5f6df68c4e6478643e3a5be05d",
+  "cases": [
+    {
+      "id": "S01",
+      "preferred": {
+        "step": "10",
+        "disposition": "REPRODUCED",
+        "reason": "IDENTICAL",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "10",
+          "disposition": "REPRODUCED",
+          "reason": "IDENTICAL",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "10",
+          "disposition": "REPRODUCED",
+          "reason": "IDENTICAL",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S02",
+      "preferred": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "RECEIPT_SHAPE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "RECEIPT_SHAPE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "RECEIPT_SHAPE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S03",
+      "preferred": {
+        "step": "1",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "MANIFEST_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "MANIFEST_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "MANIFEST_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S04",
+      "preferred": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_SCHEMA_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "PROFILE_SCHEMA_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "PROFILE_SCHEMA_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S05",
+      "preferred": {
+        "step": "2",
+        "disposition": "GATE_REJECTED",
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S06",
+      "preferred": {
+        "step": "2",
+        "disposition": "GATE_REJECTED",
+        "reason": "BOOTSTRAP_PIN_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "BOOTSTRAP_PIN_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "BOOTSTRAP_PIN_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S07",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S08",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S09",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S10",
+      "preferred": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "UNKNOWN_REASON",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_CONSTRAINT",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "4c",
+          "disposition": "GATE_REJECTED",
+          "reason": "UNKNOWN_REASON",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4c",
+          "disposition": "GATE_REJECTED",
+          "reason": "UNKNOWN_REASON",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S11",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_INGRESS_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_INGRESS_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_INGRESS_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S12",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S13",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S14",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_PROJECTION_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S15",
+      "preferred": {
+        "step": "5",
+        "disposition": "GATE_REJECTED",
+        "reason": "CLOSURE_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S16",
+      "preferred": {
+        "step": "10",
+        "disposition": "REPRODUCED",
+        "reason": "IDENTICAL",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "10",
+          "disposition": "REPRODUCED",
+          "reason": "IDENTICAL",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "10",
+          "disposition": "REPRODUCED",
+          "reason": "IDENTICAL",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S17",
+      "preferred": {
+        "step": "9",
+        "disposition": "DIVERGED",
+        "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "9",
+          "disposition": "DIVERGED",
+          "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "9",
+          "disposition": "DIVERGED",
+          "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S18",
+      "preferred": {
+        "step": "9",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_PROJECTION_MISMATCH",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "9",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "9",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S19",
+      "preferred": {
+        "step": "10",
+        "disposition": "DIVERGED",
+        "reason": "IDENTITY_DIVERGED",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "10",
+          "disposition": "DIVERGED",
+          "reason": "IDENTITY_DIVERGED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "10",
+          "disposition": "DIVERGED",
+          "reason": "IDENTITY_DIVERGED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S20",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_INGRESS_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_INGRESS_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_INGRESS_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S21",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S22",
+      "preferred": {
+        "step": "5",
+        "disposition": "GATE_REJECTED",
+        "reason": "CLOSURE_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S23",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "S24",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M01",
+      "preferred": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "RECEIPT_SHAPE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "RECEIPT_SHAPE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "RECEIPT_SHAPE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M02",
+      "preferred": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "RECEIPT_SHAPE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "RECEIPT_SHAPE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "RECEIPT_SHAPE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M03",
+      "preferred": {
+        "step": "1",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "MANIFEST_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "MANIFEST_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "MANIFEST_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M04",
+      "preferred": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_SCHEMA_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "PROFILE_SCHEMA_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "PROFILE_SCHEMA_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M05",
+      "preferred": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "RECEIPT_SHAPE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "RECEIPT_SHAPE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "RECEIPT_SHAPE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M06",
+      "preferred": {
+        "step": "2",
+        "disposition": "GATE_REJECTED",
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M07",
+      "preferred": {
+        "step": "2",
+        "disposition": "GATE_REJECTED",
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M08",
+      "preferred": {
+        "step": "2",
+        "disposition": "GATE_REJECTED",
+        "reason": "BOOTSTRAP_PIN_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "BOOTSTRAP_PIN_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "BOOTSTRAP_PIN_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M09",
+      "preferred": {
+        "step": "2",
+        "disposition": "GATE_REJECTED",
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M10",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M11",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M12",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M13",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M14",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "DEPENDENCY_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M15",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M16",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M17",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_INGRESS_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_INGRESS_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_INGRESS_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M18",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M19",
+      "preferred": {
+        "step": "5",
+        "disposition": "GATE_REJECTED",
+        "reason": "CLOSURE_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M20",
+      "preferred": {
+        "step": "4",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "PROFILE_UNSUPPORTED",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_SCHEMA_INVALID",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "4",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PROFILE_UNSUPPORTED",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PROFILE_UNSUPPORTED",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M21",
+      "preferred": {
+        "step": "3",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_SCHEMA_INVALID",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "3",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M22",
+      "preferred": {
+        "step": "4",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "PROFILE_UNSUPPORTED",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_SCHEMA_INVALID",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "4",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PROFILE_UNSUPPORTED",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PROFILE_UNSUPPORTED",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M23",
+      "preferred": {
+        "step": "4",
+        "disposition": "CANNOT_RECOMPUTE",
+        "reason": "PROFILE_UNSUPPORTED",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_SCHEMA_INVALID",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "4",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PROFILE_UNSUPPORTED",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4",
+          "disposition": "CANNOT_RECOMPUTE",
+          "reason": "PROFILE_UNSUPPORTED",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M24",
+      "preferred": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "UNKNOWN_REASON",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_CONSTRAINT",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "4c",
+          "disposition": "GATE_REJECTED",
+          "reason": "UNKNOWN_REASON",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4c",
+          "disposition": "GATE_REJECTED",
+          "reason": "UNKNOWN_REASON",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M25",
+      "preferred": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "UNKNOWN_REASON",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_CONSTRAINT",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "4c",
+          "disposition": "GATE_REJECTED",
+          "reason": "UNKNOWN_REASON",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4c",
+          "disposition": "GATE_REJECTED",
+          "reason": "UNKNOWN_REASON",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M26",
+      "preferred": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "UNKNOWN_REASON",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_CONSTRAINT",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "4c",
+          "disposition": "GATE_REJECTED",
+          "reason": "UNKNOWN_REASON",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4c",
+          "disposition": "GATE_REJECTED",
+          "reason": "UNKNOWN_REASON",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M27",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_INGRESS_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_INGRESS_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_INGRESS_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M28",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M29",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M30",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_PROJECTION_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M31",
+      "preferred": {
+        "step": "5",
+        "disposition": "GATE_REJECTED",
+        "reason": "CLOSURE_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M32",
+      "preferred": {
+        "step": "5",
+        "disposition": "GATE_REJECTED",
+        "reason": "CLOSURE_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M33",
+      "preferred": {
+        "step": "5",
+        "disposition": "GATE_REJECTED",
+        "reason": "CLOSURE_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "5",
+          "disposition": "GATE_REJECTED",
+          "reason": "CLOSURE_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M34",
+      "preferred": {
+        "step": "9",
+        "disposition": "DIVERGED",
+        "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "9",
+          "disposition": "DIVERGED",
+          "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "9",
+          "disposition": "DIVERGED",
+          "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M35",
+      "preferred": {
+        "step": "9",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_PROJECTION_MISMATCH",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "9",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "9",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M36",
+      "preferred": {
+        "step": "10",
+        "disposition": "DIVERGED",
+        "reason": "IDENTITY_DIVERGED",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "10",
+          "disposition": "DIVERGED",
+          "reason": "IDENTITY_DIVERGED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "10",
+          "disposition": "DIVERGED",
+          "reason": "IDENTITY_DIVERGED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M37",
+      "preferred": {
+        "step": "10",
+        "disposition": "DIVERGED",
+        "reason": "IDENTITY_DIVERGED",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "10",
+          "disposition": "DIVERGED",
+          "reason": "IDENTITY_DIVERGED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "10",
+          "disposition": "DIVERGED",
+          "reason": "IDENTITY_DIVERGED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M38",
+      "preferred": {
+        "step": "10",
+        "disposition": "DIVERGED",
+        "reason": "IDENTITY_DIVERGED",
+        "evaluationPerformed": true
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "10",
+          "disposition": "DIVERGED",
+          "reason": "IDENTITY_DIVERGED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "10",
+          "disposition": "DIVERGED",
+          "reason": "IDENTITY_DIVERGED",
+          "evaluationPerformed": true
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M39",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_PROJECTION_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "4c",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_CONSTRAINT",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_PROJECTION_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M40",
+      "preferred": {
+        "step": "4d",
+        "disposition": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "4d",
+          "disposition": "GATE_REJECTED",
+          "reason": "ORIGINAL_RESULT_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M41",
+      "preferred": {
+        "step": "1",
+        "disposition": "GATE_REJECTED",
+        "reason": "PROFILE_SCHEMA_INVALID",
+        "evaluationPerformed": false
+      },
+      "undecided": true,
+      "alternative": {
+        "step": "2",
+        "disposition": "GATE_REJECTED",
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "python": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "PROFILE_SCHEMA_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "1",
+          "disposition": "GATE_REJECTED",
+          "reason": "PROFILE_SCHEMA_INVALID",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": false,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    },
+    {
+      "id": "M42",
+      "preferred": {
+        "step": "2",
+        "disposition": "GATE_REJECTED",
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "undecided": false,
+      "alternative": null,
+      "python": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "typescript": {
+        "observation": {
+          "step": "2",
+          "disposition": "GATE_REJECTED",
+          "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "matchesPreferred": true,
+        "matchesAlternative": null,
+        "differentFields": [],
+        "error": null
+      },
+      "stdoutIdentical": true
+    }
+  ],
+  "summary": {
+    "cases": 66,
+    "undecided": 10,
+    "pythonPreferred": 66,
+    "typescriptPreferred": 66,
+    "pythonAlternative": 0,
+    "typescriptAlternative": 0,
+    "bothPreferred": 66,
+    "stdoutIdentical": 66,
+    "stdoutDifferent": 0,
+    "stdoutUnavailable": 0,
+    "differenceCases": 0,
+    "structuralErrorCases": 0
+  }
+}

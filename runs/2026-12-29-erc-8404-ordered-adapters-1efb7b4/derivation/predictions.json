@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "S01",
+    "step": "10",
+    "disposition": "REPRODUCED",
+    "reason": "IDENTICAL",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "L419-L422",
+      "L428",
+      "P5-P12",
+      "P48",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S02",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "RECEIPT_SHAPE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L46-L52",
+      "L81",
+      "L406",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S03",
+    "step": "1",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "MANIFEST_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L356",
+      "L406",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S04",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L91",
+      "L406",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S05",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L81",
+      "L131-L138",
+      "L406-L407",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S06",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "BOOTSTRAP_PIN_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L131-L132",
+      "L356",
+      "L407",
+      "V5-V9",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S07",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L246",
+      "L345-L354",
+      "L408",
+      "V24-V29",
+      "P13",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S08",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L345-L354",
+      "L362",
+      "L408",
+      "V63-V68",
+      "P41",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S09",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L163",
+      "L408",
+      "P44",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S10",
+    "step": "4c",
+    "disposition": "GATE_REJECTED",
+    "reason": "UNKNOWN_REASON",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "4c",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_CONSTRAINT"
+    },
+    "basis": [
+      "L81",
+      "L308",
+      "L406",
+      "L415",
+      "L430",
+      "V89-V94",
+      "C28-C30",
+      "C55-C61",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S11",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_INGRESS_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L91",
+      "L404",
+      "L417",
+      "P13",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S12",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "C192-C200",
+      "P13",
+      "P48",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S13",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L134-L138",
+      "L417",
+      "P13",
+      "P47",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S14",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_PROJECTION_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L398-L400",
+      "L417",
+      "L430",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S15",
+    "step": "5",
+    "disposition": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L163",
+      "L408",
+      "L419",
+      "P13",
+      "P47",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S16",
+    "step": "10",
+    "disposition": "REPRODUCED",
+    "reason": "IDENTICAL",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L325",
+      "L417",
+      "L421-L423",
+      "L426",
+      "L428",
+      "P5-P12",
+      "P46",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S17",
+    "step": "9",
+    "disposition": "DIVERGED",
+    "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "L421-L425",
+      "P5-P12",
+      "P46",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S18",
+    "step": "9",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_PROJECTION_MISMATCH",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "L421-L423",
+      "L426",
+      "L430",
+      "P46",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S19",
+    "step": "10",
+    "disposition": "DIVERGED",
+    "reason": "IDENTITY_DIVERGED",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "L420-L423",
+      "L428",
+      "P5-P12",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S20",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_INGRESS_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L91",
+      "L404",
+      "L417",
+      "P44",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S21",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L89",
+      "L404",
+      "L417",
+      "C192-C200",
+      "P13",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S22",
+    "step": "5",
+    "disposition": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L175",
+      "L408",
+      "L419",
+      "P13",
+      "P47",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S23",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L356",
+      "L406-L408",
+      "V5-V9",
+      "T71",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "S24",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L93",
+      "L356",
+      "L408",
+      "V5-V9",
+      "T71",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M01",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "RECEIPT_SHAPE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L46-L52",
+      "L81",
+      "L406-L407",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M02",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "RECEIPT_SHAPE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L70-L81",
+      "L406",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M03",
+    "step": "1",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "MANIFEST_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L406-L407",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M04",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L91",
+      "L406",
+      "L408",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M05",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "RECEIPT_SHAPE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L81",
+      "L406",
+      "L415",
+      "L417",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M06",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L131-L132",
+      "L407-L408",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M07",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L131-L132",
+      "L407-L408",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M08",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "BOOTSTRAP_PIN_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L356",
+      "L407-L408",
+      "L430",
+      "V5-V9",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M09",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L131-L132",
+      "L356",
+      "L407",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M10",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L408",
+      "L430",
+      "V24-V29",
+      "P13",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M11",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L362",
+      "L408",
+      "L415",
+      "L430",
+      "V63-V68",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M12",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L345-L354",
+      "L408",
+      "L430",
+      "P13",
+      "V11-V16",
+      "V56-V62",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M13",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L362",
+      "L408",
+      "L430",
+      "P13",
+      "V24-V29",
+      "V56-V69",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M14",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L356",
+      "L408",
+      "L430",
+      "P13",
+      "V4-V17",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M15",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L406",
+      "L408",
+      "L415",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M16",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L408",
+      "L417",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M17",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_INGRESS_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L91",
+      "L408",
+      "L417",
+      "L419",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M18",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L408",
+      "L419",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M19",
+    "step": "5",
+    "disposition": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L408",
+      "L417",
+      "L419",
+      "P13",
+      "P47",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M20",
+    "step": "4",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PROFILE_UNSUPPORTED",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "1",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_SCHEMA_INVALID"
+    },
+    "basis": [
+      "L119",
+      "L323",
+      "L406-L409",
+      "L415",
+      "B2",
+      "B107",
+      "B145",
+      "T11",
+      "T71",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M21",
+    "step": "3",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "1",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_SCHEMA_INVALID"
+    },
+    "basis": [
+      "L119",
+      "L406-L409",
+      "L430",
+      "B2",
+      "B107",
+      "B145",
+      "T71",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M22",
+    "step": "4",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PROFILE_UNSUPPORTED",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "1",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_SCHEMA_INVALID"
+    },
+    "basis": [
+      "L119",
+      "L323",
+      "L406-L409",
+      "L417",
+      "B2",
+      "B107",
+      "B145",
+      "T11",
+      "T71",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M23",
+    "step": "4",
+    "disposition": "CANNOT_RECOMPUTE",
+    "reason": "PROFILE_UNSUPPORTED",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "1",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_SCHEMA_INVALID"
+    },
+    "basis": [
+      "L119",
+      "L323",
+      "L406-L409",
+      "L419",
+      "B2",
+      "B107",
+      "B145",
+      "T11",
+      "T71",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M24",
+    "step": "4c",
+    "disposition": "GATE_REJECTED",
+    "reason": "UNKNOWN_REASON",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "4c",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_CONSTRAINT"
+    },
+    "basis": [
+      "L308",
+      "L406",
+      "L415",
+      "L417",
+      "L430",
+      "V89-V94",
+      "C55-C61",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M25",
+    "step": "4c",
+    "disposition": "GATE_REJECTED",
+    "reason": "UNKNOWN_REASON",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "4c",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_CONSTRAINT"
+    },
+    "basis": [
+      "L308",
+      "L408",
+      "L415",
+      "L419",
+      "L430",
+      "V89-V94",
+      "C55-C61",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M26",
+    "step": "4c",
+    "disposition": "GATE_REJECTED",
+    "reason": "UNKNOWN_REASON",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "4c",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_CONSTRAINT"
+    },
+    "basis": [
+      "L308",
+      "L415",
+      "L417",
+      "L430",
+      "V89-V94",
+      "C55-C61",
+      "P46",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M27",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_INGRESS_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L91",
+      "L408",
+      "L417",
+      "L419",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M28",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "L430",
+      "C192-C200",
+      "P13",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M29",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L134-L138",
+      "L398",
+      "L417",
+      "L430",
+      "C161-C215",
+      "P13",
+      "P47",
+      "P48",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M30",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_PROJECTION_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L398-L400",
+      "L417",
+      "L419",
+      "L430",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M31",
+    "step": "5",
+    "disposition": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L163",
+      "L419-L420",
+      "L428",
+      "L430",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M32",
+    "step": "5",
+    "disposition": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L408",
+      "L417",
+      "L419",
+      "L423-L425",
+      "P13",
+      "P46",
+      "P47",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M33",
+    "step": "5",
+    "disposition": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L163",
+      "L408",
+      "L417",
+      "L419-L421",
+      "P13",
+      "P46",
+      "P47",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M34",
+    "step": "9",
+    "disposition": "DIVERGED",
+    "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "L421-L426",
+      "L428",
+      "P5-P12",
+      "P46",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M35",
+    "step": "9",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_PROJECTION_MISMATCH",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "L420-L423",
+      "L426",
+      "L428",
+      "L430",
+      "P46",
+      "P47",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M36",
+    "step": "10",
+    "disposition": "DIVERGED",
+    "reason": "IDENTITY_DIVERGED",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L175-L181",
+      "L417",
+      "L419-L423",
+      "L426",
+      "L428",
+      "P5-P12",
+      "P43",
+      "P46",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M37",
+    "step": "10",
+    "disposition": "DIVERGED",
+    "reason": "IDENTITY_DIVERGED",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L175-L181",
+      "L417",
+      "L419-L423",
+      "L428",
+      "P5-P12",
+      "P43",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M38",
+    "step": "10",
+    "disposition": "DIVERGED",
+    "reason": "IDENTITY_DIVERGED",
+    "evaluationPerformed": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L417",
+      "L420-L423",
+      "L428",
+      "P5-P12",
+      "P48",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M39",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_PROJECTION_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "4c",
+      "disposition": "GATE_REJECTED",
+      "reason": "PROFILE_CONSTRAINT"
+    },
+    "basis": [
+      "L398-L400",
+      "L415",
+      "L417",
+      "L430",
+      "C25-C30",
+      "C48-C61",
+      "P7-P12",
+      "P47",
+      "P48",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M40",
+    "step": "4d",
+    "disposition": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_INVALID",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L89",
+      "L404",
+      "L417",
+      "C192-C200",
+      "P13",
+      "P47",
+      "L430",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M41",
+    "step": "1",
+    "disposition": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "evaluationPerformed": false,
+    "undecided": true,
+    "alternative": {
+      "step": "2",
+      "disposition": "GATE_REJECTED",
+      "reason": "SELECTED_PROFILE_DIGEST_MISMATCH"
+    },
+    "basis": [
+      "L91",
+      "L119-L121",
+      "L406-L408",
+      "L415",
+      "L430",
+      "B2",
+      "B107",
+      "B145",
+      "L445-L456"
+    ]
+  },
+  {
+    "id": "M42",
+    "step": "2",
+    "disposition": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "evaluationPerformed": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": [
+      "L131-L132",
+      "L356",
+      "L407",
+      "L430",
+      "L445-L456"
+    ]
+  }
+]
