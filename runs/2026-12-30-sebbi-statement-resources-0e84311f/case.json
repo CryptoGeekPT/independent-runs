@@ -1,0 +1,28 @@
+{
+ "entry_id": "0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665",
+ "service": "https://sebbi.pro",
+ "fetched": "fetched-utc.txt",
+ "keys": {
+  "path": "/.well-known/scitt-keys",
+  "body": "scitt-keys.cbor",
+  "headers": "scitt-keys.headers"
+ },
+ "prior": "prior-anchored-receipt.json",
+ "resources": {
+  "receipt": {
+   "path": "/entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665",
+   "body": "receipt.cose",
+   "headers": "receipt.headers"
+  },
+  "statement": {
+   "path": "/entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665/statement",
+   "body": "statement.cose",
+   "headers": "statement.headers"
+  },
+  "transparent": {
+   "path": "/entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665/transparent",
+   "body": "transparent.cose",
+   "headers": "transparent.headers"
+  }
+ }
+}

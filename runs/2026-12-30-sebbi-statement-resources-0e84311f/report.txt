@@ -1,0 +1,78 @@
+Statement resources of one sebbi.pro entry: independent reader
+entry_id 0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665
+
+Inputs
+  case.json 864 bytes sha256 b8f23b3b454ae5e64a2344468b2f381e4ece6f0a9f108089449370b06f27d2e9
+  fetched-utc.txt 21 bytes sha256 c328f249eb032b4b059f1fff1301c4a8f03ebf1717263ef3725031b3b646f20d
+  scitt-keys.cbor 78 bytes sha256 36a0fcad25faa2cc8dd0387256bcb4d5964a9e9803d997ed1e38a08867a3d902
+  scitt-keys.headers 102 bytes sha256 84ecd85e2b64b32e3634c7b70659e2eecdb1847869718d79ccc6d1da039d39c3
+  prior-anchored-receipt.json 15057 bytes sha256 659fcec4243f87dfa35a5961882c17d85287f1c1dab03d996a68660b11a7a57f
+  receipt.cose 666 bytes sha256 59df26cdf1baf5f61c1729731894b02764c19afc9c52d92fe4ea3c408ae8e165
+  receipt.headers 103 bytes sha256 a15c19454df58c6ec2ae7ba4f09fadb5dd6985018bc187a49fe1233c0f9989f0
+  statement.cose 1170 bytes sha256 0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665
+  statement.headers 104 bytes sha256 e8108db0413b77b878cff880ddb4f077f6e88ea4f622301e8800c4fe924df59f
+  transparent.cose 1843 bytes sha256 08dcb8f0b1e5d9960efd6ccf63f1471e6b73bea4fff1553c43d3f8c9c84fd141
+  transparent.headers 104 bytes sha256 d842468a71b9cfb9c9df27fc20b511cff6f83f7aef3cf5c0b469701893396c64
+  fetched (UTC): 2026-12-30T23:32:38Z
+
+1. HTTP responses
+  GET /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665: HTTP/2 200, content-type application/cose
+PASS /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665: status 200
+  GET /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665/statement: HTTP/2 200, content-type application/cose
+PASS /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665/statement: status 200
+  GET /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665/transparent: HTTP/2 200, content-type application/cose
+PASS /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665/transparent: status 200
+  GET /.well-known/scitt-keys: HTTP/2 200, content-type application/cbor
+
+2. Service key (COSE_KeySet), against the key of 21 December
+PASS key set is an array of one map
+PASS key is OKP Ed25519 (kty 1, crv 6, alg -8)
+  kid 15b4425a6de008466d7ea8286d9c3b6173756130a7c823dea1553388e1d3e97c
+  x   f8f3fbc3ec304d7c79a510b2f469d9996b4c56be4be65bbd726742dfd22eed49
+PASS same public key as in the anchored receipt of 20 December
+
+3. GET /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665/statement
+PASS COSE_Sign1: tag 18, array of four items, nothing after it : 1170 bytes, tag head d2, array head 84
+PASS unprotected header is the empty map, encoded as the single byte a0 (RFC 9943, 6.3) : a0
+PASS SHA-256 of the bytes equals the entry_id in the path : 0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665
+PASS same bytes as the statement in the anchored receipt of 20 December : 1170 and 1170 bytes
+
+4. GET /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665 (the Receipt), checked against the entry_id
+PASS receipt: CBOR tag 18 with four elements
+PASS receipt: alg -8, kid of the published key, vds 395 = 3, payload detached
+PASS receipt: one inclusion proof
+  receipt: 666 bytes, mmr index 11473, path of 13 hashes, ts-leaf-data 0 bytes
+PASS receipt: index is a leaf (height 0)
+  receipt: peak at mmr index 16382 (height 13, 8192 leaves) = 0653d10492afa10c6aa6b557101e04d2f190d7a370e045cf4aeff6df71f854de
+PASS receipt: Ed25519 signature over Sig_structure with the computed peak
+PASS receipt: one bit changed in the entry-digest, a path hash, the protected header or the signature fails
+PASS same mmr index and leaf as on 21 December : index 11473, leaf 84f733fdba2a80ebf1939f86d2298b7c223295e20e4da87d70df041e8bb1fb1a
+
+5. GET /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665/transparent
+PASS COSE_Sign1: tag 18, array of four items, nothing after it : 1843 bytes, tag head d2, array head 84
+PASS protected header, payload and signature: same bytes as the statement : protected same, payload same, signature same
+  unprotected header: 674 bytes, keys [394]
+PASS unprotected header has label 394 (receipts)
+  other labels in the unprotected header: none
+PASS label 394 holds a non-empty array : 1 item(s)
+PASS with the unprotected header replaced by a0 and every other byte kept, the bytes equal the statement : 1170 bytes
+PASS so its as-registered digest (SHA-256 of that encoding) equals the entry_id : 0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665
+  receipt 1 under label 394: byte string holding a COSE_Sign1, 666 bytes, same bytes as the receipt from GET /entries/0e84311ff8cb7a768322fc09970272a10de15e53735ca77840682218cb163665
+PASS receipt 1 under label 394: CBOR tag 18 with four elements
+PASS receipt 1 under label 394: alg -8, kid of the published key, vds 395 = 3, payload detached
+PASS receipt 1 under label 394: one inclusion proof
+  receipt 1 under label 394: 666 bytes, mmr index 11473, path of 13 hashes, ts-leaf-data 0 bytes
+PASS receipt 1 under label 394: index is a leaf (height 0)
+  receipt 1 under label 394: peak at mmr index 16382 (height 13, 8192 leaves) = 0653d10492afa10c6aa6b557101e04d2f190d7a370e045cf4aeff6df71f854de
+PASS receipt 1 under label 394: Ed25519 signature over Sig_structure with the computed peak
+PASS receipt 1 under label 394: one bit changed in the entry-digest, a path hash, the protected header or the signature fails
+
+6. Controls on the comparison itself
+PASS one bit changed in the protected header of the Transparent Statement: the comparison fails
+PASS tag 18 rewritten in the two-byte form d8 12: the comparison fails
+
+Summary: 31 of 31 checks pass
+
+Not checked: the Issuer's signature on the statement (no Issuer key is used here);
+the bytes the Issuer submitted (only the service holds them); inclusion of the
+peak in a later checkpoint or a Bitcoin anchor (see the run of 21 December).
