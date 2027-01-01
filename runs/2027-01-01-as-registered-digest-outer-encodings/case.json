@@ -1,0 +1,16 @@
+{
+ "source_repository": "https://github.com/justrightdecorators-ops/scitt-statement-references",
+ "source_commit": "0f589226fce9be4dc9ad1f2d9c52eeb20c544079",
+ "input_path": "composition/composition-vectors.json",
+ "input_file": "composition-vectors.json",
+ "input_sha256": "ee3d6ff3f9f1db849898fdb25f8a7a710fe4c0bcf3a9854154caaccd25064cad",
+ "statement": "A",
+ "statement_sha256": "81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4",
+ "tbs_sha256": "f3d6d7863064394ca7ee6b7a3e9723803cc4a58588c9b6104135476011440bdb",
+ "pinned": {
+  "c02.sha256_raw": "26268430e2f6d142129930064c9eaaebe67a885ccf6509380a40a4d3d364d2c3",
+  "c05.sha256_header_a0": "f9eadf03eedbe373495a3c34edd269a60d7136dc4678e26b251dc6de9b3469e0",
+  "c06.sha256_header_a0": "4480d77b7e127fe4f58a4ddb9c0150cd898567ad1017ebf67e262156b7c403e4"
+ },
+ "expect_header_a0_equal": 4
+}

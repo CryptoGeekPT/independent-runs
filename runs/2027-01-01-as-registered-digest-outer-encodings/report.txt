@@ -1,0 +1,140 @@
+Outer-encoding cases for the as-registered digest
+source   : https://github.com/justrightdecorators-ops/scitt-statement-references @ 0f589226fce9be4dc9ad1f2d9c52eeb20c544079
+input    : composition-vectors.json, 6409 bytes, SHA-256 ee3d6ff3f9f1db849898fdb25f8a7a710fe4c0bcf3a9854154caaccd25064cad
+
+1. Input
+PASS input file has the pinned SHA-256
+PASS statement A has the length and SHA-256 the file lists : 181 bytes, 81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS statement A has the pinned SHA-256
+PASS statement A is d2 84, four items, unprotected header a0
+protected header 91 bytes, payload 18 bytes, signature 64 bytes
+PASS SHA-256 of the Sig_structure is the ToBeSigned digest the file lists : f3d6d7863064394ca7ee6b7a3e9723803cc4a58588c9b6104135476011440bdb
+PASS protected header: alg EdDSA, cnf key OKP Ed25519
+PASS the signature of statement A verifies with the cnf key
+
+2. Cases
+raw       = SHA-256 of the bytes as they stand
+header_a0 = SHA-256 with the span of the unprotected header replaced by a0, every other byte kept
+shortest  = SHA-256 of d2 84, shortest byte string heads, unprotected header a0
+PASS case c01 is statement A byte for byte
+
+c01  none: the statement as published  (181 bytes)
+PASS c01 parses; protected header, payload and signature are those of A
+PASS c01 has the same ToBeSigned digest and the signature verifies
+  raw       81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+  header_a0 81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c01 shortest digest is the digest of statement A
+PASS c01 outer lengths are shortest: header_a0 gives the digest of statement A
+
+c02  unprotected header with one entry, a1 04 44 64 65 6d 6f  (187 bytes)
+PASS c02 parses; protected header, payload and signature are those of A
+PASS c02 has the same ToBeSigned digest and the signature verifies
+  raw       26268430e2f6d142129930064c9eaaebe67a885ccf6509380a40a4d3d364d2c3
+  header_a0 81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c02 shortest digest is the digest of statement A
+PASS c02 outer lengths are shortest: header_a0 gives the digest of statement A
+
+c03  unprotected header as an empty map with a one-byte length, b8 00  (182 bytes)
+PASS c03 parses; protected header, payload and signature are those of A
+PASS c03 has the same ToBeSigned digest and the signature verifies
+  raw       1d6c6ce8002c45251ef5915c58a2dce90eb4be71d4e1bbe66a261bd1e48f200f
+  header_a0 81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c03 shortest digest is the digest of statement A
+PASS c03 outer lengths are shortest: header_a0 gives the digest of statement A
+
+c04  unprotected header as an empty indefinite-length map, bf ff  (182 bytes)
+PASS c04 parses; protected header, payload and signature are those of A
+PASS c04 has the same ToBeSigned digest and the signature verifies
+  raw       0fbd8abbc2eced0abe2ecb76a8471a85370af07e128755d896a6da378198bf79
+  header_a0 81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c04 shortest digest is the digest of statement A
+PASS c04 outer lengths are shortest: header_a0 gives the digest of statement A
+
+c05  payload head 58 12 instead of 52  (182 bytes)
+PASS c05 parses; protected header, payload and signature are those of A
+PASS c05 has the same ToBeSigned digest and the signature verifies
+  raw       f9eadf03eedbe373495a3c34edd269a60d7136dc4678e26b251dc6de9b3469e0
+  header_a0 f9eadf03eedbe373495a3c34edd269a60d7136dc4678e26b251dc6de9b3469e0
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c05 shortest digest is the digest of statement A
+PASS c05 outer form is not the shortest: header_a0 gives another digest
+
+c06  array head 98 04 instead of 84  (182 bytes)
+PASS c06 parses; protected header, payload and signature are those of A
+PASS c06 has the same ToBeSigned digest and the signature verifies
+  raw       4480d77b7e127fe4f58a4ddb9c0150cd898567ad1017ebf67e262156b7c403e4
+  header_a0 4480d77b7e127fe4f58a4ddb9c0150cd898567ad1017ebf67e262156b7c403e4
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c06 shortest digest is the digest of statement A
+PASS c06 outer form is not the shortest: header_a0 gives another digest
+
+c07  protected header head 59 00 5b instead of 58 5b  (182 bytes)
+PASS c07 parses; protected header, payload and signature are those of A
+PASS c07 has the same ToBeSigned digest and the signature verifies
+  raw       b294b9adf50e470c68fad1a025f886427b442f09a849bc5fc00fe7d0dcaf9db6
+  header_a0 b294b9adf50e470c68fad1a025f886427b442f09a849bc5fc00fe7d0dcaf9db6
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c07 shortest digest is the digest of statement A
+PASS c07 outer form is not the shortest: header_a0 gives another digest
+
+c08  signature head 59 00 40 instead of 58 40  (182 bytes)
+PASS c08 parses; protected header, payload and signature are those of A
+PASS c08 has the same ToBeSigned digest and the signature verifies
+  raw       39bfd6c48a9cca77a551b2edf81cf5b7fbb138da17367442189cdf11e0c89287
+  header_a0 39bfd6c48a9cca77a551b2edf81cf5b7fbb138da17367442189cdf11e0c89287
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c08 shortest digest is the digest of statement A
+PASS c08 outer form is not the shortest: header_a0 gives another digest
+
+c09  tag 18 as d8 12 instead of d2  (182 bytes)
+PASS c09 parses; protected header, payload and signature are those of A
+PASS c09 has the same ToBeSigned digest and the signature verifies
+  raw       c683de15ca28c8e367aec7aab60c6bf7879ee8b3e22e13319132575ab1cb2f91
+  header_a0 c683de15ca28c8e367aec7aab60c6bf7879ee8b3e22e13319132575ab1cb2f91
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c09 shortest digest is the digest of statement A
+PASS c09 outer form is not the shortest: header_a0 gives another digest
+
+c10  no tag  (180 bytes)
+PASS c10 parses; protected header, payload and signature are those of A
+PASS c10 has the same ToBeSigned digest and the signature verifies
+  raw       c9911140f24900bb780c0ea4a0ab7ccbd1ec387abf08c245239b761646e9fdce
+  header_a0 c9911140f24900bb780c0ea4a0ab7ccbd1ec387abf08c245239b761646e9fdce
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c10 shortest digest is the digest of statement A
+PASS c10 outer form is not the shortest: header_a0 gives another digest
+
+c11  indefinite-length array, 9f ... ff instead of 84  (182 bytes)
+PASS c11 parses; protected header, payload and signature are those of A
+PASS c11 has the same ToBeSigned digest and the signature verifies
+  raw       222525b44312381bdb14871e319d8f9f2a87a069677beaf78eea0dc1e6f0b732
+  header_a0 222525b44312381bdb14871e319d8f9f2a87a069677beaf78eea0dc1e6f0b732
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c11 shortest digest is the digest of statement A
+PASS c11 outer form is not the shortest: header_a0 gives another digest
+
+c12  c02 and c05 together  (188 bytes)
+PASS c12 parses; protected header, payload and signature are those of A
+PASS c12 has the same ToBeSigned digest and the signature verifies
+  raw       078414d27005268c33aab35cc3b1c720f982f9fde76f9ba2b594b18c1cc9b716
+  header_a0 f9eadf03eedbe373495a3c34edd269a60d7136dc4678e26b251dc6de9b3469e0
+  shortest  81e2f732842f818ad39f569fe4c44a99b7ce2c03c45a8ae817ddcee77c10afe4
+PASS c12 shortest digest is the digest of statement A
+PASS c12 outer form is not the shortest: header_a0 gives another digest
+
+3. Digests pinned before the run
+PASS c02 sha256_raw is the pinned value : 26268430e2f6d142129930064c9eaaebe67a885ccf6509380a40a4d3d364d2c3
+PASS c05 sha256_header_a0 is the pinned value : f9eadf03eedbe373495a3c34edd269a60d7136dc4678e26b251dc6de9b3469e0
+PASS c06 sha256_header_a0 is the pinned value : 4480d77b7e127fe4f58a4ddb9c0150cd898567ad1017ebf67e262156b7c403e4
+PASS c12 header_a0 equals c05 header_a0
+PASS header_a0 gives the digest of statement A in 4 of 12 cases
+
+4. Controls
+PASS one bit changed in the payload of c05: the signature no longer verifies
+PASS c05 without its last byte is refused by the reader
+
+Summary: 63 of 63 checks pass
