@@ -1,0 +1,231 @@
+ok    0  control: the unchanged case                                    
+ok    1  root removed                                                   
+ok    1  root and completeness removed                                  
+ok    2  a two-record prefix under the three-record checkpoint          
+ok    3  range certificate without log_id                               
+ok    3  producer-selected certificate without log_id                   
+ok    4  control: closure_depth 2^53 - 1                                
+ok    4  closure_depth 9007199254740992                                 
+ok    4  closure_depth 1000000000000000000000000000000                  
+ok    5  inclusion proof without witness                                
+ok    5  peaks_right an object                                          
+ok    5  a peak in upper case                                           
+ok    5  inclusion proof leaf_index 2.0                                 
+ok    5  range proof from_seq true                                      
+ok    5  range proof to_index 2.0                                       
+ok    5  range proof with v                                             
+ok    5  range proof with kind                                          
+ok    6  control: the unchanged case                                    
+ok    6  index true                                                     
+ok    6  inclusion witness in upper case                                
+ok    6  old_peaks in upper case                                        
+ok    6  a path element ending in a line feed                           
+ok    6  old_size 3.0                                                   
+ok    6  parent leaf_index true                                         
+ok    6  parent entry_index true                                        
+ok    7  root an array                                                  
+ok    7  records an integer                                             
+ok    7  a record member of 10^400                                      
+ok    7  checkpoint.cose of two characters and a line feed              
+ok    7  a record capsule_id that is an array                           
+ok    7  completeness.missing an object                                 
+ok    7  disclosures holding a non-object under a record id             
+ok    8  signature ending in a line feed                                
+ok    8  key_id ending in a line feed                                   
+ok    9  control: signed again, kid is the key                          
+ok    9  signed again, kid is the key, last octet of the signature changed 
+ok    9  signed again, kid is another key                               
+ok    9  signed again, no kid                                           
+ok   10  control: signed again with an extra member 1                   
+ok   10  signed again with an extra member 1.5                          
+ok   10  signed again with an extra member 2^53                         
+ok   11  control: the unchanged case                                    
+ok   11  a second proof [1, 0, null]                                    
+ok   11  a first proof [null, null, null]                               
+ok   12  control: a JSON receipt of 10485760 octets                     
+ok   12  a JSON receipt of 10485761 octets                              
+ok   13  a Bundle of 129 nested containers that carries disclosures     
+ok   15  an unknown selection together with a null cose                 
+ok   15  no certificate: both claims withheld, as the plain claims are not established 
+ok   15  checkpoint root changed: refused as contradicting the checkpoint 
+ok   16  an id that is not a supplied record, with two members          
+ok   16  disclosures present as null                                    
+ok   20  control: the unchanged case                                    
+ok   20  an extra outer member NaN                                      
+ok   20  a second logIndex before the first                             
+ok   25  completeness.missing null                                      
+ok   26  control: a well-formed empty history                           
+ok   26  no root, no records, and a certificate                         
+ok   26  a root and no records                                          
+ok   27  producer-selected, unsigned, no log_id in checkpoint or certificate 
+ok   27  unsigned, every log_id null                                    
+ok   27  control: unsigned, the checkpoint states no log_id, the certificate does 
+ok   28  non_record_leaves null                                         
+ok   29  the carried root listed as missing, its proof removed          
+ok   30  envelope alg is an array                                       
+ok   30  envelope alg is a map                                          
+ok   30  envelope alg is a tagged item                                  
+ok   30  envelope alg is the float -8.0                                 
+ok   30  envelope alg is true                                           
+ok   31  a proof of size 2^65 - 1 with 64 witness hashes                
+ok   32  a member of 600 nested arrays                                  
+ok   32  a member name that is a lone surrogate                         
+ok   33  salt that is a lone surrogate                                  
+ok   34  a request of 1200 nested arrays, no request_digest             
+ok   35  through the fragment codec and back                            
+ok   36  payloads_mode none with a disclosures member                   
+ok   37  control: an exact copy of the first record                     
+ok   37  a copy of the first record with its body changed               
+ok   38  neg-record-edited with a copy of an unrelated record           
+ok   39  certificate is null                                            
+ok   39  certificate is an array                                        
+ok   39  certificate is a number                                        
+ok   39  range proof with v: malformed                                  
+ok   39  range proof witness changed: does not verify                   
+ok   46  control: an extra well-formed proof that does not verify       
+ok   47  payloads_mode is null                                          
+ok   47  payloads_mode is an unknown string                             
+ok   47  payloads_mode is a number                                      
+ok   47  suppressed_fields is true                                      
+ok   47  suppressed_fields holds a number                               
+ok   47  disclosure_record is []                                        
+ok   47  disclosure_record is "ABABABABABA                              
+ok   47  extensions is []                                               
+ok   47  extensions is null                                             
+ok   47  verification is true                                           
+ok   47  countersignatures is {}                                        
+ok   47  countersignatures is null                                      
+ok   47  disclosures is null                                            
+ok   47  control: unknown extension object with opaque contents         
+ok   47  control: suppressed_fields is an empty array, verification an object 
+ok   47  control: selection that is not a string is an unsupported mode, not a malformed object 
+ok   48  completeness removed                                           
+ok   48  completeness is an array                                       
+ok   48  root names no record                                           
+ok   48  root is a number                                               
+ok   48  empty history, closure_depth -1                                
+ok   48  empty history, closure_depth true                              
+ok   48  empty history, closure_depth "x"                               
+ok   48  empty history, closure_depth 1.5                               
+ok   48  control: empty history, closure_depth 0                        
+ok   49  producer-selected, unsigned, the checkpoint states no log_id   
+ok   49  control: producer-selected, unsigned, the checkpoint states its log_id 
+ok   50  control: a record at a position outside the interval           
+ok   50  the same record, also listed as missing                        
+ok   50  every record and proof intact, the first record listed as missing 
+ok   51  an undefined certificate member 10^400                         
+ok   52  a one-record range ending at 2^63, 63 witness hashes           
+ok   52  a one-record range ending at 2^64, 64 witness hashes           
+ok   52  a one-record range ending at 2^512, 512 witness hashes         
+ok   52  a one-record range ending at 2^1024, 1024 witness hashes       
+ok   53  control: the checkpoint signed again, statement unchanged      
+ok   53  consistency witness is a map with the text key "0"             
+ok   53  consistency witness is a map with the integer key 0            
+ok   53  consistency witness is an array holding an empty text string   
+ok   53  consistency witness is an array holding a 31-octet string      
+ok   53  consistency witness is a text string                           
+ok   53  consistency witness is null                                    
+ok   53  consistency witness is an empty array                          
+ok   53  consistency_proof witness removed                              
+ok   53  consistency_proof old_peaks is not the earlier accumulator     
+ok   53  consistency_proof old_peaks is a text string                   
+ok   53  control: consistency_proof with old_peaks removed and an unknown member added 
+ok   53  consistency_proof new_peaks is a map                           
+ok   54  control: signed timestamp 2026-12-01T00:00:00Z                 
+ok   54  control: signed timestamp 2026-12-01T00:00:00.25+01:00         
+ok   54  control: signed timestamp 2016-12-31t23:59:60z                 
+ok   54  signed timestamp ""                                            
+ok   54  signed timestamp "t"                                           
+ok   54  signed timestamp "2026-12-01"                                  
+ok   54  signed timestamp "2026-12-01 00:00:00Z"                        
+ok   54  signed timestamp "2026-12-01T00:00:00"                         
+ok   54  signed timestamp "2026-02-30T00:00:00Z"                        
+ok   54  signed timestamp "2026-12-01T24:00:00Z"                        
+ok   54  signed timestamp "2026-12-01T00:00:00+24:00"                   
+ok   54  signed timestamp "2026-12-01T00:00:00Z\n"                      
+ok   54  unsigned checkpoint, timestamp ""                              
+ok   54  control: unsigned checkpoint, timestamp unchanged              
+ok   56  range certificate, log_id null: malformed                      
+ok   56  range certificate, range_root null: malformed                  
+ok   56  range certificate, range_root in upper case: malformed         
+ok   56  range certificate, proof size 0 and a number in the witness: malformed 
+ok   56  range certificate, a number in the witness: malformed          
+ok   56  range certificate, from_index true: malformed                  
+ok   56  range certificate, proof size 0: does not verify               
+ok   56  range certificate that verifies, another root in an unsigned checkpoint: contradicts 
+ok   56  producer-selected, certificate omitted                         
+ok   56  producer-selected, certificate null                            
+ok   57  neg-record-edited with the edited root repeated                
+ok   57  an edited copy of the root before the original                 
+ok   57  control: neg-record-duplicate unchanged                        
+ok   62  control: the assignment of the case                            
+ok   62  every assigned category is an array                            
+ok   62  every assigned category is a number                            
+ok   62  the assignment is an array                                     
+ok   62  a category set given as a number                               
+ok   62  the category sets given as an array                            
+ok   62  the category request given as a number                         
+ok   63  impossible or unlisted leap second 2026-03-15T12:34:60Z        
+ok   63  impossible or unlisted leap second 2026-12-01T23:59:60-23:59   
+ok   63  impossible or unlisted leap second 2028-02-29t23:59:60z        
+ok   63  offset leap second 2017-01-01T00:59:60.5+01:00                 
+ok   63  offset leap second 2016-12-31T18:29:60-05:30                   
+ok   64  bad claim 1 = 'x'                                              
+ok   64  bad claim cadence = False                                      
+ok   64  bad claim cadence = -1                                         
+ok   64  bad claim cadence = []                                         
+ok   64  bad claim cadence = '3'                                        
+ok   64  bad claim leaf_count = True                                    
+ok   64  unsigned counts and an unknown text claim                      
+ok   65  control: deterministic statement, concatenated peaks           
+ok   64  signed statement, float                                        
+ok   65  signed statement, order                                        
+ok   65  signed statement, long                                         
+ok   66  non-object extension block 1                                   
+ok   66  non-object extension block [1, 'a', None]                      
+ok   66  non-object extension block None                                
+ok   67  non-object countersignature 1                                  
+ok   67  non-object countersignature None                               
+ok   68  unidentified records [None]                                    
+ok   68  unidentified records [{}, {}]                                  
+ok   68  unidentified records [1, 2]                                    
+ok   69  extra record listed, every position already covered            
+ok   70  digest available, undefined certificate member                 
+ok   73  malformed signature flag 'false'                               
+ok   73  malformed signature flag [False]                               
+ok   73  malformed signature flag {'enabled': True}                     
+ok   74  range coordinates omit log_id                                  
+ok   74  range coordinates explicitly give null log_id                  
+ok   79  earlier subject changed = False                                
+ok   79  earlier subject changed = True                                 
+ok   81  malformed declaration on a complete Bundle: None               
+ok   81  malformed declaration on a complete Bundle: 1                  
+ok   81  malformed declaration on a complete Bundle: True               
+ok   81  malformed declaration on a complete Bundle: []                 
+ok   81  malformed declaration on a complete Bundle: 'abababababababababababababababababababababababababababababababab' 
+ok   81  malformed declaration on a complete Bundle: {}                 
+ok   81  malformed declaration on a complete Bundle: {'public_key': 5}  
+ok   81  published declaration is a bare key                            
+ok   86  parent extension failure belongs to the witness check          
+ok   87  wrong option type: candidate_keys                              
+ok   87  wrong option type: witness_directory                           
+ok   87  wrong option type: category_sets                               
+ok   87  wrong option type: record_categories                           
+ok   87  wrong option type: category_request                            
+ok   87  wrong option type: mldsa_verify                                
+ok   85  nonpreferred bignum 2, length 1                                
+ok   85  nonpreferred bignum 2, length 10                               
+ok   85  minimal bignum 2 beyond the basic integer range                
+ok   85  nonpreferred bignum 3, length 1                                
+ok   85  nonpreferred bignum 3, length 10                               
+ok   85  minimal bignum 3 beyond the basic integer range                
+ok   53  concatenated commitments with encoded proof                    
+ok   53  concatenated commitments with map proof                        
+ok   53  no growth with identical bytes                                 
+ok   53  no growth with different bytes encoding the same peaks         
+ok   13  an unsigned record of 128 containers                           
+ok   13  an unsigned record of 129 containers                           
+ok   13  control: a signed record                                       
+ok   13  a signed record whose capsule_id holds 128 more containers     
+probes 229  hold 229  do not hold 0
+exit status 0

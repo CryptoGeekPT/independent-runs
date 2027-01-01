@@ -1,0 +1,12 @@
+date (UTC): 2026-12-31
+system: Linux x86_64
+python: Python 3.14.4
+openssl: OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+ML-DSA signature algorithms listed by openssl: 3
+git: git version 2.53.0
+verifier: CryptoGeekPT/disclosure-bundle-verifier @ 13e74137f036814a3cd06e752948125fd6ec52b8 (tree b165e7243a45416009e3b42cfaa589bb9929a4c2)
+vectors: action-state-group/agent-action-capsule
+  pin: 0d66bacb5af91290d0fcbf6045f46b14d8220ad3 (all sets; expected results of vectors.json)
+  Bundle files: c17d1a19c5c2dbc0a12b05451dbd1f48fa1dde13 (vectors/bundle/bundles, 14 files)
+  ML-DSA addendum: c37f241b9d8cdd7e4d3acaeb807703b34dfa3008 (vectors/bundle/strict)
+draft text: spec/draft-mih-zhang-agent-disclosure-bundle-03.txt at the pin, SHA-256 9cf1e46de75929d8636a968b3bc94d0f82f4a25d08a8aab87a3c7e50988e1716

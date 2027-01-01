@@ -1,0 +1,8451 @@
+{
+ "cases": {
+  "category-coverage/consistency-deleted-with-record": {
+   "report": "030659cf7cb9c974c7376b15c3830d7e9c7dde0c13d2825fd610d1b6e34e85e0",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/consistency-partial-assignment": {
+   "report": "31b6a947acbce6a6f3a6e0eb2c6fdbde214181b4f5d793b1b879a67d103d5ad4",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/consistency-undisclosed-with-record": {
+   "report": "030659cf7cb9c974c7376b15c3830d7e9c7dde0c13d2825fd610d1b6e34e85e0",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-categories-empty": {
+   "report": "85feb2c82e3fc1a8f2d67fd44ec5b0a91449aa8e4b4ef5c1a012f49bc493095d",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-consistency-absent-with-record": {
+   "report": "463aa51cfc19c27056b63be7c44d742082ea9888363769a7178923b331cbd37e",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-consistency-withheld-with-record": {
+   "report": "463aa51cfc19c27056b63be7c44d742082ea9888363769a7178923b331cbd37e",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-member-not-object": {
+   "report": "4a24d8bbbbfc8837130edcc2304191e79d2dfc87932538138ba6b6931c246be4",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-policy-uri-bad-percent": {
+   "report": "a740c33de118f3b3848a4d333a85ecdb67c797256afa2c08734ff5ddc69a220d",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-policy-uri-fragment": {
+   "report": "262faebedae929861309ff4159e73835c6440dcae4d6bda5fa5d3beac3c461cc",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-policy-uri-non-ascii": {
+   "report": "fa373ed97804335fa07bf1828216d4ec62037691d15b6cd3be1044c0b65b50be",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-policy-uri-relative": {
+   "report": "545e8f2535d34b84043dbe6251d2b6293f8875ff542137d1c7180b4871a8c7cb",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-request-digest-uppercase": {
+   "report": "1c1f52f17d8e5fd042d5ccfed545de28f92edc5799507b440684307a1837b53b",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-set-missing": {
+   "report": "e706f0c0265a3def86a879d502f7166144ffc671b21e01d33343e17af33bca4a",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-signature-edited": {
+   "report": "14b1e290de6af53e3a401ab1ca3867e40d61d1fac0f92e35de307282109f9228",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-signature-identity-r": {
+   "report": "4404853f5f9675220d9e5fd94ec73e6930ae6be86710f82c348200a9267c7f29",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     false
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-signature-other-root": {
+   "report": "d05e4d991a3569379aab096e89374aafd0c3c9334da9b57221ccea5ab9066796",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-signature-s-not-reduced": {
+   "report": "3c6182ed03cdd72bc0911c1b70c53ddf81f37a65ce8ad5da065f19c16cf0e375",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-signature-small-order-key": {
+   "report": "bcee69cf1c604d306d821c7f6b4a696d88bd09e0c8eef3d72b369e28e272d40b",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     false
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-signature-wrong-key": {
+   "report": "6b62c9eb6761fb61dd0f8c11792d72438c6359cf27d92746e5c7d670fa1dee90",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-signer-without-signature": {
+   "report": "b3d7e2187ddadab93ed466103e96fc23589463e938aba856c73971ff4e9f8960",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-status-lowercase": {
+   "report": "6cd982c48e035c491260b7ac85bb9faf6e17223e55ac81f1b146047a3a8720f9",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-status-unknown": {
+   "report": "141f7310f25e5ae350815101e65cb0759436f6a26cb819a1176fd6b7ddb058d1",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/neg-undisclosed-without-policy-uri": {
+   "report": "024950e068d2aacea4a980dc04543ce694cf9eaeb30ef1997bd6853f3c12cbca",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/no-member": {
+   "report": "2ae264c395966d8b436ccd37c3f770d6d6b478a9de55905f2c1d628c733ab441",
+   "rows": [
+    [
+     "cc",
+     true
+    ]
+   ]
+  },
+  "category-coverage/pos-all-six-statuses": {
+   "report": "030659cf7cb9c974c7376b15c3830d7e9c7dde0c13d2825fd610d1b6e34e85e0",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/pos-no-inputs": {
+   "report": "fb5bc10c17a0b5b8ed732fc5e7839b03943e0332ee4cbd164175627149e0cf44",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/private-set": {
+   "report": "a3965182c69a5074575c12118ac3e99662cb576a280686dfde1d30e8fda4d392",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/request-digest-mismatch": {
+   "report": "c34561047f04314557a07090fca477157c801ca04282f76452fcbf8c4d404291",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/request-digest-mismatch-unparsable": {
+   "report": "c34561047f04314557a07090fca477157c801ca04282f76452fcbf8c4d404291",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/request-duplicate-member": {
+   "report": "64d659a00477350118729c8a95503590e3b6af5a8ac48339de2a9b1fd3e612f8",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/request-lone-surrogate": {
+   "report": "64d659a00477350118729c8a95503590e3b6af5a8ac48339de2a9b1fd3e612f8",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/request-not-covered": {
+   "report": "e5bfe8d003761bab4f6123a0df07a74310ad7bd0ffcae7216c0da647885586e2",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/request-without-categories": {
+   "report": "5c7f03bbf04090a8f4cffe814b8f7036649dbbc6ad80974ad96f98c1fcfb0f2a",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/unknown-category": {
+   "report": "2508fb54511dded9ce7fbc7a1eff67855e75f6620ba7fbe416e9ba54ddd32be8",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/unknown-set": {
+   "report": "b7b353afd620d1139228d50efe7df9fc6f1f5295607cedac1851b2fa60185eb0",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "category-coverage/unsigned-member": {
+   "report": "01775669a304552881040b58e8530904b14ec33b6fad10605f8179cf10b2b6a2",
+   "rows": [
+    [
+     "cc.category_coverage_form",
+     true
+    ],
+    [
+     "cc.category_coverage_signature",
+     true
+    ],
+    [
+     "cc.category_coverage_set_registered",
+     true
+    ],
+    [
+     "cc.category_coverage_request",
+     true
+    ],
+    [
+     "cc.category_coverage_consistency",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/incomplete-certificate-mode-not-a-string": {
+   "report": "7b91efd04ab331f4c5006b64fd92bd281fddae7e9be48096faeb8acd820c442a",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/incomplete-certificate-mode-null": {
+   "report": "6364b7841fc19cbac88d33592187652e97063da17abc20ca6a6b09ff53c43804",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/incomplete-certificate-mode-unknown": {
+   "report": "9d96871f8bcfee4f1ccf327c5684799932d856892e043d57a55ce45c02bf16ab",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/incomplete-certificate-mode-unknown-on-range": {
+   "report": "95423fcada5ba258913232c2093ab24f8f72c0decfc82ff32e330679001d0fca",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/incomplete-producer-selected-padded-log": {
+   "report": "c0db8fe1b19c9269c2aa4b8d62d89a223fa249f72be8730d3551aa0e0fba7559",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/neg-producer-selected-certificate-log-id": {
+   "report": "49678d81099c1c462438f6a4ce0d2a69d43cb3f1e62d046965691f1077cb9489",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/neg-producer-selected-certificate-log-id-non-record-leaves": {
+   "report": "b4e1be5d450dec9ae9d827a1c24e42abffa209441847100891d943332a3a7828",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/neg-producer-selected-padded-log-tampered": {
+   "report": "1ffa2a876a11990aa3daec200c65d5c36cd3a2bcf1a3189454bec2c3afb452db",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "certificate-mode/neg-producer-selected-unsigned-checkpoint-tampered": {
+   "report": "ecbcd0680f33d28697f976b02f9e2f61961e1326a8a817b50ccf92e86fb401de",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "fragment/ascii-presentation-fragment": {
+   "report": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+   "rows": [
+    [
+     "decode",
+     true
+    ],
+    [
+     "encode",
+     true
+    ]
+   ]
+  },
+  "fragment/delete-character": {
+   "report": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+   "rows": [
+    [
+     "decode",
+     true
+    ]
+   ]
+  },
+  "fragment/empty-object": {
+   "report": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+   "rows": [
+    [
+     "decode",
+     true
+    ],
+    [
+     "encode",
+     true
+    ]
+   ]
+  },
+  "fragment/key-order": {
+   "report": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+   "rows": [
+    [
+     "decode",
+     true
+    ],
+    [
+     "encode",
+     true
+    ]
+   ]
+  },
+  "fragment/non-ascii": {
+   "report": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+   "rows": [
+    [
+     "decode",
+     true
+    ]
+   ]
+  },
+  "fragment/one-byte-tail": {
+   "report": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+   "rows": [
+    [
+     "decode",
+     true
+    ],
+    [
+     "encode",
+     true
+    ]
+   ]
+  },
+  "fragment/two-byte-tail": {
+   "report": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+   "rows": [
+    [
+     "decode",
+     true
+    ],
+    [
+     "encode",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/incomplete-unknown-leaf-type": {
+   "report": "2d6e2464b82d7664703e9b5b0e7e78765efddd16de7a08d9d6d2f0b5ecf3f252",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/incomplete-unknown-leaf-type-unsigned-checkpoint": {
+   "report": "db2588f0e309ec529f27d4ef4528d9dbc767d664c97acc521756ee06f56f30b2",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/incomplete-unknown-type-in-place-of-record": {
+   "report": "742b147dc7a32580c25b4348af6db77abe2c83609a72aff99750a47516891b80",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-non-record-leaf-element-not-object": {
+   "report": "dc1ef9a0636df8efb0c40ae3c60cf526c46eb9e508b0034cdeece3a1d116b813",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-non-record-leaves-not-array": {
+   "report": "26ada9e6e9f3a4279112bdc8fc2ea85e2305d4fd2471926028f10e18d2bcbc9d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-non-record-leaves-on-producer-selected": {
+   "report": "da7f8f5c18123db7569797ba5f71128e43d9f54c54b4a5e0f6def3842575a843",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-capsule-id-edited": {
+   "report": "324601d971211942cbf7ec589a9632614175a39274a60109a0d5cb1bf222f9f7",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-content-not-object": {
+   "report": "dae46cd2d6c6a596d6842f51e14eafde19f15c4cb6ab3a1b5b7a61467d4895fc",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-digest-only": {
+   "report": "56251a7af8469cc5e1aacef255191e467dfccba0d96494afad102c428ff5a2a5",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-envelope-left": {
+   "report": "bb8c71919c2bc3326fcc0cfe4484da277c966699dd1bd2f1f5715daf7ce9d7ae",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-epistemic-type": {
+   "report": "78d5bd455b958b5aa14336b8c7fa106ac8cd2a20721570d9ff37a40cfe7c6a03",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-extra-member": {
+   "report": "49578401e2702dabd37bc822be49f7599bbce88cc7c97ddf54819c0e0a05f5f8",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-nonce-edited": {
+   "report": "878c89f7f7350e81d09d75c80296234b3cc89380c646b4b1851110cf0fc82a6a",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-nonce-uppercase": {
+   "report": "a0701d0360bbee33c615cd2d119ad573707451563c3844df588d1ecdd2169204",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-omitted": {
+   "report": "960f01a8f7a1c5aea757fc16c151eb5b5b8c9b8a5b330081cd017a85ce0fc4a8",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-other-leaf": {
+   "report": "5780b3ec7d51c3b497ecceac40cdba9b9d13257214bac9d9bf0e10b344448c4a",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-seq-not-integer": {
+   "report": "111d0c6596bc5e3866b09e14849d7d15a875f488bdae727c76029bc533c1ecac",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-seq-on-invalid-membership": {
+   "report": "ebc8de7e6b936f8ccabc8ccca9f4dd799d420abed817ed2fe9ac8cd980810a7b",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-seq-on-record": {
+   "report": "b35a7c83c1d1f4976b2976e8f0797c9607efb578dd03b2d28c162dedea196293",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-seq-out-of-range": {
+   "report": "60b535830dbb8bed7a8d567f8ac8a9374015588b84cb25eaa40b431e86feb653",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-seq-repeated": {
+   "report": "bd879d19ce4f7bde2b66e1e21fafc3630915600d87362491d262ac8bfd9bf1d2",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-padding-swapped": {
+   "report": "d62e98f3ddc220cef98f32dadebd395d6bdebe218b22e376e94f0862691c6c68",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-unknown-type-and-mismatch": {
+   "report": "cefb1531499073155392eada24b07a11000fb84500aa492e93938865ec79cc5d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/neg-unknown-type-and-missing": {
+   "report": "798915b9af9631f1ba9db1744397a49af39dabcd53a00211e6780dd2c3f675b3",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/pos-padded-suffix": {
+   "report": "dd32067795a3e60c377a6fda5233ccf67e5b700a5fe7b0519bdd73e20807ce36",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "non-record-leaves/pos-padded-whole-log": {
+   "report": "0a506f6633a498c231786f12906aa7d20052636fa3515e04d8199364a7ab3d14",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/incomplete-bundle-checkpoint-unsigned": {
+   "report": "5923130667afd1e4ad670f3c7194598d0fc0a9aa881976993046c5d6aa3f6a9f",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-earlier-checkpoint-malformed": {
+   "report": "7df91427c5bfde2c86c834a1eda9e276a23e8d59cb5725bc0703934530673f19",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-earlier-checkpoint-not-earlier": {
+   "report": "0d26ffc6b48e2978d7fd4b6d8c432e8de32dbea9f0e6070c5e7d8f86ecd43535",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-earlier-checkpoint-other-key": {
+   "report": "cf63244461eb5ea2b18e0dc271f6dd008b20449ebfae6a428efafef734dd249e",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-earlier-checkpoint-signature-invalid": {
+   "report": "e3fc8f1b49f9ed0ab508faad0f3750ba01ca69cba51df210c9f0e10ef142a0e0",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-earlier-not-a-prefix": {
+   "report": "58829875997a9325bd65acc231ed1d70f0bbe411fe22845038bfd95bcb1bf447",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-earlier-not-an-object": {
+   "report": "af6770f87a6eb78b7ffc90164e30a351dd13892b3b0b60fb698beb207ef2018d",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-earlier-proof-sizes": {
+   "report": "b5b7aa87be233aafe54a3a7cb9efcf8fb53b2949e3f98282095c8e4ba7be356e",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-entry-index-string": {
+   "report": "f52e5533c044028b5dc855886ef870bf1bd3205f71608071f941e7a0f20659a4",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-entry-other": {
+   "report": "838642d50f6214ec09411026b681737c849a2c275aa15720ac2adce477e697ea",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-entry-proof-malformed": {
+   "report": "42224eb96e4b3229f9b699284a91545e486d6fc54d88aa6eb9e7182408c78694",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-leaf-index-boolean": {
+   "report": "e37113aea91042d969dc58d30093984694b889f206084df42c5a3b8077582512",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-leaf-index-out-of-range": {
+   "report": "3185579451bad879b538fa3b26add8806ab0bf414d3145c79107bb06c207d1ff",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-leaf-log-id": {
+   "report": "aabc4a2942dc7dba81665c145656afec3e5b63197246bd99d18099762f375730",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-leaf-salt-empty": {
+   "report": "280ade8b5dac8b6fec9061f91ec9ce20601d2c9837322638424d8a9519a2c669",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-leaf-salt-other": {
+   "report": "1cf1fcd62fe4bf4b21ce3c9e42ca0431f551a46fadc69c2e6eaf130b5b97f5e9",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-leaf-size": {
+   "report": "67db245e9bcc5a2e49eff0e444cd847649e99abe9bd478c34b00918a58cbd59f",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-leaf-size-float": {
+   "report": "ad559910d75d08e26561e61a697ec8bba413de622f19730c04d75a1c2ddeb31d",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-malformed": {
+   "report": "fbc0028f96be6d0b67ee5a39c438e3aa32fda103920ab32e51ffbbc220af4a19",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-parent-checkpoint-malformed": {
+   "report": "2fcfbe6081d262da4b5ecb7d08160f52548db7aa620a72b50aabfdb6be98ef29",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-parent-checkpoint-signature-invalid": {
+   "report": "81b0d288b115bdb606745bc1a6e6759e1a971a3b7b79391db9698d2d5f024921",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-parent-log-id-mismatch": {
+   "report": "01d04dfbe5274b1a280d2924fc09a3afac3ad4d3fdbd2f6cdea410ea76feb795",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-parent-missing": {
+   "report": "fa83e567b56527522619b99f3f7acd5758522a3a9c71ff0d02e0e396a85c55aa",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-parent-receipt-on-bundle-checkpoint": {
+   "report": "1e5e701c344164098e835dce14b37f01c960b088d9dfec7c67cac0d3b31b3d01",
+   "rows": [
+    [
+     "plw.present",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-parent-signer-differs": {
+   "report": "b362c08f0d6bcbfb7c86b0e26265c9c83ea68e6297075c1e366f9681f9210e0d",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-path-edited": {
+   "report": "a3e267bc22fea752ca65cb14c11c253164eec92c5a3d07d832e9ef79f1f6da96",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-path-too-long": {
+   "report": "cb05b672aed8a2cfd3d5bf7de7a06bb41c0a9af68b9dbac8c0ceb8728b5ab84e",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-path-uppercase": {
+   "report": "f0354b467a905dde95f0eee6dc030bc7084fc1af22c49213a9ab2e76e38dfd61",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/neg-receipt-other-checkpoint": {
+   "report": "7a45ab2555c59e40aeb8fca20b6d81891f28c904f48bab12c84a53b38a525eb1",
+   "rows": []
+  },
+  "parent-log-witness/pos-no-directory": {
+   "report": "b1eefb50c0c3c6816c2270fe4648de539cc4255aa89d0d104a07c7119d2608c0",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/pos-no-receipts": {
+   "report": "18f4488bb622d7aac810f74c70427b547dcc0fd200879f51e82206af461db1f2",
+   "rows": [
+    [
+     "plw.status",
+     true
+    ],
+    [
+     "plw.codes",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/pos-path-empty": {
+   "report": "ea414de63359750d4e156bb16dc533df1a94412001446999014c2aba05d529bb",
+   "rows": []
+  },
+  "parent-log-witness/pos-stated-extent-ignored": {
+   "report": "e6267c2664f961695cefa672914653dcb989bbbe1fc5d162300c10a50b1b5b41",
+   "rows": []
+  },
+  "parent-log-witness/pos-unwitnessed": {
+   "report": "48988ae4c13e39f8d742890ef857311bd7e2990e7b79511d9b185417907ca44c",
+   "rows": [
+    [
+     "plw.present",
+     true
+    ]
+   ]
+  },
+  "parent-log-witness/pos-witnessed-part": {
+   "report": "d9f827b7234e4c62da138d7e66a475b07e02104cccc765ee0eb6a21fcdf65d65",
+   "rows": []
+  },
+  "parent-log-witness/pos-witnessed-whole": {
+   "report": "b1eefb50c0c3c6816c2270fe4648de539cc4255aa89d0d104a07c7119d2608c0",
+   "rows": []
+  },
+  "producer-key/declared-other-signer": {
+   "report": "0f4b5260cbdcfc7fd3e6d1bbf6354d6bdb4efb65be9d14e4c70a94f63f700438",
+   "rows": [
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/declared-self-countersignature": {
+   "report": "03ebc49d90065ca67682c62ccbd0737b010d0b7e1321cc4d21b602f83d4c3bf8",
+   "rows": [
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/malformed-block-not-object": {
+   "report": "4ee193465f7793436415965b42d72edc493eb80989cbcb9623565003e28d8a8f",
+   "rows": [
+    [
+     "producer_key.non_interference",
+     true
+    ],
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/malformed-key-list": {
+   "report": "223d7ba7a9f989fc3f9280c514c4326396ac5ac2ae3510befc22792924f409af",
+   "rows": [
+    [
+     "producer_key.non_interference",
+     true
+    ],
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/malformed-missing-public-key": {
+   "report": "5c2cb51243ef9c25d442ecda174741ee3961e67f87129a4ac9b0ad73cefdadd5",
+   "rows": [
+    [
+     "producer_key.non_interference",
+     true
+    ],
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/malformed-short-hex": {
+   "report": "8e87ecad4b716684572310029f6dbc23cbdc3c6bc191880b04b1d9575084d00c",
+   "rows": [
+    [
+     "producer_key.non_interference",
+     true
+    ],
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/malformed-uppercase-hex": {
+   "report": "b2a144db16cb5e765907839c564c63acb6ab55761c379eab582b66bc39a3806b",
+   "rows": [
+    [
+     "producer_key.non_interference",
+     true
+    ],
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/strict-identity-r": {
+   "report": "bb3bead9e23470e97f16b5cb7240b215688cb79ca24e98a1d8efbaf8d777152d",
+   "rows": [
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/strict-small-order-key": {
+   "report": "bb3bead9e23470e97f16b5cb7240b215688cb79ca24e98a1d8efbaf8d777152d",
+   "rows": [
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "producer-key/undeclared-self-countersignature": {
+   "report": "6ebab57f67bcc58e38484ad2ed81b8e55dffd19f7647a692d9d70083eea7790b",
+   "rows": [
+    [
+     "bundle_digest",
+     true
+    ],
+    [
+     "declared_producer_keys",
+     true
+    ],
+    [
+     "stamp",
+     true
+    ]
+   ]
+  },
+  "report-single-record.json/neg-checkpoint-root-mismatch": {
+   "report": "c82a49bacb244e82f9e6489b1086a4c9ce6f361f0c52d8e0a8d8838059baf5ee",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     false
+    ]
+   ]
+  },
+  "report-single-record.json/neg-leaf-index-equals-seq": {
+   "report": "6b4bdd59589e21fa311f02a44f92fa791e90037db4dfd90484c4048517170476",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ]
+   ]
+  },
+  "report-single-record.json/pos-single-record-report": {
+   "report": "985121b80c6a870f79c4a30faf6b41ce024741fc278792c5dc3d44d16156ef16",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ]
+   ]
+  },
+  "strict/incomplete-no-signed-checkpoint": {
+   "report": "f6d950e5b56bd1ffdbabc4f14081cd5fbd51705254a10c65f6d4354cbe01d4c0",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/incomplete-producer-selected": {
+   "report": "9f116fa0d40ff0eb212dc36a9553dde5016cc83dbceaaf3e964a3d7c40dd1b9a",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/incomplete-unsigned-record": {
+   "report": "1c12afb563b9bfb17874b8686b77743011c4a0fb49494e698863a103135cca7d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/incomplete-witness-on-unsigned-checkpoint": {
+   "report": "e1d17c489c1232f7e94fa423862d59d8796ea15bee0d0dffc5ab6420fa03cdd6",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-checkpoint-cose-malformed": {
+   "report": "bd099896a9f1c86b793fc89f8e9bbc9aa51984408638a69838fa4c1967f13d1d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     false
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     false
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-checkpoint-cose-null": {
+   "report": "334c9266cd0ca7a61ef3619f48dc521f6a2572842dc8281b8ac810bd1812a7fa",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     false
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     false
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-checkpoint-field-differs-from-signed": {
+   "report": "cedf8205f23134d3bec6c4d13ddd5af8349bc8e48cbb1522a22f7ca5458598e8",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     false
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     false
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     false
+    ]
+   ]
+  },
+  "strict/neg-checkpoint-field-differs-in-type": {
+   "report": "5bd45ef4e46a5998ac9b24b4cebe036c6edbad27807dee9b759662f1efadbf78",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     false
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     false
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     false
+    ]
+   ]
+  },
+  "strict/neg-checkpoint-field-missing": {
+   "report": "5c03b41c4fdb72a8cd3c2da0cfa67c3934cec2ed9ba8e41371b421b372faf7ee",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-checkpoint-prev-root-null": {
+   "report": "6d774ef948652acd5640d3418e7ce9416f24ff23c31665f9137b41aa1de91e10",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     false
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     false
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     false
+    ]
+   ]
+  },
+  "strict/neg-checkpoint-signature-invalid": {
+   "report": "18cf71965b5ccb4b0257fd9b908d23de5c8631e7d155fe80892cee2858eaaeb0",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     false
+    ],
+    [
+     "interval_coverage.codes",
+     false
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     false
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-disclosure-mismatch": {
+   "report": "f4bf110009d76046f7622d081da88785c7c61004a50c602c547dfa100725fcad",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-not-an-evidence-bundle-v2": {
+   "report": "1073019c7da8f0f9187826fa8255dc80cfaef74f56ba7ffda205c7b618979499",
+   "rows": [
+    [
+     "object.rejected",
+     true
+    ]
+   ]
+  },
+  "strict/neg-producer-selected-both-log-ids": {
+   "report": "d3edb1bf7599f49d1a0c1b2410abf7d8f2a0e144993d5a0a9394d9b52148cce2",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-producer-selected-certificate-log-id": {
+   "report": "b60900cf2bd289cc3a8f9df58a91e184796a8190b77ca609044e4cfa7c40e064",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-producer-selected-certificate-log-id-null": {
+   "report": "c56254e381e7b4b93006134db63ab0009925f2e476f8fc6714e810c18dcd0790",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-producer-selected-coordinates-log-and-seq": {
+   "report": "8a662d245829d0a83943e911ec95bb42015b9399d34eab646f23abc1a5286fb7",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-producer-selected-leaf-index": {
+   "report": "dc3c2eec28ec82491e3dbe7f7ec7efb8110ce6060a99687cd7b93bf4a1212bc2",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-producer-selected-proof-invalid": {
+   "report": "bd00b0b04f527ba724bb4cb781baa01b249fba0cfcd80524182967375bca5d72",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-producer-selected-repeated-seq": {
+   "report": "26908224faedf95d1ee640102abe218a10ce94992439365131f2493ec232d683",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-producer-selected-unbound": {
+   "report": "b9cf4b33b3fdc78d57ae76df0075f7c3037191c4e93791ae51c10a1901978377",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-record-duplicate": {
+   "report": "9bf3f89fa147bffb64ff0c989fa9aa82c741fb772d982755738fe55a3efb657e",
+   "rows": [
+    [
+     "graph_closure.status",
+     false
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     false
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     false
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-record-edited": {
+   "report": "61f4c2e417a4890966f45037cc9c85bb273f1a26e7f4447f21bc5281bdd7c4c3",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-record-signature-wrong-key": {
+   "report": "1a0431e049892a39b9d88bb90ab0bf22e672c60af189cf18fffe585c79de89cd",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-unsigned-record-signature-required": {
+   "report": "1c12afb563b9bfb17874b8686b77743011c4a0fb49494e698863a103135cca7d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-alg-unsupported": {
+   "report": "2132b9fca301b0d52e0e4b0a2e0bd853a6713dbdd21c32bfc9ce7cea25bfcef0",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-attached-payload": {
+   "report": "01a97ef4a22cf7c2fd345146b9b2042e1d8cd1a1f01d03769f32ddd884a5f0c7",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-crit-absent": {
+   "report": "ae73adbfb02053a973d9997898c3b51a9f6c82a57188d06f5b0746e981a67001",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-crit-boolean": {
+   "report": "888fabf5e5160f974f132fc83fb1857aee2be3147fe3a3b366cea53e73daf506",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-crit-empty": {
+   "report": "1e83cd35f9b76780f2ccebdf1e3d08077d8f67461768df20c9585abbd3d61ab6",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-crit-not-an-array": {
+   "report": "785f76d08c7e960d7ad385d5fdd7efe4c996b93a96df97b9ad215ef657a580fa",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-crit-not-understood": {
+   "report": "e111bd0b97ce9e688059527f67e425f8bd0d30be152949861feeb8ed976e15ad",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-array-key": {
+   "report": "31c4640469f4b35a6a53b0a540f722eacfd943accf9e65b85362f7ec5e6a6450",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-bignum": {
+   "report": "0b7b2e3cf9addd3275893f508e072a083002e284364dfdb3ab5f532514c1963d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-bytes-key": {
+   "report": "c56ed48b2078a6eeb2618f7a2bf3de367ad92b4eeaf7a2b78217ee3e009df432",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-float": {
+   "report": "867e72146a3c3d52f3c35ea315fca044afdfb3fd9c449d6742d61305a3b7219d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-indefinite": {
+   "report": "73b621c0d1bfe1fa6b05a7dca552c9f82019d6c9db77fc4021659e1683cb62e2",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-integer-below-int64": {
+   "report": "17e74373118c32ca596aa6fb9e611685fae7ac67da610d73de591fe7e25e64e0",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-nan-keys": {
+   "report": "33597cec17636d3cc81c25c9726c3f177157e743e135ac103b62c5b4592e46c7",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-proof-indefinite": {
+   "report": "fcce2f16951977a7ff6eda0134077a8b75f2471184096389b4aecb21dfcec24c",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-proof-not-shortest": {
+   "report": "a612f8b656404eb5f70d4d46d2aafa1ff04bbc0ba65f21364a6924eb3f04c2c1",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-protected-tag": {
+   "report": "e7269221a41f0de456ddd0ac57acf0866703e01d2be69b3741706a82d8a86372",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-repeated-key": {
+   "report": "9f63bdce3467c949a96c677c87af4e76bb1e3f681dc0279411175679025133bb",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-simple-value": {
+   "report": "a45b90d663a00e6fe2e80ad4339d9106987df60fd7fe5a9b375624356603d8f6",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-tag": {
+   "report": "630d637d67d15d6dbf3c50adc4cfa5108ba78205d2989b1f7dc06ae0d75b2e48",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-too-deep": {
+   "report": "3069d68d55922e4fd7a50c0f347b195c88d8c8ef65f14bb5eb3d6b8e23b1545a",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-encoding-undefined": {
+   "report": "14b609556fe134f2d13213bbcb24bc9e5f119366499139676a1b221a6610faa4",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-es256-other-curve": {
+   "report": "5d0cab0e29ba8dfb1f89db0e15300e97121633e35d98eddb4eeb940825e974cb",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-key-not-a-point": {
+   "report": "fde3fb2cc6a592e17bd20ebdeb22a22543cf10d8a83b97b751540daaf79d0e98",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-other-checkpoint": {
+   "report": "926cf1c693a01fe7a066e7805108aa4f986d421c0d71f02fd91e505edeb05d8d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-small-order-key": {
+   "report": "df3bd0cbd98f8c1e4fa14bf59ea91c724c16f02bf4ab83a1b45d49dcbc7acc08",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-undefined-payload": {
+   "report": "8fcc8ce0ad9ed8ea5eba83f3f9d0e1bcdf142d08615e7fa52bb8a38cc7e56ec9",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-vds-ccf": {
+   "report": "b14c22d28629d79aa86839f0b665e38b173e7a36c19637bfd8c696842472b7d0",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-cll-wrong-key": {
+   "report": "7047e4d08dd9b74b904852611665e468dfa1f697d41c9fe503f84d40dbc6671c",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-malformed": {
+   "report": "68e5930552c6f99b9d013b4690ad9e2cdfbe7d946afc4e699614c520103e3bd9",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-malformed-member-no-row": {
+   "report": "8ceead3a5e93ca333c3a0ba1f4d563a1a63c778245805fb0caa630133c7d931e",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-malformed-members": {
+   "report": "ba911488e26db0fc4cc55d4505168da94f0892ded9822cf7c00a2866d3568590",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-malformed-shapes": {
+   "report": "bc4c8e3addca1edbc8c8bd32e8104989243d6bb1a22ec59d7c87a4ad1c5dca6a",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-registration-time-float-claim-key": {
+   "report": "3d65e6ca63532247cc70085915437b4208b53674e2417326a95dfc4308530595",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-registration-time-float-iat": {
+   "report": "e4f532e82baaea58733d895cc81e7c35c179a95509daca09faea266be94308e9",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-registration-time-wrong-key": {
+   "report": "a80cae7a21cf6f692d37a71d864e40766fb6f43dc27bb0cf83b98f684d095dc5",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-rekor-other-payload": {
+   "report": "8b53f77d32d6be61f60780a94afab2fa44fa8901d245e7fa80ee03e56800d3e2",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-rekor-other-signer": {
+   "report": "b0dff7b99e9362d37b9c378fdf3a3aae5d9e6dd72049a3fc52d3c31838704f45",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-rekor-string-integer": {
+   "report": "9c5ec4b02be7169e38144c92ce5bb5192c4a418cf6ec9fba5d3797ae2bee9f27",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-scrapi-other-statement": {
+   "report": "a5101258b2acbb727546495c1cbd0adf353101dcd893061983406cbe5c259067",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/neg-witness-stub-not-boolean": {
+   "report": "dcad9c79288806eff9f69644d6590010f39d53d1f699719cb0fad815cf6915a3",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-checkpoint-with-prior": {
+   "report": "b2fe219609ced99de0afe4ca76ceba5b1c3febea0583f7f8ec5d8759c562368d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-disclosure-matches": {
+   "report": "ee1dc8d15d9c4c728d83c765774e240ea27130585fd41e123b62deeb53ec9ce9",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-records-signed-by-the-log-key": {
+   "report": "69910606a3f0e1d0c3be1b91b6a85848cee33ddcd2d903276e192a5bce3328ca",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-signed-whole-log": {
+   "report": "92243405668efad09187a5ebfd56e1982d7daacc8d18d2c8aafbf3a9c3ce512a",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll": {
+   "report": "2ec3ce1433b638b634dad0143ebe50848e9e4708522a15bd2e884993ccff5b26",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-crit-understood": {
+   "report": "ab90e43e317d45c6f54c466a2bc87288a083accc00f25df2b19d377e263811b6",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-encoding-depth-16": {
+   "report": "7a308f8f1135a4bf607c8ea01c9e1dc065a9c0fbbece7829cb752017d5914e56",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-encoding-keys-out-of-order": {
+   "report": "2562df4ee636de75fc6b656259e5b7b21a9e9f24ac8104bba9404cf5cbd92349",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-es256": {
+   "report": "e900ad6976a6fcad0e1613b4080219969b9daf2e08c5177309c2c983f55789de",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-legacy-grade": {
+   "report": "bd86eb0975836670a14045e3d21bdfdc3804f9ab851d7f50eacb15de117197f8",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-no-directory": {
+   "report": "2ec3ce1433b638b634dad0143ebe50848e9e4708522a15bd2e884993ccff5b26",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-no-grade": {
+   "report": "978d375094b0be7ea0a89e20f7f1b79be4c1b81129412d94db5c39ac42e5ea93",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-second-key": {
+   "report": "7d3a0f18498dc9850eb5d48a1593cf477bb403ec1e47de67f36f7738cc3e87f1",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-unread-content-type": {
+   "report": "535e50a04ff91f96f2219ceaad7d172d569045509599b5cad89a8f81b29da349",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-cll-unread-kid-integer": {
+   "report": "fdc76a5a72e464ce27d15df5395be017e7afc20c84fc96cd0b023d5fac9d93ba",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-registration-time": {
+   "report": "80eef90356160319ff5c0edbe3504f9f975127b00625da37a996f04a00507059",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-registration-time-claims-not-a-map": {
+   "report": "ad6bdb1164e7e9a41f057b124580e040f9a3a272d7c4b912e11f6272047fd567",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-registration-time-no-directory": {
+   "report": "80eef90356160319ff5c0edbe3504f9f975127b00625da37a996f04a00507059",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-registration-time-not-checkpoint-time": {
+   "report": "6af59ad44324d4d3b5350b77883c78d42774c299e76cfab42c1c0d13341a8fb7",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-registration-time-out-of-range": {
+   "report": "006b114d5170e4cdab34397ca795caca6dc6fb14e85043dc16cd8170c5f19137",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-registration-time-unprotected": {
+   "report": "a4500cc72bd9154bbf9dd73d6cc436ad82dacc9f786713dc5a9f9e9bf5f4b3a6",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-rekor": {
+   "report": "96caf38141ffb731b16bac3d167de18e33f52bd00214caaf16cd78c357222229",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-rekor-row-rsa-key": {
+   "report": "ec9e65dbcdfb0b666ca40d69498afa32264a79f0986845891db6164c650347cd",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-rekor-row-unknown-key": {
+   "report": "4f6bc23dfd308394e47b0e0083d2fdf820751ecab7cb1d987b805e64fd9e07dc",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-rekor-row-without-key": {
+   "report": "b56bb78caf7e3037ab6062145316dac6eddfa39a0e5fcbbf60c76290bcf8830d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-row-binding-null": {
+   "report": "df67ab24a662e6ceaab7081c44018b259d03acbc1ee6464f0cf862b1c8f4adc3",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-row-without-keys": {
+   "report": "20ece328156ec0924468685f4fffe5425a431cbe1ef0c3d33d144abde50eda12",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-scrapi": {
+   "report": "c9353c840ee7fbfe3a94ad323038aa54c4ac415ff836079683cda35469c3542f",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-scrapi-registration-time": {
+   "report": "d1323117c971d5a22a1eef773186cf1a632dfdd37d0ed08a2b0f10b97afa9a0d",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-scrapi-unknown-grade": {
+   "report": "5bd18d365e6b603e5f87260a6db6fcf84b8cf862d2116c0880d0520fea9e3724",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-stub": {
+   "report": "48e47fa792628467eb43fb734affa3810e1150e64b529285470c5e71fd230ec3",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-three-bindings": {
+   "report": "929a240ddbf8d84f561ebae2f2223b24b344211cad2237fa7431c6847fcd2d25",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "strict/pos-witness-unlisted": {
+   "report": "ba882e718926297442ab0d8b5a0a77216ff55923b47d7ad379d5b0ed90827da3",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "record.identity_ok",
+     true
+    ],
+    [
+     "checkpoint_authenticated",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-boolean-proof-integer": {
+   "report": "1b55b7dff5b10cfd0d70d5fb67448ec7f01f3b251eef295c2ddcb3ca318deae9",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-closure-depth-unsafe": {
+   "report": "b1dd6f384bc907936875694dc795fde0bd85717ec4b6f0ec9cdab2f49bf00ed6",
+   "rows": [
+    [
+     "graph_closure.status",
+     false
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "disclosures",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-dangling-citation": {
+   "report": "c3b633061b50aa3d84c1e7a3ce331137f6f1bb88c82e99e50919f0185a1da89f",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-deleted-interior-record": {
+   "report": "e8ceccc73409d6d099bc022078b9e59202c6e175eb171d92cebfdfa8a1ad53d9",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-disclosure-mismatch-nested-match": {
+   "report": "a1fb8183ccfd4a078e3f79d1a803b3443f89b1fe895f11be093a4d64959cf8d9",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "disclosures",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-membership-proof-coordinate-mismatch": {
+   "report": "234c2594f0513762f9bfd5b755ed6839319f4a76f4f7b561a606883dc633b7d7",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-portable-proof-version-kind": {
+   "report": "a7af7d7a47007bc3322bb2c97adef883ccb4a878818f7f9a010499321f180b0c",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-producer-asserted-checkpoint": {
+   "report": "ae10f2168c1b5151fed9a681ec605aed0d737da95e6b69dcb6ca62d43450e6d5",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-replaced-interior-record": {
+   "report": "2b1507344790b7261dbf7054fcc108290b8f17fd3dd3c2a97f2e7d5a840cdb0a",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ]
+   ]
+  },
+  "vectors.json/neg-supplied-record-unbound": {
+   "report": "4806b7dd83908b9e5f9d09c4020d5c01a1edd1b92a5e51ee3a1b8082ba415949",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ]
+   ]
+  },
+  "vectors.json/pos-closure-depth-max-safe": {
+   "report": "12d3fed734ba11737358a3e4e009f5fc7bc10ad1f2f1869e056c1747b7493d33",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "disclosures",
+     true
+    ]
+   ]
+  },
+  "vectors.json/pos-declared-missing-citation": {
+   "report": "ce77ea8386a5de77871daa77759fd9abf23537600d25069ca4a98f1d720297a3",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ]
+   ]
+  },
+  "vectors.json/pos-default-completeness-values": {
+   "report": "56a784097c91d073a9c2f993273a9ccfa461975e34e53f4ef1abe95108718ea0",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ]
+   ]
+  },
+  "vectors.json/pos-valid-bundle": {
+   "report": "ae10f2168c1b5151fed9a681ec605aed0d737da95e6b69dcb6ca62d43450e6d5",
+   "rows": [
+    [
+     "graph_closure.status",
+     true
+    ],
+    [
+     "interval_coverage.status",
+     true
+    ],
+    [
+     "interval_coverage.codes",
+     true
+    ],
+    [
+     "per_record_membership.status",
+     true
+    ],
+    [
+     "per_record_membership.codes",
+     true
+    ],
+    [
+     "disclosures",
+     true
+    ]
+   ]
+  }
+ },
+ "fragment_round_trip": {
+  "bundles": 233,
+  "encoder_crashed": [],
+  "not_decoded": [],
+  "not_encoded": [],
+  "populations": {
+   "Bundle files": 14,
+   "sets": 219
+  },
+  "report_differs": [
+   "parent-log-witness/neg-leaf-size-float"
+  ],
+  "same_report": 232,
+  "same_value": 232,
+  "value_differs": [
+   "parent-log-witness/neg-leaf-size-float"
+  ],
+  "verification_crashed": []
+ },
+ "sets": {
+  "category-coverage": {
+   "agree": 174,
+   "cases": 36,
+   "disagree": [
+    {
+     "case": "neg-signature-small-order-key",
+     "expected": "FAIL",
+     "got": "PASS",
+     "what": "cc.category_coverage_signature"
+    },
+    {
+     "case": "neg-signature-identity-r",
+     "expected": "FAIL",
+     "got": "PASS",
+     "what": "cc.category_coverage_signature"
+    }
+   ],
+   "not_comparable": {
+    "verdict": 36
+   },
+   "rows": 176
+  },
+  "certificate-mode": {
+   "agree": 116,
+   "cases": 9,
+   "disagree": [],
+   "not_comparable": {
+    "claim:checkpoint": 9,
+    "claim:records": 9,
+    "claim:signatures": 9,
+    "record.signature": 62,
+    "verdict": 9,
+    "witnesses": 9
+   },
+   "rows": 116
+  },
+  "fragment": {
+   "agree": 12,
+   "cases": 7,
+   "disagree": [],
+   "not_comparable": {},
+   "rows": 12
+  },
+  "non-record-leaves": {
+   "agree": 357,
+   "cases": 26,
+   "disagree": [
+    {
+     "case": "incomplete-unknown-leaf-type-unsigned-checkpoint",
+     "expected": "withheld",
+     "got": "established",
+     "what": "interval_coverage.status"
+    }
+   ],
+   "not_comparable": {
+    "claim:checkpoint": 26,
+    "claim:records": 26,
+    "claim:signatures": 26,
+    "record.signature": 202,
+    "verdict": 26,
+    "witnesses": 26
+   },
+   "rows": 358
+  },
+  "parent-log-witness": {
+   "agree": 60,
+   "cases": 36,
+   "disagree": [],
+   "not_comparable": {
+    "plw.readme_codes": 2,
+    "plw.status (Receipt form not in -03)": 5,
+    "verdict": 36,
+    "witnesses": 1
+   },
+   "rows": 60
+  },
+  "producer-key": {
+   "agree": 35,
+   "cases": 10,
+   "disagree": [],
+   "not_comparable": {},
+   "rows": 35
+  },
+  "report-single-record.json": {
+   "agree": 14,
+   "cases": 3,
+   "disagree": [
+    {
+     "case": "neg-checkpoint-root-mismatch",
+     "expected": [],
+     "got": [
+      "membership_record_missing"
+     ],
+     "what": "per_record_membership.codes"
+    }
+   ],
+   "not_comparable": {},
+   "rows": 15
+  },
+  "strict": {
+   "agree": 839,
+   "cases": 110,
+   "disagree": [
+    {
+     "case": "incomplete-no-signed-checkpoint",
+     "expected": "withheld",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "incomplete-no-signed-checkpoint",
+     "expected": "withheld",
+     "got": "established",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-from-signed",
+     "expected": "withheld",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-from-signed",
+     "expected": [
+      "checkpoint_unverified"
+     ],
+     "got": [],
+     "what": "interval_coverage.codes"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-from-signed",
+     "expected": "withheld",
+     "got": "established",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-from-signed",
+     "expected": [
+      "checkpoint_unverified"
+     ],
+     "got": [],
+     "what": "per_record_membership.codes"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-from-signed",
+     "expected": false,
+     "got": true,
+     "what": "checkpoint_authenticated"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-in-type",
+     "expected": "withheld",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-in-type",
+     "expected": [
+      "checkpoint_unverified"
+     ],
+     "got": [],
+     "what": "interval_coverage.codes"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-in-type",
+     "expected": "withheld",
+     "got": "established",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-in-type",
+     "expected": [
+      "checkpoint_unverified"
+     ],
+     "got": [],
+     "what": "per_record_membership.codes"
+    },
+    {
+     "case": "neg-checkpoint-field-differs-in-type",
+     "expected": false,
+     "got": true,
+     "what": "checkpoint_authenticated"
+    },
+    {
+     "case": "neg-checkpoint-field-missing",
+     "expected": "withheld",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "neg-checkpoint-field-missing",
+     "expected": "withheld",
+     "got": "established",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-checkpoint-signature-invalid",
+     "expected": "fail",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "neg-checkpoint-signature-invalid",
+     "expected": [],
+     "got": [
+      "checkpoint_unverified"
+     ],
+     "what": "interval_coverage.codes"
+    },
+    {
+     "case": "neg-checkpoint-signature-invalid",
+     "expected": "fail",
+     "got": "established",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-checkpoint-signature-invalid",
+     "expected": [],
+     "got": [
+      "checkpoint_unverified"
+     ],
+     "what": "per_record_membership.codes"
+    },
+    {
+     "case": "neg-checkpoint-cose-malformed",
+     "expected": "fail",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "neg-checkpoint-cose-malformed",
+     "expected": [],
+     "got": [
+      "checkpoint_unverified"
+     ],
+     "what": "interval_coverage.codes"
+    },
+    {
+     "case": "neg-checkpoint-cose-malformed",
+     "expected": "fail",
+     "got": "established",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-checkpoint-cose-malformed",
+     "expected": [],
+     "got": [
+      "checkpoint_unverified"
+     ],
+     "what": "per_record_membership.codes"
+    },
+    {
+     "case": "neg-checkpoint-prev-root-null",
+     "expected": "withheld",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "neg-checkpoint-prev-root-null",
+     "expected": [
+      "checkpoint_unverified"
+     ],
+     "got": [],
+     "what": "interval_coverage.codes"
+    },
+    {
+     "case": "neg-checkpoint-prev-root-null",
+     "expected": "withheld",
+     "got": "established",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-checkpoint-prev-root-null",
+     "expected": [
+      "checkpoint_unverified"
+     ],
+     "got": [],
+     "what": "per_record_membership.codes"
+    },
+    {
+     "case": "neg-checkpoint-prev-root-null",
+     "expected": false,
+     "got": true,
+     "what": "checkpoint_authenticated"
+    },
+    {
+     "case": "neg-record-duplicate",
+     "expected": "fail",
+     "got": "established",
+     "what": "graph_closure.status"
+    },
+    {
+     "case": "neg-record-duplicate",
+     "expected": "pass",
+     "got": "failed",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-record-duplicate",
+     "expected": false,
+     "got": true,
+     "what": "record.identity_ok"
+    },
+    {
+     "case": "neg-checkpoint-cose-null",
+     "expected": "fail",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "neg-checkpoint-cose-null",
+     "expected": [],
+     "got": [
+      "checkpoint_unverified"
+     ],
+     "what": "interval_coverage.codes"
+    },
+    {
+     "case": "neg-checkpoint-cose-null",
+     "expected": "fail",
+     "got": "established",
+     "what": "per_record_membership.status"
+    },
+    {
+     "case": "neg-checkpoint-cose-null",
+     "expected": [],
+     "got": [
+      "checkpoint_unverified"
+     ],
+     "what": "per_record_membership.codes"
+    },
+    {
+     "case": "incomplete-witness-on-unsigned-checkpoint",
+     "expected": "withheld",
+     "got": "established",
+     "what": "interval_coverage.status"
+    },
+    {
+     "case": "incomplete-witness-on-unsigned-checkpoint",
+     "expected": "withheld",
+     "got": "established",
+     "what": "per_record_membership.status"
+    }
+   ],
+   "not_comparable": {
+    "claim:checkpoint": 98,
+    "claim:disclosures": 2,
+    "claim:records": 98,
+    "claim:signatures": 98,
+    "no bundle in case": 11,
+    "record.signature": 286,
+    "verdict": 98,
+    "witnesses": 98
+   },
+   "rows": 875
+  },
+  "vectors.json (Bundle files)": {
+   "agree": 67,
+   "cases": 14,
+   "codes_not_declared": 6,
+   "disagree": [
+    {
+     "case": "neg-closure-depth-unsafe",
+     "expected": "fail",
+     "got": "established",
+     "what": "graph_closure.status"
+    }
+   ],
+   "not_comparable": {},
+   "rows": 68
+  }
+ }
+}

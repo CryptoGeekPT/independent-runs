@@ -1,0 +1,1605 @@
+[
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 0,
+  "holds": true,
+  "probe": "control: the unchanged case",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 1,
+  "holds": true,
+  "probe": "root removed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 1,
+  "holds": true,
+  "probe": "root and completeness removed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 2,
+  "holds": true,
+  "probe": "a two-record prefix under the three-record checkpoint",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 3,
+  "holds": true,
+  "probe": "range certificate without log_id",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/incomplete-producer-selected",
+  "finding": 3,
+  "holds": true,
+  "probe": "producer-selected certificate without log_id",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 4,
+  "holds": true,
+  "probe": "control: closure_depth 2^53 - 1",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 4,
+  "holds": true,
+  "probe": "closure_depth 9007199254740992",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 4,
+  "holds": true,
+  "probe": "closure_depth 1000000000000000000000000000000",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 5,
+  "holds": true,
+  "probe": "inclusion proof without witness",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 5,
+  "holds": true,
+  "probe": "peaks_right an object",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 5,
+  "holds": true,
+  "probe": "a peak in upper case",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 5,
+  "holds": true,
+  "probe": "inclusion proof leaf_index 2.0",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 5,
+  "holds": true,
+  "probe": "range proof from_seq true",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 5,
+  "holds": true,
+  "probe": "range proof to_index 2.0",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 5,
+  "holds": true,
+  "probe": "range proof with v",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 5,
+  "holds": true,
+  "probe": "range proof with kind",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 6,
+  "holds": true,
+  "probe": "control: the unchanged case",
+  "seen": "VALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 6,
+  "holds": true,
+  "probe": "index true",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 6,
+  "holds": true,
+  "probe": "inclusion witness in upper case",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 6,
+  "holds": true,
+  "probe": "old_peaks in upper case",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 6,
+  "holds": true,
+  "probe": "a path element ending in a line feed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 6,
+  "holds": true,
+  "probe": "old_size 3.0",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 6,
+  "holds": true,
+  "probe": "parent leaf_index true",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 6,
+  "holds": true,
+  "probe": "parent entry_index true",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 7,
+  "holds": true,
+  "probe": "root an array",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 7,
+  "holds": true,
+  "probe": "records an integer",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 7,
+  "holds": true,
+  "probe": "a record member of 10^400",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 7,
+  "holds": true,
+  "probe": "checkpoint.cose of two characters and a line feed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 7,
+  "holds": true,
+  "probe": "a record capsule_id that is an array",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 7,
+  "holds": true,
+  "probe": "completeness.missing an object",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 7,
+  "holds": true,
+  "probe": "disclosures holding a non-object under a record id",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 8,
+  "holds": true,
+  "probe": "signature ending in a line feed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 8,
+  "holds": true,
+  "probe": "key_id ending in a line feed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 9,
+  "holds": true,
+  "probe": "control: signed again, kid is the key",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 9,
+  "holds": true,
+  "probe": "signed again, kid is the key, last octet of the signature changed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 9,
+  "holds": true,
+  "probe": "signed again, kid is another key",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 9,
+  "holds": true,
+  "probe": "signed again, no kid",
+  "seen": "INVALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 10,
+  "holds": true,
+  "probe": "control: signed again with an extra member 1",
+  "seen": "VALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 10,
+  "holds": true,
+  "probe": "signed again with an extra member 1.5",
+  "seen": "INVALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 10,
+  "holds": true,
+  "probe": "signed again with an extra member 2^53",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-witness-cll",
+  "finding": 11,
+  "holds": true,
+  "probe": "control: the unchanged case",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-witness-cll",
+  "finding": 11,
+  "holds": true,
+  "probe": "a second proof [1, 0, null]",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-witness-cll",
+  "finding": 11,
+  "holds": true,
+  "probe": "a first proof [null, null, null]",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-witness-rekor",
+  "finding": 12,
+  "holds": true,
+  "probe": "control: a JSON receipt of 10485760 octets",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-witness-rekor",
+  "finding": 12,
+  "holds": true,
+  "probe": "a JSON receipt of 10485761 octets",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 13,
+  "holds": true,
+  "probe": "a Bundle of 129 nested containers that carries disclosures",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 15,
+  "holds": true,
+  "probe": "an unknown selection together with a null cose",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 15,
+  "holds": true,
+  "probe": "no certificate: both claims withheld, as the plain claims are not established",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/incomplete-no-signed-checkpoint",
+  "finding": 15,
+  "holds": true,
+  "probe": "checkpoint root changed: refused as contradicting the checkpoint",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 16,
+  "holds": true,
+  "probe": "an id that is not a supplied record, with two members",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 16,
+  "holds": true,
+  "probe": "disclosures present as null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-witness-rekor",
+  "finding": 20,
+  "holds": true,
+  "probe": "control: the unchanged case",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-witness-rekor",
+  "finding": 20,
+  "holds": true,
+  "probe": "an extra outer member NaN",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-witness-rekor",
+  "finding": 20,
+  "holds": true,
+  "probe": "a second logIndex before the first",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 25,
+  "holds": true,
+  "probe": "completeness.missing null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 26,
+  "holds": true,
+  "probe": "control: a well-formed empty history",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 26,
+  "holds": true,
+  "probe": "no root, no records, and a certificate",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 26,
+  "holds": true,
+  "probe": "a root and no records",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/incomplete-producer-selected",
+  "finding": 27,
+  "holds": true,
+  "probe": "producer-selected, unsigned, no log_id in checkpoint or certificate",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 27,
+  "holds": true,
+  "probe": "unsigned, every log_id null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 27,
+  "holds": true,
+  "probe": "control: unsigned, the checkpoint states no log_id, the certificate does",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 28,
+  "holds": true,
+  "probe": "non_record_leaves null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/incomplete-producer-selected",
+  "finding": 29,
+  "holds": true,
+  "probe": "the carried root listed as missing, its proof removed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 30,
+  "holds": true,
+  "probe": "envelope alg is an array",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 30,
+  "holds": true,
+  "probe": "envelope alg is a map",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 30,
+  "holds": true,
+  "probe": "envelope alg is a tagged item",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 30,
+  "holds": true,
+  "probe": "envelope alg is the float -8.0",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 30,
+  "holds": true,
+  "probe": "envelope alg is true",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/incomplete-producer-selected",
+  "finding": 31,
+  "holds": true,
+  "probe": "a proof of size 2^65 - 1 with 64 witness hashes",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 32,
+  "holds": true,
+  "probe": "a member of 600 nested arrays",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 32,
+  "holds": true,
+  "probe": "a member name that is a lone surrogate",
+  "seen": "VALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 33,
+  "holds": true,
+  "probe": "salt that is a lone surrogate",
+  "seen": "INVALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 34,
+  "holds": true,
+  "probe": "a request of 1200 nested arrays, no request_digest",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 35,
+  "holds": true,
+  "probe": "through the fragment codec and back",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 36,
+  "holds": true,
+  "probe": "payloads_mode none with a disclosures member",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 37,
+  "holds": true,
+  "probe": "control: an exact copy of the first record",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 37,
+  "holds": true,
+  "probe": "a copy of the first record with its body changed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/neg-record-edited",
+  "finding": 38,
+  "holds": true,
+  "probe": "neg-record-edited with a copy of an unrelated record",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 39,
+  "holds": true,
+  "probe": "certificate is null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 39,
+  "holds": true,
+  "probe": "certificate is an array",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 39,
+  "holds": true,
+  "probe": "certificate is a number",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 39,
+  "holds": true,
+  "probe": "range proof with v: malformed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 39,
+  "holds": true,
+  "probe": "range proof witness changed: does not verify",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-witness-cll",
+  "finding": 46,
+  "holds": true,
+  "probe": "control: an extra well-formed proof that does not verify",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 47,
+  "holds": true,
+  "probe": "payloads_mode is null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 47,
+  "holds": true,
+  "probe": "payloads_mode is an unknown string",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 47,
+  "holds": true,
+  "probe": "payloads_mode is a number",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 47,
+  "holds": true,
+  "probe": "suppressed_fields is true",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-disclosure-matches",
+  "finding": 47,
+  "holds": true,
+  "probe": "suppressed_fields holds a number",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "disclosure_record is []",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "disclosure_record is \"ABABABABABA",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "extensions is []",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "extensions is null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "verification is true",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "countersignatures is {}",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "countersignatures is null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "disclosures is null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "control: unknown extension object with opaque contents",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "control: suppressed_fields is an empty array, verification an object",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 47,
+  "holds": true,
+  "probe": "control: selection that is not a string is an unsupported mode, not a malformed object",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "completeness removed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "completeness is an array",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "root names no record",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "root is a number",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "empty history, closure_depth -1",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "empty history, closure_depth true",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "empty history, closure_depth \"x\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "empty history, closure_depth 1.5",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 48,
+  "holds": true,
+  "probe": "control: empty history, closure_depth 0",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/incomplete-producer-selected",
+  "finding": 49,
+  "holds": true,
+  "probe": "producer-selected, unsigned, the checkpoint states no log_id",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/incomplete-producer-selected",
+  "finding": 49,
+  "holds": true,
+  "probe": "control: producer-selected, unsigned, the checkpoint states its log_id",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "non-record-leaves/pos-padded-suffix",
+  "finding": 50,
+  "holds": true,
+  "probe": "control: a record at a position outside the interval",
+  "seen": "INVALID"
+ },
+ {
+  "case": "non-record-leaves/pos-padded-suffix",
+  "finding": 50,
+  "holds": true,
+  "probe": "the same record, also listed as missing",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 50,
+  "holds": true,
+  "probe": "every record and proof intact, the first record listed as missing",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 51,
+  "holds": true,
+  "probe": "an undefined certificate member 10^400",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 52,
+  "holds": true,
+  "probe": "a one-record range ending at 2^63, 63 witness hashes",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 52,
+  "holds": true,
+  "probe": "a one-record range ending at 2^64, 64 witness hashes",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 52,
+  "holds": true,
+  "probe": "a one-record range ending at 2^512, 512 witness hashes",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 52,
+  "holds": true,
+  "probe": "a one-record range ending at 2^1024, 1024 witness hashes",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "control: the checkpoint signed again, statement unchanged",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency witness is a map with the text key \"0\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency witness is a map with the integer key 0",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency witness is an array holding an empty text string",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency witness is an array holding a 31-octet string",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency witness is a text string",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency witness is null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency witness is an empty array",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency_proof witness removed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency_proof old_peaks is not the earlier accumulator",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency_proof old_peaks is a text string",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "control: consistency_proof with old_peaks removed and an unknown member added",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "consistency_proof new_peaks is a map",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "control: signed timestamp 2026-12-01T00:00:00Z",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "control: signed timestamp 2026-12-01T00:00:00.25+01:00",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "control: signed timestamp 2016-12-31t23:59:60z",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"t\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"2026-12-01\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"2026-12-01 00:00:00Z\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"2026-12-01T00:00:00\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"2026-02-30T00:00:00Z\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"2026-12-01T24:00:00Z\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"2026-12-01T00:00:00+24:00\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "signed timestamp \"2026-12-01T00:00:00Z\\n\"",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "unsigned checkpoint, timestamp \"\"",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 54,
+  "holds": true,
+  "probe": "control: unsigned checkpoint, timestamp unchanged",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 56,
+  "holds": true,
+  "probe": "range certificate, log_id null: malformed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 56,
+  "holds": true,
+  "probe": "range certificate, range_root null: malformed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 56,
+  "holds": true,
+  "probe": "range certificate, range_root in upper case: malformed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 56,
+  "holds": true,
+  "probe": "range certificate, proof size 0 and a number in the witness: malformed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 56,
+  "holds": true,
+  "probe": "range certificate, a number in the witness: malformed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 56,
+  "holds": true,
+  "probe": "range certificate, from_index true: malformed",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 56,
+  "holds": true,
+  "probe": "range certificate, proof size 0: does not verify",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 56,
+  "holds": true,
+  "probe": "range certificate that verifies, another root in an unsigned checkpoint: contradicts",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/incomplete-producer-selected",
+  "finding": 56,
+  "holds": true,
+  "probe": "producer-selected, certificate omitted",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/incomplete-producer-selected",
+  "finding": 56,
+  "holds": true,
+  "probe": "producer-selected, certificate null",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/neg-record-edited",
+  "finding": 57,
+  "holds": true,
+  "probe": "neg-record-edited with the edited root repeated",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 57,
+  "holds": true,
+  "probe": "an edited copy of the root before the original",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/neg-record-duplicate",
+  "finding": 57,
+  "holds": true,
+  "probe": "control: neg-record-duplicate unchanged",
+  "seen": "INVALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 62,
+  "holds": true,
+  "probe": "control: the assignment of the case",
+  "seen": "VALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 62,
+  "holds": true,
+  "probe": "every assigned category is an array",
+  "seen": "VALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 62,
+  "holds": true,
+  "probe": "every assigned category is a number",
+  "seen": "VALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 62,
+  "holds": true,
+  "probe": "the assignment is an array",
+  "seen": "VALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 62,
+  "holds": true,
+  "probe": "a category set given as a number",
+  "seen": "VALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 62,
+  "holds": true,
+  "probe": "the category sets given as an array",
+  "seen": "VALID"
+ },
+ {
+  "case": "category-coverage/pos-all-six-statuses",
+  "finding": 62,
+  "holds": true,
+  "probe": "the category request given as a number",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 63,
+  "holds": true,
+  "probe": "impossible or unlisted leap second 2026-03-15T12:34:60Z",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 63,
+  "holds": true,
+  "probe": "impossible or unlisted leap second 2026-12-01T23:59:60-23:59",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 63,
+  "holds": true,
+  "probe": "impossible or unlisted leap second 2028-02-29t23:59:60z",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 63,
+  "holds": true,
+  "probe": "offset leap second 2017-01-01T00:59:60.5+01:00",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 63,
+  "holds": true,
+  "probe": "offset leap second 2016-12-31T18:29:60-05:30",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 64,
+  "holds": true,
+  "probe": "bad claim 1 = 'x'",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 64,
+  "holds": true,
+  "probe": "bad claim cadence = False",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 64,
+  "holds": true,
+  "probe": "bad claim cadence = -1",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 64,
+  "holds": true,
+  "probe": "bad claim cadence = []",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 64,
+  "holds": true,
+  "probe": "bad claim cadence = '3'",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 64,
+  "holds": true,
+  "probe": "bad claim leaf_count = True",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 64,
+  "holds": true,
+  "probe": "unsigned counts and an unknown text claim",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 65,
+  "holds": true,
+  "probe": "control: deterministic statement, concatenated peaks",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 64,
+  "holds": true,
+  "probe": "signed statement, float",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 65,
+  "holds": true,
+  "probe": "signed statement, order",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 65,
+  "holds": true,
+  "probe": "signed statement, long",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 66,
+  "holds": true,
+  "probe": "non-object extension block 1",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 66,
+  "holds": true,
+  "probe": "non-object extension block [1, 'a', None]",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 66,
+  "holds": true,
+  "probe": "non-object extension block None",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 67,
+  "holds": true,
+  "probe": "non-object countersignature 1",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 67,
+  "holds": true,
+  "probe": "non-object countersignature None",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 68,
+  "holds": true,
+  "probe": "unidentified records [None]",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 68,
+  "holds": true,
+  "probe": "unidentified records [{}, {}]",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 68,
+  "holds": true,
+  "probe": "unidentified records [1, 2]",
+  "seen": "INVALID"
+ },
+ {
+  "case": "non-record-leaves/pos-padded-suffix",
+  "finding": 69,
+  "holds": true,
+  "probe": "extra record listed, every position already covered",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 70,
+  "holds": true,
+  "probe": "digest available, undefined certificate member",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 73,
+  "holds": true,
+  "probe": "malformed signature flag 'false'",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 73,
+  "holds": true,
+  "probe": "malformed signature flag [False]",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 73,
+  "holds": true,
+  "probe": "malformed signature flag {'enabled': True}",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 74,
+  "holds": true,
+  "probe": "range coordinates omit log_id",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 74,
+  "holds": true,
+  "probe": "range coordinates explicitly give null log_id",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 79,
+  "holds": true,
+  "probe": "earlier subject changed = False",
+  "seen": "INVALID"
+ },
+ {
+  "case": "parent-log-witness/pos-witnessed-part",
+  "finding": 79,
+  "holds": true,
+  "probe": "earlier subject changed = True",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 81,
+  "holds": true,
+  "probe": "malformed declaration on a complete Bundle: None",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 81,
+  "holds": true,
+  "probe": "malformed declaration on a complete Bundle: 1",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 81,
+  "holds": true,
+  "probe": "malformed declaration on a complete Bundle: True",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 81,
+  "holds": true,
+  "probe": "malformed declaration on a complete Bundle: []",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 81,
+  "holds": true,
+  "probe": "malformed declaration on a complete Bundle: 'abababababababababababababababababababababababababababababababab'",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 81,
+  "holds": true,
+  "probe": "malformed declaration on a complete Bundle: {}",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 81,
+  "holds": true,
+  "probe": "malformed declaration on a complete Bundle: {'public_key': 5}",
+  "seen": "VALID"
+ },
+ {
+  "case": "producer-key/malformed-block-not-object",
+  "finding": 81,
+  "holds": true,
+  "probe": "published declaration is a bare key",
+  "seen": "INCOMPLETE"
+ },
+ {
+  "case": "parent-log-witness/neg-malformed",
+  "finding": 86,
+  "holds": true,
+  "probe": "parent extension failure belongs to the witness check",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 87,
+  "holds": true,
+  "probe": "wrong option type: candidate_keys",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 87,
+  "holds": true,
+  "probe": "wrong option type: witness_directory",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 87,
+  "holds": true,
+  "probe": "wrong option type: category_sets",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 87,
+  "holds": true,
+  "probe": "wrong option type: record_categories",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 87,
+  "holds": true,
+  "probe": "wrong option type: category_request",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 87,
+  "holds": true,
+  "probe": "wrong option type: mldsa_verify",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 85,
+  "holds": true,
+  "probe": "nonpreferred bignum 2, length 1",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 85,
+  "holds": true,
+  "probe": "nonpreferred bignum 2, length 10",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 85,
+  "holds": true,
+  "probe": "minimal bignum 2 beyond the basic integer range",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 85,
+  "holds": true,
+  "probe": "nonpreferred bignum 3, length 1",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 85,
+  "holds": true,
+  "probe": "nonpreferred bignum 3, length 10",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 85,
+  "holds": true,
+  "probe": "minimal bignum 3 beyond the basic integer range",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "concatenated commitments with encoded proof",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-checkpoint-with-prior",
+  "finding": 53,
+  "holds": true,
+  "probe": "concatenated commitments with map proof",
+  "seen": "INVALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 53,
+  "holds": true,
+  "probe": "no growth with identical bytes",
+  "seen": "VALID"
+ },
+ {
+  "case": "strict/pos-signed-whole-log",
+  "finding": 53,
+  "holds": true,
+  "probe": "no growth with different bytes encoding the same peaks",
+  "seen": "INVALID"
+ },
+ {
+  "case": "record alone",
+  "finding": 13,
+  "holds": true,
+  "probe": "an unsigned record of 128 containers",
+  "seen": "unclaimed"
+ },
+ {
+  "case": "record alone",
+  "finding": 13,
+  "holds": true,
+  "probe": "an unsigned record of 129 containers",
+  "seen": "invalid"
+ },
+ {
+  "case": "record alone",
+  "finding": 13,
+  "holds": true,
+  "probe": "control: a signed record",
+  "seen": "authored"
+ },
+ {
+  "case": "record alone",
+  "finding": 13,
+  "holds": true,
+  "probe": "a signed record whose capsule_id holds 128 more containers",
+  "seen": "invalid"
+ }
+]

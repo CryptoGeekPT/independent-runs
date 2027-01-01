@@ -1,0 +1,17 @@
+report-single-record.json    cases    3  comparisons    15  equal    14  different    1
+fragment                     cases    7  comparisons    12  equal    12  different    0
+producer-key                 cases   10  comparisons    35  equal    35  different    0
+certificate-mode             cases    9  comparisons   116  equal   116  different    0
+non-record-leaves            cases   26  comparisons   358  equal   357  different    1
+category-coverage            cases   36  comparisons   176  equal   174  different    2
+parent-log-witness           cases   36  comparisons    60  equal    60  different    0
+strict                       cases  110  comparisons   875  equal   839  different   36
+vectors.json (Bundle files)  cases   14  comparisons    68  equal    67  different    1
+own line: neg-closure-depth-unsafe: 1 comparison(s) differ; -03 states no safe-integer bound on closure_depth
+          finding codes not compared because the expectation declares none: 6
+fragment round trip: Bundles 233 (sets 219, Bundle files 14)
+          encoding: no JCS form 0, crashed 0   decoding: failed 0
+          value: same 232, different 1   verification: crashed 0   report: same 232, different 1
+          value not the same after the codec: parent-log-witness/neg-leaf-size-float
+          report not the same after the codec: parent-log-witness/neg-leaf-size-float
+exit status 0
