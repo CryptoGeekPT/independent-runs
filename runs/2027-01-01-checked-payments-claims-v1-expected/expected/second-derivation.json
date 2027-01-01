@@ -1,0 +1,81 @@
+{
+  "scope": "A second derivation of the same 130 cases was frozen before the derivation preserved in predictions.json. The two sets of results were then compared field by field.",
+  "coverage": "The comparison is recorded here. Only differences in primary results and additional undecided cases are listed individually.",
+  "cases_compared": 130,
+  "calculated_values": {
+    "groups": ["D", "S", "J"],
+    "matches": 41,
+    "differences": 0,
+    "finding": "The same calculated values were obtained in all digest, signature hash and record cases."
+  },
+  "primary_results": {
+    "matched": 128,
+    "differed": 2,
+    "differences": [
+      {
+        "id": "V15",
+        "predictions": {
+          "decision": "refuse",
+          "failed_checks": ["order_says_what_is_bought"]
+        },
+        "second": {
+          "decision": "refuse",
+          "failed_checks": null
+        },
+        "finding": "Refusal was predicted in both derivations. No failed check was named in the second derivation. Null is used for an unspecified attribution."
+      },
+      {
+        "id": "I03",
+        "predictions": {"follows": false},
+        "second": {"follows": true},
+        "after_comparison": {"follows": false},
+        "finding": "The three transitions were initially treated as exhaustive in the second derivation. After comparison, the reading in predictions.json was adopted. An exhaustive transition rule is not established by the listed claims. The original difference has been retained."
+      }
+    ]
+  },
+  "additional_undecided": [
+    {
+      "id": "J07",
+      "preferred": {"fits": false},
+      "basis": "L67",
+      "reason": "Numbers are excluded from the record format.",
+      "alternative": "No implementation response to an out-of-format number is specified."
+    },
+    {
+      "id": "J11",
+      "preferred": {"fits": false},
+      "basis": "L67",
+      "reason": "Null is excluded from the allowed record types.",
+      "alternative": "No implementation response to an out-of-format null is specified."
+    },
+    {
+      "id": "H07",
+      "preferred": {"result": "success"},
+      "basis": "C9 L52",
+      "reason": "Four reasons for refusal are listed in C9. Zero purpose is omitted and the list is not declared exhaustive.",
+      "alternative": "The call could be reverted with BadInput for a zero purpose."
+    },
+    {
+      "id": "H08",
+      "preferred": {"result": "success"},
+      "basis": "C9 L52, C12 L58",
+      "reason": "A payment to the payer is refused at review under C12. No such restriction is stated for hold in C9.",
+      "alternative": "The call could be reverted with BadInput when the payer is the recipient."
+    },
+    {
+      "id": "V11",
+      "preferred": {"decision": "refuse", "failed_checks": ["order_says_what_is_bought"]},
+      "basis": "C12-13 L58-60, L118",
+      "reason": "The missing buy member was assigned to the purchase description check.",
+      "alternative": "The entire order could be refused without a failed check being named."
+    },
+    {
+      "id": "V13",
+      "preferred": {"decision": "refuse", "failed_checks": ["criteria_are_stated"]},
+      "basis": "C12-13 L58-60, L118",
+      "reason": "The missing criteria member was assigned to the criteria check.",
+      "alternative": "The entire order could be refused without a failed check being named."
+    }
+  ],
+  "status_rule": "A case was marked decided only if it was decided in both derivations and the primary results agreed. The six additional cases were marked undecided only in the second derivation. The same preferred results were recorded for all six."
+}

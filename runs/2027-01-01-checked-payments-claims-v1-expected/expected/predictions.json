@@ -1,0 +1,1438 @@
+[
+  {
+    "id": "D01",
+    "approvalDigest": "0x72a390da6e1abc72059f725fa7532e040d9510d4546cb5c787a5c111cb19e562",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L17-21, L95-111"
+  },
+  {
+    "id": "D02",
+    "approvalDigest": "0x0a1aa3cee5084c8e51425e25b002d125cf2640e6ba35a1212e15d3a488b73a96",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L98"
+  },
+  {
+    "id": "D03",
+    "approvalDigest": "0xb3a7b11007e046325ad7e92d578d61eb4aa7b1f876833a74ead56ec0580630f7",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L99"
+  },
+  {
+    "id": "D04",
+    "approvalDigest": "0x7b39c10e120909d92f39193ef4b12058bf212f6a9bd833ad0156b33687b8ffbb",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L100"
+  },
+  {
+    "id": "D05",
+    "approvalDigest": "0x42d6b855f72ca4b4a958887ce545fc2d9592ab0c3699d65183f2f9af378cf890",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L101-102"
+  },
+  {
+    "id": "D06",
+    "approvalDigest": "0x7e18f5948114ca330204e7c93f3d8b44c22ca074faca443ea5573c720822b88c",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L103"
+  },
+  {
+    "id": "D07",
+    "approvalDigest": "0x00cd9779d9b849b8cdc898b1c1225f8a282258e7cc87a2fb2962011a48f7ae60",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19-21, L104"
+  },
+  {
+    "id": "D08",
+    "approvalDigest": "0xef0378c77cfb015b9f3c7a3713a5e02d71af07db5774726a7a30146ab6d4a019",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19-21, L105"
+  },
+  {
+    "id": "D09",
+    "approvalDigest": "0x0dbf85e721032501b898a4f8bc7c94aaf2a466a199a65207409987faaf7aafa9",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L106"
+  },
+  {
+    "id": "D10",
+    "approvalDigest": "0x4fbf4fa858d4523e10adf5a2b9321ec8a6d070fe644b6ac01edd80f34fd4221b",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L107, L121"
+  },
+  {
+    "id": "D11",
+    "approvalDigest": "0xe4e7afc36f7cbc895b121d8e7e45653772ed9cf15ac7f1de16b371ba7cf68b74",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L11-15, L19, L100-106"
+  },
+  {
+    "id": "D12",
+    "approvalDigest": "0x76d37ab855f298f8110b1270896ee9e73d71a6c949daad180cd4ec7a594b8d4f",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L97-107"
+  },
+  {
+    "id": "D13",
+    "approvalDigest": "0x72a390da6e1abc72059f725fa7532e040d9510d4546cb5c787a5c111cb19e562",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L19, L99-102"
+  },
+  {
+    "id": "S01",
+    "signature": "hold(address,bytes32,bytes32,uint64)",
+    "selector": "0xa3736e85",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Functions L11"
+  },
+  {
+    "id": "S02",
+    "signature": "approvalDigest(uint256,bytes32)",
+    "selector": "0x431dc653",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Functions L12"
+  },
+  {
+    "id": "S03",
+    "signature": "release(uint256,bytes32,bytes,bytes)",
+    "selector": "0x8b4ea6c6",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Functions L13"
+  },
+  {
+    "id": "S04",
+    "signature": "refund(uint256)",
+    "selector": "0x278ecde1",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Functions L14"
+  },
+  {
+    "id": "S05",
+    "signature": "payments(uint256)",
+    "selector": "0x87d81789",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Functions L15"
+  },
+  {
+    "id": "S06",
+    "signature": "Held(uint256,address,address,uint256,bytes32,bytes32,uint64)",
+    "topic": "0xcca80785d6b4e0f5f522867b06d2fa28e94840ee24b3c41ef472fc1af26e777c",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Events L25"
+  },
+  {
+    "id": "S07",
+    "signature": "Paid(uint256,bytes32)",
+    "topic": "0x639640d80e13a4a583a2a46f45b4c0eb3bead3aedaae97b64bb90605e83d5976",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Events L26"
+  },
+  {
+    "id": "S08",
+    "signature": "Refunded(uint256)",
+    "topic": "0x3d2a04f53164bedf9a8a46353305d6b2d2261410406df3b41f99ce6489dc003c",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Events L27"
+  },
+  {
+    "id": "S09",
+    "signature": "BadInput()",
+    "selector": "0x2bb9acf7",
+    "assumption": "No arguments.",
+    "undecided": true,
+    "alternative": {
+      "reading": "C9 L52 gives no parameter types. Arguments would leave the selector open."
+    },
+    "basis": "C9 L52"
+  },
+  {
+    "id": "S10",
+    "signature": "BadSignature()",
+    "selector": "0x5cd5d233",
+    "assumption": "No arguments.",
+    "undecided": true,
+    "alternative": {
+      "reading": "C2 L45 gives no parameter types. Arguments would leave the selector open."
+    },
+    "basis": "C2 L45"
+  },
+  {
+    "id": "S11",
+    "signature": "WrongReviewer()",
+    "selector": "0x023fd95d",
+    "assumption": "No arguments.",
+    "undecided": true,
+    "alternative": {
+      "reading": "C3 L46 gives no parameter types. Arguments would leave the selector open."
+    },
+    "basis": "C3 L46"
+  },
+  {
+    "id": "S12",
+    "signature": "NotHeld()",
+    "selector": "0x845eadf1",
+    "assumption": "No arguments.",
+    "undecided": true,
+    "alternative": {
+      "reading": "C4 L47 gives no parameter types. Arguments would leave the selector open."
+    },
+    "basis": "C4 L47"
+  },
+  {
+    "id": "S13",
+    "signature": "TooLate()",
+    "selector": "0xecdd1c29",
+    "assumption": "No arguments.",
+    "undecided": true,
+    "alternative": {
+      "reading": "L36 and C6 L49 give no parameter types. Arguments would leave the selector open."
+    },
+    "basis": "C6 L49, Time L36"
+  },
+  {
+    "id": "S14",
+    "signature": "TooEarly()",
+    "selector": "0x085de625",
+    "assumption": "No arguments.",
+    "undecided": true,
+    "alternative": {
+      "reading": "L37 and C7 L50 give no parameter types. Arguments would leave the selector open."
+    },
+    "basis": "C7 L50, Time L37"
+  },
+  {
+    "id": "S15",
+    "signature": "NotPayer()",
+    "selector": "0x1435e357",
+    "assumption": "No arguments.",
+    "undecided": true,
+    "alternative": {
+      "reading": "C7 L50 gives no parameter types. Arguments would leave the selector open."
+    },
+    "basis": "C7 L50"
+  },
+  {
+    "id": "S16",
+    "signature": "TransferFailed()",
+    "selector": "0x90b8ec18",
+    "assumption": "No arguments.",
+    "undecided": true,
+    "alternative": {
+      "reading": "C10 L53 gives no parameter types. Arguments would leave the selector open."
+    },
+    "basis": "C10 L53"
+  },
+  {
+    "id": "J01",
+    "fits": true,
+    "canonical_length": 1144,
+    "verdict": "0x723f7d296c6300c8520ee40cbf75ca2a693714fad7526ff4e4331843caab5f5f",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365723f7d296c6300c8520ee40cbf75ca2a693714fad7526ff4e4331843caab5f5f",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L65-67, L115-125"
+  },
+  {
+    "id": "J02",
+    "fits": true,
+    "canonical_length": 1144,
+    "verdict": "0x723f7d296c6300c8520ee40cbf75ca2a693714fad7526ff4e4331843caab5f5f",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365723f7d296c6300c8520ee40cbf75ca2a693714fad7526ff4e4331843caab5f5f",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L67, L118"
+  },
+  {
+    "id": "J03",
+    "fits": true,
+    "canonical_length": 52,
+    "verdict": "0xf139fd1e1fa65ddcd073a051d8d8e47be55335e1d60d22f2de496fb6710db25f",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365f139fd1e1fa65ddcd073a051d8d8e47be55335e1d60d22f2de496fb6710db25f",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L67"
+  },
+  {
+    "id": "J04",
+    "fits": true,
+    "canonical_length": 52,
+    "verdict": "0xf139fd1e1fa65ddcd073a051d8d8e47be55335e1d60d22f2de496fb6710db25f",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365f139fd1e1fa65ddcd073a051d8d8e47be55335e1d60d22f2de496fb6710db25f",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L67"
+  },
+  {
+    "id": "J05",
+    "fits": true,
+    "canonical_length": 26,
+    "verdict": "0x7b62166e0f1beb66436fb40f7c1aa59e0a02a49735ca8b773e228e1984640eae",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e7265667573657b62166e0f1beb66436fb40f7c1aa59e0a02a49735ca8b773e228e1984640eae",
+    "undecided": true,
+    "alternative": {
+      "reading": "L67 fixes non-ASCII handling but leaves ASCII escape spelling open. Hex escapes for both characters also preserve the value.",
+      "fits": true,
+      "canonical_json": "{\"s\":\"say \\u0022no\\u0022 to a\\u005cb\"}",
+      "canonical_length": 38,
+      "verdict": "0xf2c76899bcbabc1ea52c71109c43d173255bfcf3f427661d08c6cf91afbfaa66",
+      "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365f2c76899bcbabc1ea52c71109c43d173255bfcf3f427661d08c6cf91afbfaa66"
+    },
+    "basis": "L67"
+  },
+  {
+    "id": "J06",
+    "fits": true,
+    "canonical_length": 40,
+    "verdict": "0xa5bdb207da072b6cc056ad73b22d08bfa0633898fd4056eb8f64fa6617d94467",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365a5bdb207da072b6cc056ad73b22d08bfa0633898fd4056eb8f64fa6617d94467",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L67"
+  },
+  {
+    "id": "J07",
+    "fits": false,
+    "canonical_length": null,
+    "verdict": null,
+    "refusal_message": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L67"
+  },
+  {
+    "id": "J08",
+    "fits": true,
+    "canonical_length": 20,
+    "verdict": "0xd49c2256ea04fe3afc20801818325444b17d94a2239e64aae0ce5067da716fe3",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365d49c2256ea04fe3afc20801818325444b17d94a2239e64aae0ce5067da716fe3",
+    "undecided": true,
+    "alternative": {
+      "reading": "L67 excludes a final newline but gives no escape table. A Unicode escape for the embedded line feed also fits.",
+      "fits": true,
+      "canonical_json": "{\"s\":\"line1\\u000aline2\"}",
+      "canonical_length": 24,
+      "verdict": "0x88b53e47d2a51da009cd608d3afac4f9dc11c3d39c2929c81a7d6df4efc68ef2",
+      "refusal_message": "0x436865636b65645061796d656e74732e76312e72656675736588b53e47d2a51da009cd608d3afac4f9dc11c3d39c2929c81a7d6df4efc68ef2"
+    },
+    "basis": "L67"
+  },
+  {
+    "id": "J09",
+    "fits": true,
+    "canonical_length": 11,
+    "verdict": "0x9c264114e98db725a30993f561fc16c317f85758d9919128ca9102281570bd83",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e7265667573659c264114e98db725a30993f561fc16c317f85758d9919128ca9102281570bd83",
+    "undecided": true,
+    "alternative": {
+      "reading": "L67 does not require minimal escaping. Escaping the slash also preserves the string.",
+      "fits": true,
+      "canonical_json": "{\"s\":\"a\\/b\"}",
+      "canonical_length": 12,
+      "verdict": "0xd7d6642e501cbe48194c93cad6d9be049d948f2ee637ce989314fd0bb6d56d57",
+      "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365d7d6642e501cbe48194c93cad6d9be049d948f2ee637ce989314fd0bb6d56d57"
+    },
+    "basis": "L67"
+  },
+  {
+    "id": "J10",
+    "fits": true,
+    "canonical_length": 19,
+    "verdict": "0xfef07367c3605912191cb3e22f7f71db10f795a1f76178cc6585ebb7d15fe85c",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365fef07367c3605912191cb3e22f7f71db10f795a1f76178cc6585ebb7d15fe85c",
+    "undecided": true,
+    "alternative": {
+      "reading": "L67 says names are sorted without defining collation. Case-insensitive sorting puts a before B.",
+      "fits": true,
+      "canonical_json": "{\"a\":true,\"B\":true}",
+      "canonical_length": 19,
+      "verdict": "0xc14e34b49faed09bd45448a419a212c86421985972e90a3215c5735532985d40",
+      "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365c14e34b49faed09bd45448a419a212c86421985972e90a3215c5735532985d40"
+    },
+    "basis": "L67"
+  },
+  {
+    "id": "J11",
+    "fits": false,
+    "canonical_length": null,
+    "verdict": null,
+    "refusal_message": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L67"
+  },
+  {
+    "id": "J12",
+    "fits": true,
+    "canonical_length": 2,
+    "verdict": "0x44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e72656675736544136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L65-67"
+  },
+  {
+    "id": "H01",
+    "result": "success",
+    "error": null,
+    "event": "Held",
+    "state_after": "held",
+    "money_to": "contract",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9, L11, L35, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H02",
+    "result": "revert",
+    "error": "BadInput",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9 L52, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H03",
+    "result": "revert",
+    "error": "BadInput",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9 L52, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H04",
+    "result": "revert",
+    "error": "BadInput",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9 L52, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H05",
+    "result": "revert",
+    "error": "BadInput",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9, Time L35, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H06",
+    "result": "revert",
+    "error": "BadInput",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9 L52, L35, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H07",
+    "result": "success",
+    "error": null,
+    "event": "Held",
+    "state_after": "held",
+    "money_to": "contract",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9 L52, L11, L21, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H08",
+    "result": "success",
+    "error": null,
+    "event": "Held",
+    "state_after": "held",
+    "money_to": "contract",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9 L52, C12 L58, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H09",
+    "result": "success",
+    "error": null,
+    "event": "Held",
+    "state_after": "held",
+    "money_to": "contract",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L11, L35, C9, Functions L15, Events L23-27"
+  },
+  {
+    "id": "H10",
+    "result": "revert",
+    "error": "BadInput",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C9 L52, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L01",
+    "result": "success",
+    "error": null,
+    "event": "Paid",
+    "state_after": "paid",
+    "money_to": "recipient",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C1, C5-6, L36, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L02",
+    "result": "success",
+    "error": null,
+    "event": "Paid",
+    "state_after": "paid",
+    "money_to": "recipient",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C1, C5-6, L36, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L03",
+    "result": "revert",
+    "error": "TooLate",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C6, L31, L36, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L04",
+    "result": "success",
+    "error": null,
+    "event": "Paid",
+    "state_after": "paid",
+    "money_to": "recipient",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C1, C5-6, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L05",
+    "result": "success",
+    "error": null,
+    "event": "Paid",
+    "state_after": "paid",
+    "money_to": "recipient",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C1, C5-6, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L06",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L07",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L08",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L09",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L10",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L11",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L12",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L13",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L14",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L15",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C2 L45, L19, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L16",
+    "result": "revert",
+    "error": "WrongReviewer",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C1, C3 L46, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L17",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C1 names no error and C2 lists changed fields. C3 L46 could suggest WrongReviewer if applied to the signer instead of the supplied key."
+    },
+    "basis": "C1-2 L44-45, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L18",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C1 gives no error for corruption and C2 covers changed fields only. The error name is open."
+    },
+    "basis": "C1-2 L44-45, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L19",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C1 requires the exact message but names no error. C2 L45 does not list a change of encoding."
+    },
+    "basis": "C1-2, L17-19, L109-111, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L20",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L7 and C1 give no error for context. C2 L45 addresses changed fields only."
+    },
+    "basis": "L7, C1-2, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L21",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L7 and C1 give no mode error. C2 L45 addresses changed fields only."
+    },
+    "basis": "L7, C1-2, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L22",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C13 denies release without naming an error. C2 L45 does not cover refusal framing."
+    },
+    "basis": "C1-2, C13 L60, L73-74, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L23",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L7 fixes 3309 bytes but assigns no length error. A separate input error is possible. C9 names BadInput only for hold."
+    },
+    "basis": "L7, C1-2, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L24",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L7 and C1 leave the length error unnamed. C9 gives no release-specific BadInput rule."
+    },
+    "basis": "L7, C1-2, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L25",
+    "result": "revert",
+    "error": "BadSignature",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L7 and C1 leave the length error unnamed. C9 gives no release-specific BadInput rule."
+    },
+    "basis": "L7, C1-2, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L26",
+    "result": "revert",
+    "error": "WrongReviewer",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L7 requires 1952 bytes. A malformed input need not count as another public key under C3. C1 leaves a format error unnamed."
+    },
+    "basis": "L7, L21, C1, C3, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L27",
+    "result": "revert",
+    "error": "WrongReviewer",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L7 requires 1952 bytes. No key may fall outside C3. C1 leaves a format error unnamed."
+    },
+    "basis": "L7, L21, C1, C3, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L28",
+    "result": "revert",
+    "error": "WrongReviewer",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L7 requires 1952 bytes. C3 need not include malformed keys. C1 leaves a format error unnamed."
+    },
+    "basis": "L7, L21, C1, C3, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L29",
+    "result": "success",
+    "error": null,
+    "event": "Paid",
+    "state_after": "paid",
+    "money_to": "recipient",
+    "undecided": false,
+    "alternative": null,
+    "basis": "L7, C1, C5-6, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L30",
+    "result": "revert",
+    "error": "NotHeld",
+    "event": null,
+    "state_after": "paid",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C4 L47, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L31",
+    "result": "revert",
+    "error": "NotHeld",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C4 L47 names only a second release. L15 defines none without specifying a missing-id error."
+    },
+    "basis": "L15, L40, C1, C4, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L32",
+    "result": "revert",
+    "error": "NotHeld",
+    "event": null,
+    "state_after": "refunded",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "Time L36 and C6 support TooLate first. C8 itself gives no error after refund."
+    },
+    "basis": "C4, C8 L51, L40, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L33",
+    "result": "revert",
+    "error": "NotHeld",
+    "event": null,
+    "state_after": "paid",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C6 L49 and Time L36 also give TooLate. Neither ranks the two errors."
+    },
+    "basis": "C4 L47, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L34",
+    "result": "revert",
+    "error": "TooLate",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C3 L46 gives WrongReviewer if key identity is checked first."
+    },
+    "basis": "L36, L40, C6, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L35",
+    "result": "revert",
+    "error": "TooLate",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C1-2 L44-45 support BadSignature by analogy if corruption is checked first. Its name is open."
+    },
+    "basis": "L36, L40, C6, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L36",
+    "result": "revert",
+    "error": "WrongReviewer",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C1-2 L44-45 support BadSignature by analogy if verification comes first. The corruption error is unnamed."
+    },
+    "basis": "C1, C3 L46, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L37",
+    "result": "revert",
+    "error": "NotHeld",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "L15 gives no missing-id error. C3 suggests WrongReviewer if a key comparison is attempted first, C1-2 suggest BadSignature for corruption. Neither prescribes checks on an unused id."
+    },
+    "basis": "L15, L40, C1, C4, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L38",
+    "result": "revert",
+    "error": "TransferFailed",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C10 L53, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L39",
+    "result": "revert",
+    "error": "TransferFailed",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C4 L47, C10 L53, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L40",
+    "result": "success",
+    "error": null,
+    "event": "Paid",
+    "state_after": "paid",
+    "money_to": "recipient",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C4-6, C10, Functions L15, Events L23-27"
+  },
+  {
+    "id": "L41",
+    "result": "success",
+    "error": null,
+    "event": "Paid",
+    "state_after": "paid",
+    "money_to": "recipient",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C1, C5-8, C12, L37, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F01",
+    "result": "success",
+    "error": null,
+    "event": "Refunded",
+    "state_after": "refunded",
+    "money_to": "payer",
+    "undecided": false,
+    "alternative": null,
+    "basis": "C7, L37, L40, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F02",
+    "result": "revert",
+    "error": "TooEarly",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C7, L37, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F03",
+    "result": "revert",
+    "error": "TooEarly",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C7, L37, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F04",
+    "result": "revert",
+    "error": "NotPayer",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C7 L50, L40, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F05",
+    "result": "revert",
+    "error": "NotPayer",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C7 L50, L40, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F06",
+    "result": "revert",
+    "error": "NotPayer",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "Time L37 expressly gives TooEarly at equality. C7 does not order the checks."
+    },
+    "basis": "C7 L50, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F07",
+    "result": "revert",
+    "error": "NotHeld",
+    "event": null,
+    "state_after": "refunded",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C4 covers repeat release only. C7-8 neither name a repeat-refund error nor explicitly exclude another refund of a refunded id. A different error or another full return if funded is left open."
+    },
+    "basis": "L15, L40, C4, C7, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F08",
+    "result": "revert",
+    "error": "NotHeld",
+    "event": null,
+    "state_after": "paid",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C8 gives no error and C4 names NotHeld only for a second release. Another rejection name is possible."
+    },
+    "basis": "C4, C8 L51, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F09",
+    "result": "revert",
+    "error": "NotHeld",
+    "event": null,
+    "state_after": "none",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C7 L50 suggests NotPayer if identity is tested first. L15 defines no payer or expiry for none and gives no missing-id error."
+    },
+    "basis": "L15, L40, C4, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F10",
+    "result": "revert",
+    "error": "TransferFailed",
+    "event": null,
+    "state_after": "held",
+    "money_to": null,
+    "undecided": true,
+    "alternative": {
+      "reading": "C10 L53 covers recipient refusal on release only. C7 does not specify the refund failure mechanism, error or retry state. An unnamed revert is possible."
+    },
+    "basis": "C7, C10, L31, Functions L15, Events L23-27"
+  },
+  {
+    "id": "F11",
+    "result": "success",
+    "error": null,
+    "event": "Refunded",
+    "state_after": "refunded",
+    "money_to": "payer",
+    "undecided": true,
+    "alternative": {
+      "reading": "C4 L47 guards release callbacks only. C7-8 give no same-refund callback rule. A second full return and another Refunded event if funded are not explicitly excluded by L23."
+    },
+    "basis": "L15, L40, C4, C7, Functions L15, Events L23-27"
+  },
+  {
+    "id": "V01",
+    "decision": "approve",
+    "failed_checks": [],
+    "signed_message": "approvalDigest",
+    "message_length": 32,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12, L38, C14, L73-74, L118"
+  },
+  {
+    "id": "V02",
+    "decision": "refuse",
+    "failed_checks": [
+      "time_left_to_deliver"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12-13, L38, L115-118, C14, L73-74, L118"
+  },
+  {
+    "id": "V03",
+    "decision": "approve",
+    "failed_checks": [],
+    "signed_message": "approvalDigest",
+    "message_length": 32,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12, L38, C14, L73-74, L118"
+  },
+  {
+    "id": "V04",
+    "decision": "refuse",
+    "failed_checks": [
+      "payment_is_held"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L15, C12-13, C14, L73-74, L118"
+  },
+  {
+    "id": "V05",
+    "decision": "refuse",
+    "failed_checks": [
+      "payment_is_held",
+      "time_left_to_deliver"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L15, L38, C12-13, C14, L73-74, L118"
+  },
+  {
+    "id": "V06",
+    "decision": "refuse",
+    "failed_checks": [
+      "reviewer_is_us"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L21, C12-13, C14, L73-74, L118"
+  },
+  {
+    "id": "V07",
+    "decision": "refuse",
+    "failed_checks": [
+      "order_is_the_one_paid_for"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L21, L89-91, C12-13, C14, L73-74, L118"
+  },
+  {
+    "id": "V08",
+    "decision": "refuse",
+    "failed_checks": [
+      "recipient_matches_order"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12-13 L58-60, C14, L73-74, L118"
+  },
+  {
+    "id": "V09",
+    "decision": "refuse",
+    "failed_checks": [
+      "amount_matches_order"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12-13 L58-60, C14, L73-74, L118"
+  },
+  {
+    "id": "V10",
+    "decision": "refuse",
+    "failed_checks": [
+      "order_says_what_is_bought"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": true,
+    "alternative": {
+      "reading": "C12 L59 calls buy text without a minimum length. A type-only reading would pass all checks and approve A, though weaker than L58."
+    },
+    "basis": "C12 L58, C13, C14, L73-74, L118"
+  },
+  {
+    "id": "V11",
+    "decision": "refuse",
+    "failed_checks": [
+      "order_says_what_is_bought"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12-13 L58-60, C14, L73-74, L118"
+  },
+  {
+    "id": "V12",
+    "decision": "refuse",
+    "failed_checks": [
+      "criteria_are_stated"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12-13 L58-60, C14, L73-74, L118"
+  },
+  {
+    "id": "V13",
+    "decision": "refuse",
+    "failed_checks": [
+      "criteria_are_stated"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12-13 L58-60, C14, L73-74, L118"
+  },
+  {
+    "id": "V14",
+    "decision": "refuse",
+    "failed_checks": [
+      "payer_is_not_recipient"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "C12-13 L58-60, C14, L73-74, L118"
+  },
+  {
+    "id": "V15",
+    "decision": "refuse",
+    "failed_checks": [
+      "order_says_what_is_bought"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": true,
+    "alternative": {
+      "reading": "L59 mandates refusal but L118 has no uniqueness check. A parser could reject the whole order and fail recipient_matches_order, amount_matches_order, order_says_what_is_bought and criteria_are_stated, or flag duplication separately. The file hash still matches."
+    },
+    "basis": "C12 L59, C13, L118, C14, L73-74, L118"
+  },
+  {
+    "id": "V16",
+    "decision": "refuse",
+    "failed_checks": [
+      "amount_matches_order"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": true,
+    "alternative": {
+      "reading": "L58 allows the values to compare equal. L59 can fail separately on type, with no named check failing in L118. Refusal R still follows."
+    },
+    "basis": "C12 L58-59, C13, C14, L73-74, L118"
+  },
+  {
+    "id": "V17",
+    "decision": "approve",
+    "failed_checks": [],
+    "signed_message": "approvalDigest",
+    "message_length": 32,
+    "undecided": true,
+    "alternative": {
+      "reading": "L58 says matches without specifying normalization. Comparing the literal strings in the style of L90 and L118 would fail recipient_matches_order and sign refusal R under C13."
+    },
+    "basis": "C12 L58-59, C14, L73-74, L118"
+  },
+  {
+    "id": "V18",
+    "decision": "refuse",
+    "failed_checks": [
+      "payment_is_held",
+      "payer_is_not_recipient",
+      "time_left_to_deliver"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L15, L38, C12-13, C14, L73-74, L118"
+  },
+  {
+    "id": "V19",
+    "decision": "refuse",
+    "failed_checks": [
+      "time_left_to_deliver"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L36, L38, C12-13, C14, L73-74, L118"
+  },
+  {
+    "id": "V20",
+    "decision": "refuse",
+    "failed_checks": [
+      "time_left_to_deliver"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "L31, L38, C12-13, C14, L73-74, L118"
+  },
+  {
+    "id": "V21",
+    "decision": "refuse",
+    "failed_checks": [
+      "amount_matches_order"
+    ],
+    "signed_message": "ASCII(CheckedPayments.v1.refuse) || verdict",
+    "message_length": 57,
+    "undecided": true,
+    "alternative": {
+      "reading": "C12 L58 asks for a matching amount and L59 imposes no decimal grammar. Numeric comparison drops the leading zero, passes every check and signs approval A."
+    },
+    "basis": "C12 L58-59, L90, L118, C13, C14, L73-74, L118"
+  },
+  {
+    "id": "I01",
+    "follows": true,
+    "external_check": "For each failure inspect the receipt and call trace for surviving payment logs, including caught inner failures.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Events L23"
+  },
+  {
+    "id": "I02",
+    "follows": true,
+    "external_check": "Count logs per successful call and match emitter, topic, id and decoded arguments. Separate nested calls.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Events L23-27"
+  },
+  {
+    "id": "I03",
+    "follows": false,
+    "external_check": "Compare payments(id) before and after each call, trace intermediate writes and callbacks, check fresh ids, and sample expired holds with no call. Flag any other state change.",
+    "undecided": true,
+    "alternative": {
+      "reading": "L15, L23-27, L31 and L40 read as a complete lifecycle imply exactly the three listed transitions if creation always uses a fresh id and terminal states are final."
+    },
+    "basis": "L15, L31, L40, C1, C4, C7-8"
+  },
+  {
+    "id": "I04",
+    "follows": true,
+    "external_check": "Compare stored amount and addresses with native value transfers, contract outflow and gas-adjusted account deltas. Check for retained or diverted value.",
+    "undecided": true,
+    "alternative": {
+      "reading": "C7 L50 expressly fixes caller and amount, whereas C5 L48 specifies a destination for release. Without the ordinary meaning of refund, the payer destination is not separately guaranteed."
+    },
+    "basis": "C5, C7, C11, L82"
+  },
+  {
+    "id": "I05",
+    "follows": true,
+    "external_check": "Vary only the caller for each function over equivalent states. Compare results and transfers, accounting for the new payer on hold. Inspect the exposed interface for extra privileged paths.",
+    "undecided": true,
+    "alternative": {
+      "reading": "C11 L54 excludes named powers but does not expressly rule out every caller distinction on hold or the views at L11-15. An unrestricted universal claim would go beyond the stated roles."
+    },
+    "basis": "C5, C7, C9, C11, L11-15"
+  },
+  {
+    "id": "I06",
+    "follows": true,
+    "external_check": "Match each successful release by call and id, then compare the indexed verdict topic byte for byte with the second argument.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "Events L26, L13"
+  }
+]

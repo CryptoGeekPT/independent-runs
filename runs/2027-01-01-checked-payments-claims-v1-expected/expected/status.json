@@ -1,0 +1,529 @@
+{
+  "counts": {
+    "total": 130,
+    "decided": 79,
+    "undecided": 51
+  },
+  "cases": [
+    {
+      "id": "D01",
+      "status": "decided"
+    },
+    {
+      "id": "D02",
+      "status": "decided"
+    },
+    {
+      "id": "D03",
+      "status": "decided"
+    },
+    {
+      "id": "D04",
+      "status": "decided"
+    },
+    {
+      "id": "D05",
+      "status": "decided"
+    },
+    {
+      "id": "D06",
+      "status": "decided"
+    },
+    {
+      "id": "D07",
+      "status": "decided"
+    },
+    {
+      "id": "D08",
+      "status": "decided"
+    },
+    {
+      "id": "D09",
+      "status": "decided"
+    },
+    {
+      "id": "D10",
+      "status": "decided"
+    },
+    {
+      "id": "D11",
+      "status": "decided"
+    },
+    {
+      "id": "D12",
+      "status": "decided"
+    },
+    {
+      "id": "D13",
+      "status": "decided"
+    },
+    {
+      "id": "S01",
+      "status": "decided"
+    },
+    {
+      "id": "S02",
+      "status": "decided"
+    },
+    {
+      "id": "S03",
+      "status": "decided"
+    },
+    {
+      "id": "S04",
+      "status": "decided"
+    },
+    {
+      "id": "S05",
+      "status": "decided"
+    },
+    {
+      "id": "S06",
+      "status": "decided"
+    },
+    {
+      "id": "S07",
+      "status": "decided"
+    },
+    {
+      "id": "S08",
+      "status": "decided"
+    },
+    {
+      "id": "S09",
+      "status": "undecided"
+    },
+    {
+      "id": "S10",
+      "status": "undecided"
+    },
+    {
+      "id": "S11",
+      "status": "undecided"
+    },
+    {
+      "id": "S12",
+      "status": "undecided"
+    },
+    {
+      "id": "S13",
+      "status": "undecided"
+    },
+    {
+      "id": "S14",
+      "status": "undecided"
+    },
+    {
+      "id": "S15",
+      "status": "undecided"
+    },
+    {
+      "id": "S16",
+      "status": "undecided"
+    },
+    {
+      "id": "J01",
+      "status": "decided"
+    },
+    {
+      "id": "J02",
+      "status": "decided"
+    },
+    {
+      "id": "J03",
+      "status": "decided"
+    },
+    {
+      "id": "J04",
+      "status": "decided"
+    },
+    {
+      "id": "J05",
+      "status": "undecided"
+    },
+    {
+      "id": "J06",
+      "status": "decided"
+    },
+    {
+      "id": "J07",
+      "status": "undecided"
+    },
+    {
+      "id": "J08",
+      "status": "undecided"
+    },
+    {
+      "id": "J09",
+      "status": "undecided"
+    },
+    {
+      "id": "J10",
+      "status": "undecided"
+    },
+    {
+      "id": "J11",
+      "status": "undecided"
+    },
+    {
+      "id": "J12",
+      "status": "decided"
+    },
+    {
+      "id": "H01",
+      "status": "decided"
+    },
+    {
+      "id": "H02",
+      "status": "decided"
+    },
+    {
+      "id": "H03",
+      "status": "decided"
+    },
+    {
+      "id": "H04",
+      "status": "decided"
+    },
+    {
+      "id": "H05",
+      "status": "decided"
+    },
+    {
+      "id": "H06",
+      "status": "decided"
+    },
+    {
+      "id": "H07",
+      "status": "undecided"
+    },
+    {
+      "id": "H08",
+      "status": "undecided"
+    },
+    {
+      "id": "H09",
+      "status": "decided"
+    },
+    {
+      "id": "H10",
+      "status": "decided"
+    },
+    {
+      "id": "L01",
+      "status": "decided"
+    },
+    {
+      "id": "L02",
+      "status": "decided"
+    },
+    {
+      "id": "L03",
+      "status": "decided"
+    },
+    {
+      "id": "L04",
+      "status": "decided"
+    },
+    {
+      "id": "L05",
+      "status": "decided"
+    },
+    {
+      "id": "L06",
+      "status": "decided"
+    },
+    {
+      "id": "L07",
+      "status": "decided"
+    },
+    {
+      "id": "L08",
+      "status": "decided"
+    },
+    {
+      "id": "L09",
+      "status": "decided"
+    },
+    {
+      "id": "L10",
+      "status": "decided"
+    },
+    {
+      "id": "L11",
+      "status": "decided"
+    },
+    {
+      "id": "L12",
+      "status": "decided"
+    },
+    {
+      "id": "L13",
+      "status": "decided"
+    },
+    {
+      "id": "L14",
+      "status": "decided"
+    },
+    {
+      "id": "L15",
+      "status": "decided"
+    },
+    {
+      "id": "L16",
+      "status": "decided"
+    },
+    {
+      "id": "L17",
+      "status": "undecided"
+    },
+    {
+      "id": "L18",
+      "status": "undecided"
+    },
+    {
+      "id": "L19",
+      "status": "undecided"
+    },
+    {
+      "id": "L20",
+      "status": "undecided"
+    },
+    {
+      "id": "L21",
+      "status": "undecided"
+    },
+    {
+      "id": "L22",
+      "status": "undecided"
+    },
+    {
+      "id": "L23",
+      "status": "undecided"
+    },
+    {
+      "id": "L24",
+      "status": "undecided"
+    },
+    {
+      "id": "L25",
+      "status": "undecided"
+    },
+    {
+      "id": "L26",
+      "status": "undecided"
+    },
+    {
+      "id": "L27",
+      "status": "undecided"
+    },
+    {
+      "id": "L28",
+      "status": "undecided"
+    },
+    {
+      "id": "L29",
+      "status": "decided"
+    },
+    {
+      "id": "L30",
+      "status": "decided"
+    },
+    {
+      "id": "L31",
+      "status": "undecided"
+    },
+    {
+      "id": "L32",
+      "status": "undecided"
+    },
+    {
+      "id": "L33",
+      "status": "undecided"
+    },
+    {
+      "id": "L34",
+      "status": "undecided"
+    },
+    {
+      "id": "L35",
+      "status": "undecided"
+    },
+    {
+      "id": "L36",
+      "status": "undecided"
+    },
+    {
+      "id": "L37",
+      "status": "undecided"
+    },
+    {
+      "id": "L38",
+      "status": "decided"
+    },
+    {
+      "id": "L39",
+      "status": "decided"
+    },
+    {
+      "id": "L40",
+      "status": "decided"
+    },
+    {
+      "id": "L41",
+      "status": "decided"
+    },
+    {
+      "id": "F01",
+      "status": "decided"
+    },
+    {
+      "id": "F02",
+      "status": "decided"
+    },
+    {
+      "id": "F03",
+      "status": "decided"
+    },
+    {
+      "id": "F04",
+      "status": "decided"
+    },
+    {
+      "id": "F05",
+      "status": "decided"
+    },
+    {
+      "id": "F06",
+      "status": "undecided"
+    },
+    {
+      "id": "F07",
+      "status": "undecided"
+    },
+    {
+      "id": "F08",
+      "status": "undecided"
+    },
+    {
+      "id": "F09",
+      "status": "undecided"
+    },
+    {
+      "id": "F10",
+      "status": "undecided"
+    },
+    {
+      "id": "F11",
+      "status": "undecided"
+    },
+    {
+      "id": "V01",
+      "status": "decided"
+    },
+    {
+      "id": "V02",
+      "status": "decided"
+    },
+    {
+      "id": "V03",
+      "status": "decided"
+    },
+    {
+      "id": "V04",
+      "status": "decided"
+    },
+    {
+      "id": "V05",
+      "status": "decided"
+    },
+    {
+      "id": "V06",
+      "status": "decided"
+    },
+    {
+      "id": "V07",
+      "status": "decided"
+    },
+    {
+      "id": "V08",
+      "status": "decided"
+    },
+    {
+      "id": "V09",
+      "status": "decided"
+    },
+    {
+      "id": "V10",
+      "status": "undecided"
+    },
+    {
+      "id": "V11",
+      "status": "undecided"
+    },
+    {
+      "id": "V12",
+      "status": "decided"
+    },
+    {
+      "id": "V13",
+      "status": "undecided"
+    },
+    {
+      "id": "V14",
+      "status": "decided"
+    },
+    {
+      "id": "V15",
+      "status": "undecided"
+    },
+    {
+      "id": "V16",
+      "status": "undecided"
+    },
+    {
+      "id": "V17",
+      "status": "undecided"
+    },
+    {
+      "id": "V18",
+      "status": "decided"
+    },
+    {
+      "id": "V19",
+      "status": "decided"
+    },
+    {
+      "id": "V20",
+      "status": "decided"
+    },
+    {
+      "id": "V21",
+      "status": "undecided"
+    },
+    {
+      "id": "I01",
+      "status": "decided"
+    },
+    {
+      "id": "I02",
+      "status": "decided"
+    },
+    {
+      "id": "I03",
+      "status": "undecided"
+    },
+    {
+      "id": "I04",
+      "status": "undecided"
+    },
+    {
+      "id": "I05",
+      "status": "undecided"
+    },
+    {
+      "id": "I06",
+      "status": "decided"
+    }
+  ]
+}
