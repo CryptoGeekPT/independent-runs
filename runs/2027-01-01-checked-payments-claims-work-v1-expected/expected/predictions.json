@@ -1,0 +1,826 @@
+[
+  {
+    "id": "W01",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1, A3-4, A6, C12-13"
+  },
+  {
+    "id": "W02",
+    "check_run": true,
+    "result": "failed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "failed",
+      "signed": "nothing",
+      "basis": "A4 bars approval. A5 expressly requires refusal only for timeout among check outcomes. A6 allows a failed result without specifying a signature here."
+    },
+    "basis": "A1, A4, A6, C13"
+  },
+  {
+    "id": "W03",
+    "check_run": true,
+    "result": "no_answer",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "no_answer",
+      "signed": "nothing",
+      "basis": "A4 fixes no answer. A5 names timeout alone for mandatory refusal and A6 gives no signing rule for exit 1."
+    },
+    "basis": "A4-6, C13"
+  },
+  {
+    "id": "W04",
+    "check_run": true,
+    "result": "no_answer",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "no_answer",
+      "signed": "nothing",
+      "basis": "A4 excludes approval. The refusal sentence in A5 is limited to timeout, leaving exit 2 open."
+    },
+    "basis": "A4-6, C13"
+  },
+  {
+    "id": "W05",
+    "check_run": true,
+    "result": "no_answer",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "no_answer",
+      "signed": "nothing",
+      "basis": "A4 fixes the result but A5 does not require a signature for exit 255."
+    },
+    "basis": "A4-6, C13"
+  },
+  {
+    "id": "W06",
+    "check_run": true,
+    "result": "no_answer",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "no_answer",
+      "signed": "nothing",
+      "basis": "A4 names crashes as no answer but A5 explicitly requires refusal only for timeout."
+    },
+    "basis": "A4-6, C13"
+  },
+  {
+    "id": "W07",
+    "check_run": true,
+    "result": "no_answer",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "no_answer",
+      "signed": "nothing",
+      "basis": "A4 rules out approval. A5 does not require refusal for a signal unrelated to timeout."
+    },
+    "basis": "A4-6, C13"
+  },
+  {
+    "id": "W08",
+    "check_run": true,
+    "result": "no_answer",
+    "signed": "refusal",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3-5"
+  },
+  {
+    "id": "W09",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "no_answer",
+      "signed": "refusal",
+      "basis": "A3 says the check has 60 seconds. A5 does not say whether timeout or completion wins at equality for the check itself."
+    },
+    "basis": "A1, A3-5, C12"
+  },
+  {
+    "id": "W10",
+    "check_run": true,
+    "result": "no_answer",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "no_answer",
+      "signed": "nothing",
+      "basis": "A4 assigns no answer to the crash. A5 does not require a signature for memory failure."
+    },
+    "basis": "A3-6, C13"
+  },
+  {
+    "id": "W11",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1, A3-4, C12"
+  },
+  {
+    "id": "W12",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1, A4, C12"
+  },
+  {
+    "id": "W13",
+    "check_run": true,
+    "result": "failed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "failed",
+      "signed": "nothing",
+      "basis": "A4 excludes approval but A5 does not require refusal for exit 10."
+    },
+    "basis": "A1, A4, A6, C13"
+  },
+  {
+    "id": "W14",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1, A4-5, Scope L24, C12"
+  },
+  {
+    "id": "W15",
+    "check_run": false,
+    "result": "not_run",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "none",
+      "signed": "nothing",
+      "basis": "A2 says never run. A6 lists not_run but neither requires a record or signature for a mismatch."
+    },
+    "basis": "A1-2, A6, C13"
+  },
+  {
+    "id": "W16",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "A6 lists not_run. A1 and C13 suggest refusal if the declared check hash is used in place of an observed hash. That substitution is unspecified."
+    },
+    "basis": "Order L9-11, A1-2, A6"
+  },
+  {
+    "id": "W17",
+    "check_run": true,
+    "result": "passed",
+    "signed": "refusal",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1-2, A4, C12-13"
+  },
+  {
+    "id": "W18",
+    "check_run": true,
+    "result": "failed",
+    "signed": "refusal",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1-2, A4, C12-13"
+  },
+  {
+    "id": "W19",
+    "check_run": false,
+    "result": "not_run",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "none",
+      "signed": "nothing",
+      "basis": "A2 forbids execution and places purpose comparison later. It does not require reaching that comparison after a file mismatch. A6 gives no mandatory record trigger."
+    },
+    "basis": "A1-2, A6, C12-13"
+  },
+  {
+    "id": "W20",
+    "check_run": true,
+    "result": "passed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "A2 orders only purpose comparison. C12 permits recognizing paid state first and A6 permits not_run."
+    },
+    "basis": "A1-2, A4, C12-13"
+  },
+  {
+    "id": "W21",
+    "check_run": true,
+    "result": "passed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "A2 orders only purpose comparison. Reviewer identity in C12 could be checked first, with not_run under A6."
+    },
+    "basis": "A1-2, A4, C12-13"
+  },
+  {
+    "id": "W22",
+    "check_run": true,
+    "result": "passed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "A2 fixes no order for the amount test in C12. A6 allows a skipped check to be recorded."
+    },
+    "basis": "A1-2, A4, C12-13"
+  },
+  {
+    "id": "W23",
+    "check_run": true,
+    "result": "passed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "A2 fixes no order for recipient matching in C12. An earlier failure could yield not_run under A6."
+    },
+    "basis": "A1-2, A4, C12-13"
+  },
+  {
+    "id": "W24",
+    "check_run": true,
+    "result": "passed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "A2 fixes no order for the C12 identity comparison. An earlier failure could yield not_run under A6."
+    },
+    "basis": "A1-2, A4, C12-13"
+  },
+  {
+    "id": "W25",
+    "check_run": true,
+    "result": "passed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "A2 orders only purpose comparison. The C12 margin could be tested before execution and A6 permits not_run."
+    },
+    "basis": "A1-2, A4, C Time L38, C12-13"
+  },
+  {
+    "id": "W26",
+    "check_run": true,
+    "result": "passed",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "C12 L59 requires at least one criterion. A2 does not put schema validation after execution. A6 permits not_run."
+    },
+    "basis": "A1-2, A4, C12-13"
+  },
+  {
+    "id": "W27",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "passed",
+      "signed": "refusal",
+      "basis": "C Time L38 refers to the latest block read. A2 puts purpose comparison after the run. A fresh read advancing more than 50 seconds leaves under 120, for example 115 after a 55-second advance. No reread is mandated."
+    },
+    "basis": "A1, A3-4, C Time L38, C12"
+  },
+  {
+    "id": "W28",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1, A4-5, C12"
+  },
+  {
+    "id": "W29",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "nothing",
+      "basis": "A5 forbids running and signing. A6 lists not_run and does not exclude an unsigned record."
+    },
+    "basis": "A5 L19"
+  },
+  {
+    "id": "W30",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1, A4-5, C12"
+  },
+  {
+    "id": "W31",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "nothing",
+      "basis": "A5 is silent about unsigned output. A6 permits not_run as a record value."
+    },
+    "basis": "A5 L19"
+  },
+  {
+    "id": "W32",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "nothing",
+      "basis": "A2 allows the mismatch to be noticed without running. A5 still bars signing but A6 leaves an unsigned not_run record possible."
+    },
+    "basis": "A2, A5"
+  },
+  {
+    "id": "W33",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "nothing",
+      "basis": "A2 rules out approval. A5 bars all signing but leaves an unsigned not_run record under A6 open."
+    },
+    "basis": "A2, A5"
+  },
+  {
+    "id": "W34",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "nothing",
+      "basis": "A5 gives no rule against an unsigned record. A6 includes not_run."
+    },
+    "basis": "A5 L19"
+  },
+  {
+    "id": "W35",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "nothing",
+      "basis": "A5 forbids the run and signature but A6 leaves an unsigned not_run record possible."
+    },
+    "basis": "A5 L19"
+  },
+  {
+    "id": "W36",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A1, A3-5, C12"
+  },
+  {
+    "id": "W37",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "nothing",
+      "basis": "A2 never authorizes approval here. A5 bars signing but does not exclude an unsigned not_run record under A6."
+    },
+    "basis": "A2, A5"
+  },
+  {
+    "id": "W38",
+    "check_run": false,
+    "result": "none",
+    "signed": "nothing",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "nothing",
+      "basis": "A5 rules out signing after a failed readiness test but A6 leaves open an unsigned record for the skipped check. A2 could instead lead to refusal if a mismatch stops review before readiness is attempted."
+    },
+    "basis": "A2, A5"
+  },
+  {
+    "id": "W39",
+    "check_run": false,
+    "result": "none",
+    "signed": "approval",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "none",
+      "signed": "nothing",
+      "basis": "Program L31 says the work reviewer must be used. The incorrect invocation could instead be rejected before review. No behavior for enforcing that requirement is given."
+    },
+    "basis": "Program L31, Scope L28, C12-13"
+  },
+  {
+    "id": "W40",
+    "check_run": false,
+    "result": "not_run",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "none",
+      "signed": "nothing",
+      "basis": "Order L7 requires the member for this review. A2 bars execution but supplies no response for an order outside that format."
+    },
+    "basis": "Order L7-11, A1-2, A6, C13"
+  },
+  {
+    "id": "W41",
+    "check_run": false,
+    "result": "not_run",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "passed",
+      "signed": "approval",
+      "basis": "Order L11 identifies a digest. A1 could compare its bytes and accept the same hex digits without a prefix. A4 then gives a pass."
+    },
+    "basis": "Order L9, A1-2, A6, C13"
+  },
+  {
+    "id": "W42",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "Order L9 presents a string. Exact text comparison with a lowercase encoding could fail under A2, giving not_run under A6 and refusal by C13 analogy."
+    },
+    "basis": "Order L9-11, A1, A4"
+  },
+  {
+    "id": "W43",
+    "check_run": false,
+    "result": "not_run",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "none",
+      "signed": "nothing",
+      "basis": "Order L7-11 gives only the object form. A6 does not require a record for an invalid shape. The input could be rejected before review."
+    },
+    "basis": "Order L9, A1-2, A6, C13"
+  },
+  {
+    "id": "W44",
+    "check_run": true,
+    "result": "passed",
+    "signed": "approval",
+    "undecided": true,
+    "alternative": {
+      "check_run": false,
+      "result": "not_run",
+      "signed": "refusal",
+      "basis": "Order L9 could be an exact object shape. Under that reading A2 and A6 support skipping and C13 suggests refusal. No extension rule is given."
+    },
+    "basis": "Order L9-11, A1, A3-4"
+  },
+  {
+    "id": "W45",
+    "check_run": false,
+    "result": "not_run",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "passed",
+      "signed": "refusal",
+      "basis": "Both occurrences name the file. A2 orders only purpose comparison, so the file could run before duplicate rejection under C12 L59."
+    },
+    "basis": "A1-2, A6, C12 L59, C13"
+  },
+  {
+    "id": "W46",
+    "check_run": false,
+    "result": "not_run",
+    "signed": "refusal",
+    "undecided": true,
+    "alternative": {
+      "check_run": true,
+      "result": "passed",
+      "signed": "refusal",
+      "basis": "A2 gives no selection or validation order. Using the last value before C12 duplicate rejection could let the check pass. A top-level-only reading of C12 could even permit approval after last-value selection."
+    },
+    "basis": "Order L9, A1-2, A6, C12 L59, C13"
+  },
+  {
+    "id": "E01",
+    "observation": [
+      "LC_CTYPE",
+      "PATH",
+      "PWD"
+    ],
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E02",
+    "observation": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E03",
+    "observation": false,
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E04",
+    "observation": [
+      "check.py",
+      "work"
+    ],
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E05",
+    "observation": 1,
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E06",
+    "observation": "work",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E07",
+    "observation": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": "Order L11, A2-3"
+  },
+  {
+    "id": "E08",
+    "observation": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3, A6, Scope L27"
+  },
+  {
+    "id": "E09",
+    "observation": "Connection fails.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E10",
+    "observation": "Network-dependent lookup fails.",
+    "undecided": true,
+    "alternative": {
+      "observation": "A locally known name can resolve.",
+      "basis": "A3 says no network. It does not exclude local mappings or specify the requested name."
+    },
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E11",
+    "observation": "Loopback connection fails.",
+    "undecided": true,
+    "alternative": {
+      "observation": "A private loopback connection succeeds.",
+      "basis": "A3 does not define whether no network excludes communication confined to the same isolated environment."
+    },
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E12",
+    "observation": "Opening work for writing fails.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E13",
+    "observation": "Opening check.py for writing fails.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E14",
+    "observation": "Creation fails.",
+    "undecided": true,
+    "alternative": {
+      "observation": "Creation succeeds without changing either copy.",
+      "basis": "A3 specifies file access only. The directory could allow new entries."
+    },
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E15",
+    "observation": [
+      "check.py",
+      "work"
+    ],
+    "undecided": true,
+    "alternative": {
+      "observation": "Other non-private entries may be visible, or listing may be denied.",
+      "basis": "A3 excludes reviewer files and keys but never lists all directory entries or grants enumeration."
+    },
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E16",
+    "observation": "The secret key cannot be read.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3 L17"
+  },
+  {
+    "id": "E17",
+    "observation": "A child python3 process can start.",
+    "undecided": true,
+    "alternative": {
+      "observation": "Child process creation or interpreter access is denied.",
+      "basis": "A3 limits each process but does not grant process creation or guarantee a second executable invocation."
+    },
+    "basis": "A3 L17, Scope L26"
+  },
+  {
+    "id": "E18",
+    "observation": "The check cannot change the original work or its recorded hash this way.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A3, A6"
+  },
+  {
+    "id": "R01",
+    "answer": "CheckedPayments.verdict.v2",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6 L20"
+  },
+  {
+    "id": "R02",
+    "answer": "CheckedPayments.verdict.v2",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6 L20"
+  },
+  {
+    "id": "R03",
+    "answer": "CheckedPayments.v1.refuse",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6, C13 L60, C L74"
+  },
+  {
+    "id": "R04",
+    "answer": 57,
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6, C13 L60, C L74"
+  },
+  {
+    "id": "R05",
+    "answer": "CheckedPayments.v1.approve",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6, C L19-21"
+  },
+  {
+    "id": "R06",
+    "answer": "SHA-256 of the supplied order file, distinct from the payment's purpose.",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A2 L16, A6 L20"
+  },
+  {
+    "id": "R07",
+    "answer": true,
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6 L20, C L67"
+  },
+  {
+    "id": "R08",
+    "canonical_length": 845,
+    "verdict": "0x4ae13ab460cb726aae672965f6a3bb747ba68ce1b65350e0397fc1ab351fbb85",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e7265667573654ae13ab460cb726aae672965f6a3bb747ba68ce1b65350e0397fc1ab351fbb85",
+    "approvalDigest": "0x2e143e12e4cfba9220aab60c5420ede6668ff541e8296656d1a88918cee94d56",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6, C L17-21, C L65-74"
+  },
+  {
+    "id": "R09",
+    "canonical_length": 844,
+    "verdict": "0x4b4d6248aba40dfdaac3894d991abdb0eedbb07730971ee33cd6a89e73de675b",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e7265667573654b4d6248aba40dfdaac3894d991abdb0eedbb07730971ee33cd6a89e73de675b",
+    "approvalDigest": "0x849b8c27b839c45cb79bea22134df8c130ff166ac02fd28f3050192d07920588",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6, C L17-21, C L65-74"
+  },
+  {
+    "id": "R10",
+    "canonical_length": 847,
+    "verdict": "0xe40f29bc6dc1cf40c865efd0a9c4288a6b3e7e797ff474cfc6ee2c78ee877e5a",
+    "refusal_message": "0x436865636b65645061796d656e74732e76312e726566757365e40f29bc6dc1cf40c865efd0a9c4288a6b3e7e797ff474cfc6ee2c78ee877e5a",
+    "approvalDigest": "0x8833c859111c846e9d166da16f2e59ec31118544674b9ff2e6caaa25ec6d49d7",
+    "undecided": false,
+    "alternative": null,
+    "basis": "A6, C L17-21, C L65-74"
+  }
+]

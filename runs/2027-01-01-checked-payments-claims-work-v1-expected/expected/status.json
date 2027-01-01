@@ -1,0 +1,305 @@
+{
+  "counts": {
+    "total": 74,
+    "decided": 32,
+    "undecided": 42
+  },
+  "cases": [
+    {
+      "id": "W01",
+      "status": "decided"
+    },
+    {
+      "id": "W02",
+      "status": "undecided"
+    },
+    {
+      "id": "W03",
+      "status": "undecided"
+    },
+    {
+      "id": "W04",
+      "status": "undecided"
+    },
+    {
+      "id": "W05",
+      "status": "undecided"
+    },
+    {
+      "id": "W06",
+      "status": "undecided"
+    },
+    {
+      "id": "W07",
+      "status": "undecided"
+    },
+    {
+      "id": "W08",
+      "status": "decided"
+    },
+    {
+      "id": "W09",
+      "status": "undecided"
+    },
+    {
+      "id": "W10",
+      "status": "undecided"
+    },
+    {
+      "id": "W11",
+      "status": "decided"
+    },
+    {
+      "id": "W12",
+      "status": "decided"
+    },
+    {
+      "id": "W13",
+      "status": "undecided"
+    },
+    {
+      "id": "W14",
+      "status": "decided"
+    },
+    {
+      "id": "W15",
+      "status": "undecided"
+    },
+    {
+      "id": "W16",
+      "status": "undecided"
+    },
+    {
+      "id": "W17",
+      "status": "decided"
+    },
+    {
+      "id": "W18",
+      "status": "decided"
+    },
+    {
+      "id": "W19",
+      "status": "undecided"
+    },
+    {
+      "id": "W20",
+      "status": "undecided"
+    },
+    {
+      "id": "W21",
+      "status": "undecided"
+    },
+    {
+      "id": "W22",
+      "status": "undecided"
+    },
+    {
+      "id": "W23",
+      "status": "undecided"
+    },
+    {
+      "id": "W24",
+      "status": "undecided"
+    },
+    {
+      "id": "W25",
+      "status": "undecided"
+    },
+    {
+      "id": "W26",
+      "status": "undecided"
+    },
+    {
+      "id": "W27",
+      "status": "undecided"
+    },
+    {
+      "id": "W28",
+      "status": "decided"
+    },
+    {
+      "id": "W29",
+      "status": "undecided"
+    },
+    {
+      "id": "W30",
+      "status": "decided"
+    },
+    {
+      "id": "W31",
+      "status": "undecided"
+    },
+    {
+      "id": "W32",
+      "status": "undecided"
+    },
+    {
+      "id": "W33",
+      "status": "undecided"
+    },
+    {
+      "id": "W34",
+      "status": "undecided"
+    },
+    {
+      "id": "W35",
+      "status": "undecided"
+    },
+    {
+      "id": "W36",
+      "status": "decided"
+    },
+    {
+      "id": "W37",
+      "status": "undecided"
+    },
+    {
+      "id": "W38",
+      "status": "undecided"
+    },
+    {
+      "id": "W39",
+      "status": "undecided"
+    },
+    {
+      "id": "W40",
+      "status": "undecided"
+    },
+    {
+      "id": "W41",
+      "status": "undecided"
+    },
+    {
+      "id": "W42",
+      "status": "undecided"
+    },
+    {
+      "id": "W43",
+      "status": "undecided"
+    },
+    {
+      "id": "W44",
+      "status": "undecided"
+    },
+    {
+      "id": "W45",
+      "status": "undecided"
+    },
+    {
+      "id": "W46",
+      "status": "undecided"
+    },
+    {
+      "id": "E01",
+      "status": "decided"
+    },
+    {
+      "id": "E02",
+      "status": "decided"
+    },
+    {
+      "id": "E03",
+      "status": "decided"
+    },
+    {
+      "id": "E04",
+      "status": "decided"
+    },
+    {
+      "id": "E05",
+      "status": "decided"
+    },
+    {
+      "id": "E06",
+      "status": "decided"
+    },
+    {
+      "id": "E07",
+      "status": "decided"
+    },
+    {
+      "id": "E08",
+      "status": "decided"
+    },
+    {
+      "id": "E09",
+      "status": "decided"
+    },
+    {
+      "id": "E10",
+      "status": "undecided"
+    },
+    {
+      "id": "E11",
+      "status": "undecided"
+    },
+    {
+      "id": "E12",
+      "status": "decided"
+    },
+    {
+      "id": "E13",
+      "status": "decided"
+    },
+    {
+      "id": "E14",
+      "status": "undecided"
+    },
+    {
+      "id": "E15",
+      "status": "undecided"
+    },
+    {
+      "id": "E16",
+      "status": "decided"
+    },
+    {
+      "id": "E17",
+      "status": "undecided"
+    },
+    {
+      "id": "E18",
+      "status": "decided"
+    },
+    {
+      "id": "R01",
+      "status": "decided"
+    },
+    {
+      "id": "R02",
+      "status": "decided"
+    },
+    {
+      "id": "R03",
+      "status": "decided"
+    },
+    {
+      "id": "R04",
+      "status": "decided"
+    },
+    {
+      "id": "R05",
+      "status": "decided"
+    },
+    {
+      "id": "R06",
+      "status": "undecided"
+    },
+    {
+      "id": "R07",
+      "status": "decided"
+    },
+    {
+      "id": "R08",
+      "status": "decided"
+    },
+    {
+      "id": "R09",
+      "status": "decided"
+    },
+    {
+      "id": "R10",
+      "status": "decided"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "scope": "A second derivation of the same 74 cases was frozen before the derivation preserved in predictions.json. The two sets of results were then compared field by field.",
+  "coverage": "The comparison is summarized here. Only differences in primary results or in the classification of a case are listed individually.",
+  "cases_compared": 74,
+  "base_values": {
+    "matched": true,
+    "finding": "The same base values were obtained, including the order and check file digests."
+  },
+  "record_calculations": {
+    "ids": ["R08", "R09", "R10"],
+    "matched": true,
+    "fields": ["canonical_length", "verdict", "refusal_message", "approvalDigest"],
+    "finding": "Identical values were obtained for all four fields in each of the three calculations."
+  },
+  "comparison_rule": "Environment observations and record answers were compared by meaning. Equivalent expressions such as the word no and the boolean false were counted as matches.",
+  "primary_results": {
+    "matched": 72,
+    "differed": 2,
+    "differences": [
+      {
+        "id": "W16",
+        "predictions": {"check_run": false, "result": "none", "signed": "nothing"},
+        "second": {"check_run": false, "result": "not_run", "signed": "refusal"},
+        "undecided_in_both": true,
+        "finding": "With no check file supplied, no execution was predicted in either derivation. A signed refusal with a not_run result was preferred in the second derivation."
+      },
+      {
+        "id": "W42",
+        "predictions": {"check_run": true, "result": "passed", "signed": "approval"},
+        "second": {"check_run": false, "result": "not_run", "signed": "refusal"},
+        "undecided_in_both": true,
+        "finding": "For uppercase hex digits after the prefix, a skipped check and a signed refusal were preferred in the second derivation."
+      }
+    ]
+  },
+  "undecided_only_in_second": [
+    {
+      "id": "R06",
+      "preferred": "SHA-256 of the supplied order file.",
+      "alternative": "The payment's purpose.",
+      "basis": "CLAIMS-WORK.md claims 2 and 6, CLAIMS.md worked record at line 118.",
+      "finding": "The supplied order is distinguished from the payment commitment in claim 2. Both order_sha256 and purpose are included in the worked record. Neither field is explicitly selected by the words 'the order' in claim 6 when their values differ."
+    }
+  ],
+  "decided_only_in_second": [
+    {
+      "ids": ["W02", "W03", "W04", "W05", "W06", "W07", "W13"],
+      "signed": "refusal",
+      "basis": "CLAIMS.md claim 13",
+      "finding": "A signed refusal was treated as required under claim 13 in the second derivation. These cases were retained as undecided in the combined classification."
+    },
+    {
+      "ids": ["E10"],
+      "observation": "Name resolution fails.",
+      "basis": "CLAIMS-WORK.md claim 3, 'no network'",
+      "finding": "Failure was treated as required in the second derivation. The case was retained as undecided in the combined classification."
+    }
+  ],
+  "status_rule": "A case was classified as decided only when it was decided in both derivations and the same primary result was obtained."
+}

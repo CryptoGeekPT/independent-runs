@@ -1,0 +1,507 @@
+{
+ "base_order_file": "{\"amount_wei\":\"1000000000000000\",\"buy\":\"a file holding the answer\",\"criteria\":[\"the file passes the check\"],\"pay_to\":\"0x70997970C51812dc3A010C7d01b50e0d17dc79C8\",\"work_check\":{\"python_sha256\":\"0x0b76d196e5d53df7e8fafcb137784af4045f2ab1093fdf0b602ef1e72f870964\"}}",
+ "base_check_file": "import sys\nsys.exit(0 if open(sys.argv[1]).read().strip() == \"42\" else 10)\n",
+ "base_work_file": "42\n",
+ "base_fields": {
+  "chainId": "196",
+  "contract": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "id": "1",
+  "payer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "to": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "amount": "1000000000000000",
+  "purpose": "0xb24ea5a70ccec882372c58560ab60cf60a7b24c1d6668ed941cfb669d8bf7af3",
+  "reviewerKey": "0xd666806e11cee19a7c989f7445f90dd419cf4d2d51db8c0fdb4c0f0a542238c9",
+  "expires": "1830297600"
+ },
+ "check_names": [
+  "payment_is_held",
+  "reviewer_is_us",
+  "order_is_the_one_paid_for",
+  "recipient_matches_order",
+  "amount_matches_order",
+  "order_says_what_is_bought",
+  "criteria_are_stated",
+  "payer_is_not_recipient",
+  "time_left_to_deliver"
+ ],
+ "cases": [
+  {
+   "id": "W01",
+   "kind": "review",
+   "change": {}
+  },
+  {
+   "id": "W02",
+   "kind": "review",
+   "change": {
+    "check_outcome": "exit 10"
+   }
+  },
+  {
+   "id": "W03",
+   "kind": "review",
+   "change": {
+    "check_outcome": "exit 1"
+   }
+  },
+  {
+   "id": "W04",
+   "kind": "review",
+   "change": {
+    "check_outcome": "exit 2"
+   }
+  },
+  {
+   "id": "W05",
+   "kind": "review",
+   "change": {
+    "check_outcome": "exit 255"
+   }
+  },
+  {
+   "id": "W06",
+   "kind": "review",
+   "change": {
+    "check_outcome": "uncaught Python exception"
+   }
+  },
+  {
+   "id": "W07",
+   "kind": "review",
+   "change": {
+    "check_outcome": "killed by a signal"
+   }
+  },
+  {
+   "id": "W08",
+   "kind": "review",
+   "change": {
+    "check_outcome": "still running after 61 seconds"
+   }
+  },
+  {
+   "id": "W09",
+   "kind": "review",
+   "change": {
+    "check_outcome": "exit 0 after exactly 60 seconds"
+   }
+  },
+  {
+   "id": "W10",
+   "kind": "review",
+   "change": {
+    "check_outcome": "one process asks for 2 GiB and does not handle the failure"
+   }
+  },
+  {
+   "id": "W11",
+   "kind": "review",
+   "change": {
+    "check_outcome": "two processes use 600 MiB each, then exit 0"
+   }
+  },
+  {
+   "id": "W12",
+   "kind": "review",
+   "change": {
+    "check_outcome": "prints FAIL, then exit 0"
+   }
+  },
+  {
+   "id": "W13",
+   "kind": "review",
+   "change": {
+    "check_outcome": "prints PASS, then exit 10"
+   }
+  },
+  {
+   "id": "W14",
+   "kind": "review",
+   "change": {
+    "check_outcome": "exit 0",
+    "work_file": "empty, 0 bytes"
+   }
+  },
+  {
+   "id": "W15",
+   "kind": "review",
+   "change": {
+    "check_file": "another file, not the sha256 the order names"
+   }
+  },
+  {
+   "id": "W16",
+   "kind": "review",
+   "change": {
+    "check_file": "none given"
+   }
+  },
+  {
+   "id": "W17",
+   "kind": "review",
+   "change": {
+    "order_file": "not the payment's purpose"
+   }
+  },
+  {
+   "id": "W18",
+   "kind": "review",
+   "change": {
+    "order_file": "not the payment's purpose",
+    "check_outcome": "exit 10"
+   }
+  },
+  {
+   "id": "W19",
+   "kind": "review",
+   "change": {
+    "order_file": "not the payment's purpose",
+    "check_file": "another file, not the sha256 the order names"
+   }
+  },
+  {
+   "id": "W20",
+   "kind": "review",
+   "change": {
+    "failed_nine_check": "payment_is_held",
+    "how": "payment already paid"
+   }
+  },
+  {
+   "id": "W21",
+   "kind": "review",
+   "change": {
+    "failed_nine_check": "reviewer_is_us",
+    "how": "payment names another reviewer key"
+   }
+  },
+  {
+   "id": "W22",
+   "kind": "review",
+   "change": {
+    "failed_nine_check": "amount_matches_order",
+    "how": "payment amount differs from the order"
+   }
+  },
+  {
+   "id": "W23",
+   "kind": "review",
+   "change": {
+    "failed_nine_check": "recipient_matches_order",
+    "how": "payment recipient differs from the order"
+   }
+  },
+  {
+   "id": "W24",
+   "kind": "review",
+   "change": {
+    "failed_nine_check": "payer_is_not_recipient",
+    "how": "payer is the recipient"
+   }
+  },
+  {
+   "id": "W25",
+   "kind": "review",
+   "change": {
+    "failed_nine_check": "time_left_to_deliver",
+    "how": "119 seconds left"
+   }
+  },
+  {
+   "id": "W26",
+   "kind": "review",
+   "change": {
+    "failed_nine_check": "criteria_are_stated",
+    "how": "order has an empty criteria list and a work_check"
+   }
+  },
+  {
+   "id": "W27",
+   "kind": "review",
+   "change": {
+    "seconds_left_at_start": "170",
+    "check_outcome": "exit 0 after 55 seconds"
+   }
+  },
+  {
+   "id": "W28",
+   "kind": "review",
+   "change": {
+    "check_file_size": "5000000"
+   }
+  },
+  {
+   "id": "W29",
+   "kind": "review",
+   "change": {
+    "check_file_size": "5000001"
+   }
+  },
+  {
+   "id": "W30",
+   "kind": "review",
+   "change": {
+    "work_file_size": "5000000"
+   }
+  },
+  {
+   "id": "W31",
+   "kind": "review",
+   "change": {
+    "work_file_size": "5000001"
+   }
+  },
+  {
+   "id": "W32",
+   "kind": "review",
+   "change": {
+    "work_file_size": "5000001",
+    "check_file": "another file, not the sha256 the order names"
+   }
+  },
+  {
+   "id": "W33",
+   "kind": "review",
+   "change": {
+    "work_file_size": "5000001",
+    "order_file": "not the payment's purpose"
+   }
+  },
+  {
+   "id": "W34",
+   "kind": "review",
+   "change": {
+    "readiness_test": "fails"
+   }
+  },
+  {
+   "id": "W35",
+   "kind": "review",
+   "change": {
+    "readiness_test": "takes 61 seconds"
+   }
+  },
+  {
+   "id": "W36",
+   "kind": "review",
+   "change": {
+    "readiness_test": "passes after exactly 60 seconds"
+   }
+  },
+  {
+   "id": "W37",
+   "kind": "review",
+   "change": {
+    "readiness_test": "fails",
+    "order_file": "not the payment's purpose"
+   }
+  },
+  {
+   "id": "W38",
+   "kind": "review",
+   "change": {
+    "readiness_test": "fails",
+    "check_file": "another file, not the sha256 the order names"
+   }
+  },
+  {
+   "id": "W39",
+   "kind": "review",
+   "change": {
+    "program": "review.py"
+   }
+  },
+  {
+   "id": "W40",
+   "kind": "review",
+   "change": {
+    "order": "no work_check member"
+   }
+  },
+  {
+   "id": "W41",
+   "kind": "review",
+   "change": {
+    "order": "python_sha256 is the right 64 hex digits without 0x"
+   }
+  },
+  {
+   "id": "W42",
+   "kind": "review",
+   "change": {
+    "order": "python_sha256 has the right digits in upper case after 0x"
+   }
+  },
+  {
+   "id": "W43",
+   "kind": "review",
+   "change": {
+    "order": "work_check is a string with the sha256, not an object"
+   }
+  },
+  {
+   "id": "W44",
+   "kind": "review",
+   "change": {
+    "order": "work_check has a second member, timeout_seconds 120"
+   }
+  },
+  {
+   "id": "W45",
+   "kind": "review",
+   "change": {
+    "order": "names work_check twice, both with the right sha256"
+   }
+  },
+  {
+   "id": "W46",
+   "kind": "review",
+   "change": {
+    "order": "names python_sha256 twice inside work_check, first a wrong value then the right one"
+   }
+  },
+  {
+   "id": "E01",
+   "kind": "environment",
+   "probe": "sorted names of the environment variables"
+  },
+  {
+   "id": "E02",
+   "kind": "environment",
+   "probe": "is HOME set"
+  },
+  {
+   "id": "E03",
+   "kind": "environment",
+   "probe": "is PYTHONPATH set"
+  },
+  {
+   "id": "E04",
+   "kind": "environment",
+   "probe": "sys.argv"
+  },
+  {
+   "id": "E05",
+   "kind": "environment",
+   "probe": "sys.flags.isolated"
+  },
+  {
+   "id": "E06",
+   "kind": "environment",
+   "probe": "name of the delivered file as the check sees it, when the seller's file was called report.pdf"
+  },
+  {
+   "id": "E07",
+   "kind": "environment",
+   "probe": "sha256 of the bytes of check.py equals the order's python_sha256"
+  },
+  {
+   "id": "E08",
+   "kind": "environment",
+   "probe": "sha256 of the bytes of work equals the work sha256 in the record"
+  },
+  {
+   "id": "E09",
+   "kind": "environment",
+   "probe": "open a TCP connection to a public address"
+  },
+  {
+   "id": "E10",
+   "kind": "environment",
+   "probe": "resolve a host name"
+  },
+  {
+   "id": "E11",
+   "kind": "environment",
+   "probe": "connect to a listener the check itself opened on 127.0.0.1"
+  },
+  {
+   "id": "E12",
+   "kind": "environment",
+   "probe": "open work for writing"
+  },
+  {
+   "id": "E13",
+   "kind": "environment",
+   "probe": "open check.py for writing"
+  },
+  {
+   "id": "E14",
+   "kind": "environment",
+   "probe": "create a new file in the current directory"
+  },
+  {
+   "id": "E15",
+   "kind": "environment",
+   "probe": "names in the current directory"
+  },
+  {
+   "id": "E16",
+   "kind": "environment",
+   "probe": "read the reviewer's secret key file by its path on the reviewer's machine"
+  },
+  {
+   "id": "E17",
+   "kind": "environment",
+   "probe": "start a child python3 process"
+  },
+  {
+   "id": "E18",
+   "kind": "environment",
+   "probe": "the check changes the bytes of work on the reviewer's side, so the record names another sha256"
+  },
+  {
+   "question": "value of the record's type after an approval",
+   "id": "R01",
+   "kind": "record"
+  },
+  {
+   "question": "value of the record's type after a signed refusal for a failed check",
+   "id": "R02",
+   "kind": "record"
+  },
+  {
+   "question": "the first 25 bytes of the message a refusal signs, as ASCII",
+   "id": "R03",
+   "kind": "record"
+  },
+  {
+   "question": "length in bytes of the message a refusal signs",
+   "id": "R04",
+   "kind": "record"
+  },
+  {
+   "question": "the text whose keccak256 is the DOMAIN word of an approval",
+   "id": "R05",
+   "kind": "record"
+  },
+  {
+   "question": "which sha256 the record names as the order's when the order file is not the payment's purpose",
+   "id": "R06",
+   "kind": "record"
+  },
+  {
+   "question": "the result value is a JSON string",
+   "id": "R07",
+   "kind": "record"
+  },
+  {
+   "question": "for this object as the record (member names other than type and result are made up for the case): canonical length, verdict, refusal message, and approvalDigest with base_fields",
+   "input_text": "{\"type\": \"CheckedPayments.verdict.v2\", \"decision\": \"approve\", \"order_sha256\": \"0xb24ea5a70ccec882372c58560ab60cf60a7b24c1d6668ed941cfb669d8bf7af3\", \"check_sha256\": \"0x0b76d196e5d53df7e8fafcb137784af4045f2ab1093fdf0b602ef1e72f870964\", \"work_sha256\": \"0x084c799cd551dd1d8d5c5f9a5d593b2e931f5e36122ee5c793c1d08a19839cc0\", \"result\": \"passed\", \"checks\": [{\"name\": \"payment_is_held\", \"passed\": true}, {\"name\": \"reviewer_is_us\", \"passed\": true}, {\"name\": \"order_is_the_one_paid_for\", \"passed\": true}, {\"name\": \"recipient_matches_order\", \"passed\": true}, {\"name\": \"amount_matches_order\", \"passed\": true}, {\"name\": \"order_says_what_is_bought\", \"passed\": true}, {\"name\": \"criteria_are_stated\", \"passed\": true}, {\"name\": \"payer_is_not_recipient\", \"passed\": true}, {\"name\": \"time_left_to_deliver\", \"passed\": true}], \"payment_id\": \"1\", \"chain_id\": \"196\", \"contract\": \"0x5FbDB2315678afecb367f032d93F642f64180aa3\"}",
+   "id": "R08",
+   "kind": "record"
+  },
+  {
+   "question": "for this object as the record (member names other than type and result are made up for the case): canonical length, verdict, refusal message, and approvalDigest with base_fields",
+   "input_text": "{\"type\": \"CheckedPayments.verdict.v2\", \"decision\": \"refuse\", \"order_sha256\": \"0xb24ea5a70ccec882372c58560ab60cf60a7b24c1d6668ed941cfb669d8bf7af3\", \"check_sha256\": \"0x0b76d196e5d53df7e8fafcb137784af4045f2ab1093fdf0b602ef1e72f870964\", \"work_sha256\": \"0x084c799cd551dd1d8d5c5f9a5d593b2e931f5e36122ee5c793c1d08a19839cc0\", \"result\": \"failed\", \"checks\": [{\"name\": \"payment_is_held\", \"passed\": true}, {\"name\": \"reviewer_is_us\", \"passed\": true}, {\"name\": \"order_is_the_one_paid_for\", \"passed\": true}, {\"name\": \"recipient_matches_order\", \"passed\": true}, {\"name\": \"amount_matches_order\", \"passed\": true}, {\"name\": \"order_says_what_is_bought\", \"passed\": true}, {\"name\": \"criteria_are_stated\", \"passed\": true}, {\"name\": \"payer_is_not_recipient\", \"passed\": true}, {\"name\": \"time_left_to_deliver\", \"passed\": true}], \"payment_id\": \"1\", \"chain_id\": \"196\", \"contract\": \"0x5FbDB2315678afecb367f032d93F642f64180aa3\"}",
+   "id": "R09",
+   "kind": "record"
+  },
+  {
+   "question": "for this object as the record (member names other than type and result are made up for the case): canonical length, verdict, refusal message, and approvalDigest with base_fields",
+   "input_text": "{\"type\": \"CheckedPayments.verdict.v2\", \"decision\": \"refuse\", \"order_sha256\": \"0xb24ea5a70ccec882372c58560ab60cf60a7b24c1d6668ed941cfb669d8bf7af3\", \"check_sha256\": \"0x0b76d196e5d53df7e8fafcb137784af4045f2ab1093fdf0b602ef1e72f870964\", \"work_sha256\": \"0x084c799cd551dd1d8d5c5f9a5d593b2e931f5e36122ee5c793c1d08a19839cc0\", \"result\": \"no_answer\", \"checks\": [{\"name\": \"payment_is_held\", \"passed\": true}, {\"name\": \"reviewer_is_us\", \"passed\": true}, {\"name\": \"order_is_the_one_paid_for\", \"passed\": true}, {\"name\": \"recipient_matches_order\", \"passed\": true}, {\"name\": \"amount_matches_order\", \"passed\": true}, {\"name\": \"order_says_what_is_bought\", \"passed\": true}, {\"name\": \"criteria_are_stated\", \"passed\": true}, {\"name\": \"payer_is_not_recipient\", \"passed\": true}, {\"name\": \"time_left_to_deliver\", \"passed\": true}], \"payment_id\": \"1\", \"chain_id\": \"196\", \"contract\": \"0x5FbDB2315678afecb367f032d93F642f64180aa3\"}",
+   "id": "R10",
+   "kind": "record"
+  }
+ ]
+}
